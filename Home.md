@@ -4,8 +4,10 @@ CSS Rainbow Border:<br>
 border: 10px solid white;
 border-image: linear-gradient(90deg, #00C0FF 0%, #FFCF00 49%, #FC4F4F 100%) 10% stretch;
 
-Backgrounds:> 
-#191919;
+Backgrounds:
+***
+
+background-color: #191919;
 
 Images:
 https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/a4/b2/04/a4b2045f-26d4-5d9e-caea-f4d427dec52c/App_Icon_-_Small-marketing.lsr/2109x0w.jpg
