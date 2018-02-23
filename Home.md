@@ -17,3 +17,6 @@ build.dereference=true<br>
 https://github.com/electron-userland/electron-builder/issues/675<br>
 https://github.com/electron-userland/electron-builder/issues/1539<br>
 app.commandLine.appendSwitch('js-flags', '--max-old-space-size=4096')<br>
+http://www.nvidia.com/download/driverResults.aspx/126538/en-us<br>
+https://github.com/wavebox/waveboxapp/issues/395
+https://hackintosher.com/guides/properly-install-nvidia-drivers-high-sierra-10-13/
