@@ -9,3 +9,11 @@ background-color: #191919;<br>
 
 ## Images:<br>
 https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/a4/b2/04/a4b2045f-26d4-5d9e-caea-f4d427dec52c/App_Icon_-_Small-marketing.lsr/2109x0w.jpg
+
+## electron search results
+--prune=false
+--package-manager=yarn
+build.dereference=true
+https://github.com/electron-userland/electron-builder/issues/675
+https://github.com/electron-userland/electron-builder/issues/1539
+app.commandLine.appendSwitch('js-flags', '--max-old-space-size=4096')
