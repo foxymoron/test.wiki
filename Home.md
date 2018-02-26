@@ -21,3 +21,4 @@ http://www.nvidia.com/download/driverResults.aspx/126538/en-us<br>
 https://github.com/wavebox/waveboxapp/issues/395<br>
 https://hackintosher.com/guides/properly-install-nvidia-drivers-high-sierra-10-13/<br>
 https://devtalk.nvidia.com/default/topic/1025945/mac-cuda-9-0-driver-fully-compatible-with-macos-high-sierra-10-13-error-quot-update-required-quot-solved-/<br>
+–supports-dual-gpus  –ignore-gpu-blacklist  –disable-gpu-driver-bug-workarounds  –use-angle=gl   –enable-gpu-scheduler<br>
