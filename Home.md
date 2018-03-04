@@ -24,4 +24,6 @@ https://devtalk.nvidia.com/default/topic/1025945/mac-cuda-9-0-driver-fully-compa
 https://egpu.io/forums/pro-applications/chrome-browser-not-using-egpu/<br>
 –supports-dual-gpus  –ignore-gpu-blacklist  –disable-gpu-driver-bug-workarounds  –use-angle=gl   –enable-gpu-scheduler<br>
 
+https://github.com/rzcoder/node-rsa<br>
 https://stackoverflow.com/questions/33837617/node-rsa-errors-when-trying-to-decrypt-message-with-private-key<br>
+https://kr.mathworks.com/matlabcentral/answers/99592-can-i-build-a-time-limited-demo-version-of-a-stand-alone-application-using-matlab-compiler?requestedDomain=true<br>
