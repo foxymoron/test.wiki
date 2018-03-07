@@ -27,3 +27,5 @@ https://egpu.io/forums/pro-applications/chrome-browser-not-using-egpu/<br>
 https://github.com/rzcoder/node-rsa<br>
 https://stackoverflow.com/questions/33837617/node-rsa-errors-when-trying-to-decrypt-message-with-private-key<br>
 https://kr.mathworks.com/matlabcentral/answers/99592-can-i-build-a-time-limited-demo-version-of-a-stand-alone-application-using-matlab-compiler?requestedDomain=true<br>
+
+http://hieutran.co/work/daily-ui-challenge/<br>
