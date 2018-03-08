@@ -30,3 +30,6 @@ https://kr.mathworks.com/matlabcentral/answers/99592-can-i-build-a-time-limited-
 
 http://hieutran.co/work/daily-ui-challenge/<br>
 https://gitlab.com/nozzleman101/electron-boilerplate<br>
+https://docs.gitlab.com/ee/raketasks/backup_restore.html#restore-a-previously-created-backup<br>
+https://docs.gitlab.com/omnibus/update/README.html<br>
+https://about.gitlab.com/update/#ubuntu<br>
