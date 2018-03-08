@@ -29,3 +29,4 @@ https://stackoverflow.com/questions/33837617/node-rsa-errors-when-trying-to-decr
 https://kr.mathworks.com/matlabcentral/answers/99592-can-i-build-a-time-limited-demo-version-of-a-stand-alone-application-using-matlab-compiler?requestedDomain=true<br>
 
 http://hieutran.co/work/daily-ui-challenge/<br>
+https://gitlab.com/nozzleman101/electron-boilerplate<br>
