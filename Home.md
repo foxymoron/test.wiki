@@ -34,3 +34,4 @@ https://docs.gitlab.com/ee/raketasks/backup_restore.html#restore-a-previously-cr
 https://docs.gitlab.com/omnibus/update/README.html<br>
 https://about.gitlab.com/update/#ubuntu<br>
 https://docs.gitlab.com/omnibus/update/README.html<br>
+https://www.youtube.com/watch?v=XLfK_aOWZwU<br>
