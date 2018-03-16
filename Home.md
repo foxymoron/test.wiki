@@ -37,3 +37,5 @@ https://docs.gitlab.com/omnibus/update/README.html<br>
 https://www.youtube.com/watch?v=XLfK_aOWZwU<br>
 
 https://www.scriptol.com/javascript/electron-prompt.php<br>
+
+https://github.com/evolus/pencil/blob/master/.gitlab-ci.yml<br>
