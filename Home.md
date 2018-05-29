@@ -44,3 +44,6 @@ https://dev.to/chooyan/understand-the-basic-idea-of-http-based-on-tcp-3i5j<br>
 https://codeburst.io/why-you-don-t-need-socket-io-6848f1c871cd
 https://codeburst.io/your-perfect-kickstart-to-shell-scripting-857b81c0939b
 https://codeburst.io/dev-etiquettes-that-you-must-not-ignore-619e1bb490b8
+
+Must Reads: <br>
+https://keithclark.co.uk/articles/ <br>
