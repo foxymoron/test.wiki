@@ -48,3 +48,4 @@ https://codeburst.io/dev-etiquettes-that-you-must-not-ignore-619e1bb490b8
 Must Reads: <br>
 https://keithclark.co.uk/articles/ <br>
 https://lmgonzalves.github.io/elastic-slider/<br>
+https://raw.githubusercontent.com/jaitd/algolab/master/algo_key.jpg<br>
