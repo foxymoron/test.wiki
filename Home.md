@@ -52,3 +52,4 @@ https://raw.githubusercontent.com/jaitd/algolab/master/algo_key.jpg<br>
 https://www.howtogeek.com/168145/how-to-use-ssh-tunneling/<br>
 https://ma.ttias.be/socks-proxy-linux-ssh-bypass-content-filters/<br>
 https://dev.to/zduey/how-to-set-up-an-ssh-server-on-a-home-computer<br>
+https://markus.oberlehner.net/blog/building-a-parallax-scrolling-effect-component-with-vue/<br>
