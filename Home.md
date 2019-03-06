@@ -53,3 +53,8 @@ https://www.howtogeek.com/168145/how-to-use-ssh-tunneling/<br>
 https://ma.ttias.be/socks-proxy-linux-ssh-bypass-content-filters/<br>
 https://dev.to/zduey/how-to-set-up-an-ssh-server-on-a-home-computer<br>
 https://markus.oberlehner.net/blog/building-a-parallax-scrolling-effect-component-with-vue/<br>
+
+tv: <br>
+https://www.youtube.com/watch?v=G3tUQZ31uI8
+https://www.youtube.com/watch?v=UVIs2BZIGaE
+https://www.youtube.com/watch?v=_SHjhvtKjwU
