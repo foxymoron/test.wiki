@@ -64,3 +64,4 @@ https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-4.html<br>
 https://www.samsung.com/us/support/answer/ANS00061521/<br>
 https://help.rakuten.tv/hc/en-gb/articles/115003950169-TV-Plus<br>
 https://www.youtube.com/watch?v=YaWnm3Ji34Q<br>
+https://techcrunch.com/2017/01/09/samsung-rolls-out-new-smart-tv-services-for-sports-music-video-plus-an-updated-mobile-app/<br>
