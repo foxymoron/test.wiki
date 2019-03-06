@@ -58,3 +58,9 @@ tv: <br>
 https://www.youtube.com/watch?v=G3tUQZ31uI8
 https://www.youtube.com/watch?v=UVIs2BZIGaE
 https://www.youtube.com/watch?v=_SHjhvtKjwU
+https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-2.html
+https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-12.html
+https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-4.html
+https://www.samsung.com/us/support/answer/ANS00061521/
+https://help.rakuten.tv/hc/en-gb/articles/115003950169-TV-Plus
+https://www.youtube.com/watch?v=YaWnm3Ji34Q
