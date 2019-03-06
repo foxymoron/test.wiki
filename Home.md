@@ -55,12 +55,12 @@ https://dev.to/zduey/how-to-set-up-an-ssh-server-on-a-home-computer<br>
 https://markus.oberlehner.net/blog/building-a-parallax-scrolling-effect-component-with-vue/<br>
 
 tv: <br>
-https://www.youtube.com/watch?v=G3tUQZ31uI8
-https://www.youtube.com/watch?v=UVIs2BZIGaE
-https://www.youtube.com/watch?v=_SHjhvtKjwU
-https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-2.html
-https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-12.html
-https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-4.html
-https://www.samsung.com/us/support/answer/ANS00061521/
-https://help.rakuten.tv/hc/en-gb/articles/115003950169-TV-Plus
-https://www.youtube.com/watch?v=YaWnm3Ji34Q
+https://www.youtube.com/watch?v=G3tUQZ31uI8<br>
+https://www.youtube.com/watch?v=UVIs2BZIGaE<br>
+https://www.youtube.com/watch?v=_SHjhvtKjwU<br>
+https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-2.html<br>
+https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-12.html<br>
+https://www.tomsguide.com/us/samsung-tv-settings-guide,review-4663-4.html<br>
+https://www.samsung.com/us/support/answer/ANS00061521/<br>
+https://help.rakuten.tv/hc/en-gb/articles/115003950169-TV-Plus<br>
+https://www.youtube.com/watch?v=YaWnm3Ji34Q<br>
