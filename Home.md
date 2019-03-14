@@ -69,4 +69,5 @@ https://techcrunch.com/2017/01/09/samsung-rolls-out-new-smart-tv-services-for-sp
 https://news.cheddar.com/cheddar-launches-on-samsungs-tv-plus-c0fa50fbb0a3<br>
 https://www.cssmatic.com/box-shadow<br>
 rgba(0, 0, 0, 0.25) 0px 10px 13px 0px, 0px 0px 13px -5px rgba(0,0,0,0.3)<br>
-https://newinweb.com/2018/09/10/offscreen-canvas/
+https://newinweb.com/2018/09/10/offscreen-canvas/<br>
+https://developers.google.com/web/updates/2018/08/offscreen-canvas<br>
