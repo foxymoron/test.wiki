@@ -71,3 +71,4 @@ https://www.cssmatic.com/box-shadow<br>
 rgba(0, 0, 0, 0.25) 0px 10px 13px 0px, 0px 0px 13px -5px rgba(0,0,0,0.3)<br>
 https://newinweb.com/2018/09/10/offscreen-canvas/<br>
 https://developers.google.com/web/updates/2018/08/offscreen-canvas<br>
+https://gist.github.com/ahem/d19ee198565e20c6f5e1bcd8f87b3408<br>
