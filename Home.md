@@ -79,3 +79,4 @@ http://davidscottlyons.com/threejs-intro/#slide-0<br>
 https://medium.com/@necsoft/three-js-101-hello-world-part-1-443207b1ebe1<br>
 https://medium.com/@necsoft/three-js-101-tools-tips-part-2-b825710a1f60<br>
 https://videlais.com/guides-code-art/<br>
+http://support.pulse-eight.com/support/solutions/articles/30000027406-cec-client-setup-windows-<br>
