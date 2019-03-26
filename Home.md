@@ -74,3 +74,8 @@ https://developers.google.com/web/updates/2018/08/offscreen-canvas<br>
 https://gist.github.com/ahem/d19ee198565e20c6f5e1bcd8f87b3408<br>
 https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web<br>
 https://codepen.io/DonKarlssonSan/post/particles-in-simplex-noise-flow-field<br>
+https://github.com/mrdoob/stats.js/<br>
+http://davidscottlyons.com/threejs-intro/#slide-0<br>
+https://medium.com/@necsoft/three-js-101-hello-world-part-1-443207b1ebe1<br>
+https://medium.com/@necsoft/three-js-101-tools-tips-part-2-b825710a1f60<br>
+https://videlais.com/guides-code-art/<br>
