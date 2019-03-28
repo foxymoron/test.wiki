@@ -88,3 +88,4 @@ http://blog.bongiovi.tw/bubble/<br>
 https://stackoverflow.com/questions/1211817/how-to-make-software-expire-on-a-certain-date-on-windows<br>
 https://github.com/keygen-sh/basic-example-electron-app<br>
 https://github.com/keygen-sh/example-electron-app<br>
+https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-keys-for-my-electron-application<br>
