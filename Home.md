@@ -84,3 +84,4 @@ https://codepen.io/rachsmith/post/beginning-with-3d-webgl-pt-1-the-scene<br>
 https://codepen.io/Mamboleoo/post/tunnel-animation-1#setupScene<br>
 https://aerotwist.com/tutorials/getting-started-with-three-js/<br>
 https://steemit.com/utopian-io/@clayjohn/learning-3d-graphics-with-three-js-or-dynamic-geometry<br>
+http://blog.bongiovi.tw/bubble/<br>
