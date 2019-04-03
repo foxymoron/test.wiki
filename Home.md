@@ -89,3 +89,6 @@ https://stackoverflow.com/questions/1211817/how-to-make-software-expire-on-a-cer
 https://github.com/keygen-sh/basic-example-electron-app<br>
 https://github.com/keygen-sh/example-electron-app<br>
 https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-keys-for-my-electron-application<br>
+
+## Gitlab
+https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X
