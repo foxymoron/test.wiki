@@ -95,6 +95,8 @@ https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 
 ## SSL
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
+https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
+
 
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
