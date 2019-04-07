@@ -101,3 +101,9 @@ https://deliciousbrains.com/ssl-certificate-authority-for-local-https-developmen
 
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
+
+## codepen.io
+https://codepen.io/gcyrillo/pen/KWpQYY<br>
+https://codepen.io/jscottsmith/pen/oWyxjp<br>
+https://codepen.io/magnus-bergman/pen/pwWPJv<br>
+https://codepen.io/LukeBailey/pen/yGYPzK<br>
