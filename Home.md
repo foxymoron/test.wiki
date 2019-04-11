@@ -109,3 +109,4 @@ https://codepen.io/magnus-bergman/pen/pwWPJv<br>
 https://codepen.io/LukeBailey/pen/yGYPzK<br>
 
 https://dribbble.com/shots/1880055-Ripple-Sphere/attachments/318673<br>
+https://www.kisspng.com/png-lightning-blu-ray-disc-thunder-a-bolt-of-lightning-377677/download-png.html<br>
