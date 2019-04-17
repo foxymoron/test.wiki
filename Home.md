@@ -116,4 +116,5 @@ https://giphy.com/gifs/circle-loading-icon-hexagons-cBQBqW7OJblba<br>
 https://cdn.dribbble.com/users/563824/screenshots/4155980/untitled-11.gif<br>
 https://galiboo.com/static/images/ai-orb-transparent.gif<br>
 
-
+https://www.youtube.com/watch?v=VSBgfsCS-e4<br>
+https://www.youtube.com/watch?v=ZR8yUNj47_I<br>
