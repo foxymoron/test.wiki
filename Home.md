@@ -120,3 +120,4 @@ https://www.youtube.com/watch?v=VSBgfsCS-e4<br>
 https://www.youtube.com/watch?v=ZR8yUNj47_I<br>
 https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939<br>
 https://stackoverflow.com/questions/17982111/sass-variable-in-css-calc-function<br>
+https://forum.vuejs.org/t/how-to-completely-reset-the-vuex-store/13611/2<br>
