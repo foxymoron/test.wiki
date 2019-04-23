@@ -122,3 +122,5 @@ https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939<b
 https://stackoverflow.com/questions/17982111/sass-variable-in-css-calc-function<br>
 https://forum.vuejs.org/t/how-to-completely-reset-the-vuex-store/13611/2<br>
 https://vuejsexamples.com/helps-keep-your-vuex-codes-dry/<br>
+https://blog.addpipe.com/10-advanced-features-in-html5-video-player/#preloadthevideobeforeplayback<br>
+http://dinbror.dk/blog/how-to-preload-entire-html5-video-before-play-solved/<br>
