@@ -124,3 +124,4 @@ https://forum.vuejs.org/t/how-to-completely-reset-the-vuex-store/13611/2<br>
 https://vuejsexamples.com/helps-keep-your-vuex-codes-dry/<br>
 https://blog.addpipe.com/10-advanced-features-in-html5-video-player/#preloadthevideobeforeplayback<br>
 http://dinbror.dk/blog/how-to-preload-entire-html5-video-before-play-solved/<br>
+https://www.youtube.com/watch?v=ld_GbmuW0s0<br>
