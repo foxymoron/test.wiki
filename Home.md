@@ -130,3 +130,6 @@ https://www.youtube.com/watch?v=IMug_-M0eJ8<br>
 https://www.youtube.com/watch?v=1M1FrtfqFFw<br>
 https://github.com/Samsung/Tizen-CSharp-Samples/<br>
 https://github.com/SamsungDForum<br>
+http://www.gerardpuxhe.com/portfolio/dezeen-samsung-ambient-mode-competition/<br>
+https://img.global.news.samsung.com/global/wp-content/uploads/2018/09/ambient-mode-contestants-4.gif<br>
+https://img.global.news.samsung.com/global/wp-content/uploads/2018/09/ambient-mode-contestants-1.gif<br>
