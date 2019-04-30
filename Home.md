@@ -134,3 +134,4 @@ http://www.gerardpuxhe.com/portfolio/dezeen-samsung-ambient-mode-competition/<br
 https://img.global.news.samsung.com/global/wp-content/uploads/2018/09/ambient-mode-contestants-4.gif<br>
 https://img.global.news.samsung.com/global/wp-content/uploads/2018/09/ambient-mode-contestants-1.gif<br>
 https://www.digitalcitizen.life/what-screen-resolution-or-aspect-ratio-what-do-720p-1080i-1080p-mean<br>
+https://github.com/mavajee/guide__vue-cli-3-multiple-entry-points<br>
