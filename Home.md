@@ -145,3 +145,4 @@ https://www.youtube.com/watch?v=1M1FrtfqFFw<br>
 https://www.digitalcitizen.life/what-screen-resolution-or-aspect-ratio-what-do-720p-1080i-1080p-mean<br>
 https://github.com/mavajee/guide__vue-cli-3-multiple-entry-points<br>
 https://stackoverflow.com/questions/17982111/sass-variable-in-css-calc-function<br>
+https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship<br>
