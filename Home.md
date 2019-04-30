@@ -116,23 +116,30 @@ https://giphy.com/gifs/circle-loading-icon-hexagons-cBQBqW7OJblba<br>
 https://cdn.dribbble.com/users/563824/screenshots/4155980/untitled-11.gif<br>
 https://galiboo.com/static/images/ai-orb-transparent.gif<br>
 
-https://www.youtube.com/watch?v=VSBgfsCS-e4<br>
-https://www.youtube.com/watch?v=ZR8yUNj47_I<br>
+
 https://medium.com/@matuzo/writing-css-with-accessibility-in-mind-8514a0007939<br>
 https://stackoverflow.com/questions/17982111/sass-variable-in-css-calc-function<br>
 https://forum.vuejs.org/t/how-to-completely-reset-the-vuex-store/13611/2<br>
 https://vuejsexamples.com/helps-keep-your-vuex-codes-dry/<br>
 https://blog.addpipe.com/10-advanced-features-in-html5-video-player/#preloadthevideobeforeplayback<br>
 http://dinbror.dk/blog/how-to-preload-entire-html5-video-before-play-solved/<br>
-https://www.youtube.com/watch?v=ld_GbmuW0s0<br>
-https://www.youtube.com/watch?v=HEmW2WXHS90<br>
-https://www.youtube.com/watch?v=IMug_-M0eJ8<br>
-https://www.youtube.com/watch?v=1M1FrtfqFFw<br>
+
+## Bluray
+https://www.youtube.com/watch?v=VSBgfsCS-e4<br>
+https://www.youtube.com/watch?v=ZR8yUNj47_I<br>
+
+## Ambient
 https://github.com/Samsung/Tizen-CSharp-Samples/<br>
 https://github.com/SamsungDForum<br>
 http://www.gerardpuxhe.com/portfolio/dezeen-samsung-ambient-mode-competition/<br>
 https://img.global.news.samsung.com/global/wp-content/uploads/2018/09/ambient-mode-contestants-4.gif<br>
 https://img.global.news.samsung.com/global/wp-content/uploads/2018/09/ambient-mode-contestants-1.gif<br>
+
+## Settings
+https://www.youtube.com/watch?v=ld_GbmuW0s0<br>
+https://www.youtube.com/watch?v=HEmW2WXHS90<br>
+https://www.youtube.com/watch?v=IMug_-M0eJ8<br>
+https://www.youtube.com/watch?v=1M1FrtfqFFw<br>
 
 ## Flux
 https://www.digitalcitizen.life/what-screen-resolution-or-aspect-ratio-what-do-720p-1080i-1080p-mean<br>
