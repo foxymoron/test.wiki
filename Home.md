@@ -146,3 +146,4 @@ https://www.digitalcitizen.life/what-screen-resolution-or-aspect-ratio-what-do-7
 https://github.com/mavajee/guide__vue-cli-3-multiple-entry-points<br>
 https://stackoverflow.com/questions/17982111/sass-variable-in-css-calc-function<br>
 https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship<br>
+https://stackoverflow.com/questions/2242086/how-to-detect-the-screen-resolution-with-javascript<br>
