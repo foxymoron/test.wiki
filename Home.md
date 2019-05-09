@@ -148,3 +148,4 @@ https://stackoverflow.com/questions/17982111/sass-variable-in-css-calc-function<
 https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship<br>
 https://stackoverflow.com/questions/2242086/how-to-detect-the-screen-resolution-with-javascript<br>
 https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html<br>
+https://codeitdown.com/hsl-hsb-hsv-color/<br>
