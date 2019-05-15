@@ -1,67 +1,12 @@
-*{box-sizing: border-box;}
+## Learn about DAPP
+## Learn how peer to peer
+## Learn the basics of Node.js
+## Learn about public key cryptography.
+## Build your own blockchain using JavaScript.
+## Learn about what Cryptocurrency is and its history.
 
-html,
-body {
-  margin: 0 auto;
-  height: 100%;
-}
-
-body {
-  display: flex;
-  align-items: center;
-  font-family: monospace;
-  justify-content: center;
-  background-color:darken(#252B37, 4%);
-}
-
-@mixin backlight($x, $y, $spread, $size, $colorA, $colorB, $duration) {
-  &:after {
-    position: absolute;
-    content: "";
-    top: $y;
-    left: $x;
-    right: 0;
-    z-index: -1;
-    height: 100%;
-    width: 100%;
-    margin: 0 auto;
-    transform: scale($size);
-    -webkit-filter: blur($spread);
-    -moz-filter: blur($spread);
-    -ms-filter: blur($spread);
-    filter: blur($spread);
-    background: linear-gradient(270deg, $colorA, $colorB);
-    background-size: 200% 200%;
-    animation: animateGlow $duration ease infinite;
-    
-    @keyframes animateGlow {
-      0%{background-position:0% 50%}
-      50%{background-position:100% 50%}
-      100%{background-position:0% 50%}
-    }
-  }
-}
-
-div {
-  position: relative;
-  width: 30vw;
-  height: 30vw;
-  line-height: 30vw;
-  text-align: center;
-  color: #252B37;
-  background-color: #151823;
-  animation: textColor 10s ease infinite;
-  @include backlight(0, 5vw, 5vw, 0.75, #0fffc1, #7e0fff, 10s);
-    
-  @keyframes textColor {
-    0% {
-      color: #7e0fff;
-    }
-    50% {
-      color: #0fffc1;
-    }
-    100% {
-      color: #7e0fff;
-    }
-  }
-}
+https://www.quora.com/How-can-I-start-a-career-in-blockchain-technology<br>
+https://medium.com/coinmonks/how-to-write-a-simple-smart-contract-25f6d3c1d6db<br>
+https://medium.com/@morganfogarty/how-to-compile-a-solidity-smart-contract-using-node-js-51ea7c6bf440<br>
+https://bitcoin.org/bitcoin.pdf<br>
+https://medium.com/coinmonks/understanding-and-building-your-own-tiny-blockchain-in-javascript-a16f2137cfec<br>
