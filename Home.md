@@ -149,3 +149,6 @@ https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship<br>
 https://stackoverflow.com/questions/2242086/how-to-detect-the-screen-resolution-with-javascript<br>
 https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html<br>
 https://codeitdown.com/hsl-hsb-hsv-color/<br>
+
+https://hackernoon.com/how-to-get-into-product-management-78c58bd9c8cf<br>
+https://speakingsherpa.com/how-to-tell-a-business-story-using-the-mckinsey-situation-complication-resolution-scr-framework/<br>
