@@ -5,4 +5,4 @@
 5. 
 6. Open Source TV UI framework
 7. TV Launcher: LG, Samsung, Apple
-8. 
+8. https://hackernoon.com/how-to-get-into-product-management-78c58bd9c8cf
