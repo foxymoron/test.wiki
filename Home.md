@@ -152,3 +152,5 @@ https://codeitdown.com/hsl-hsb-hsv-color/<br>
 
 https://hackernoon.com/how-to-get-into-product-management-78c58bd9c8cf<br>
 https://speakingsherpa.com/how-to-tell-a-business-story-using-the-mckinsey-situation-complication-resolution-scr-framework/<br>
+https://medium.com/learning-lab/how-i-learnt-about-cryptocurrencies-and-built-one-in-2-months-5d6d58616358<br>
+https://medium.com/learning-lab/how-to-build-your-own-cryptocurrency-proof-of-stake-in-just-a-few-minutes-6d526bca4a91<br>
