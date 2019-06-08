@@ -156,3 +156,5 @@ https://medium.com/learning-lab/how-i-learnt-about-cryptocurrencies-and-built-on
 https://medium.com/learning-lab/how-to-build-your-own-cryptocurrency-proof-of-stake-in-just-a-few-minutes-6d526bca4a91<br>
 
 https://codepen.io/giaco/pen/xNYdLX<br>
+https://www.kdnuggets.com/2018/12/activewizards-comparison-speech-processing-apis.html<br>
+https://activewizards.com/content/blog/Comparison_of_the_Top_Speech_Processing_APIs/comparison-of-cloud-api-for-speech-table02.png<br>
