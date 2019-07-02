@@ -97,6 +97,14 @@ https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
 https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
 https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/<br>
+https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4<br>
+https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348<br>
+https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applications-to-aws-using-lets-encrypt-a7aff5a417ee<br>
+
+
+## Deployment
+https://medium.com/free-code-camp/how-you-can-host-multiple-domain-names-and-projects-in-one-vps-7aed4f56e7a1<br>
+https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws<br>
 
 
 ## ML
