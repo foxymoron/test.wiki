@@ -93,6 +93,9 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 ## Gitlab
 https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 
+## Authentication
+1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
+
 ## SSL
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
 https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
@@ -100,7 +103,6 @@ https://deliciousbrains.com/ssl-certificate-authority-for-local-https-developmen
 https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4<br>
 https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348<br>
 https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applications-to-aws-using-lets-encrypt-a7aff5a417ee<br>
-
 
 ## Deployment
 1. [how-you-can-host-multiple-domain-names-and-projects-in-one-vps](https://medium.com/free-code-camp/how-you-can-host-multiple-domain-names-and-projects-in-one-vps-7aed4f56e7a1)
