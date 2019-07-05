@@ -108,6 +108,7 @@ https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applica
 1. [how-you-can-host-multiple-domain-names-and-projects-in-one-vps](https://medium.com/free-code-camp/how-you-can-host-multiple-domain-names-and-projects-in-one-vps-7aed4f56e7a1)
 2. [Deploy Your Secure Vue.js App to AWS with Okta OpenId](https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws)
 3. [Use S3 and CloudFront to host Static Single Page Apps (SPAs) with HTTPs and www-redirects.](https://gist.github.com/bradwestfall/b5b0e450015dbc9b4e56e5f398df48ff)
+4. [vue-js-authentication-system-with-node-js-backend passport](https://blog.jscrambler.com/vue-js-authentication-system-with-node-js-backend)
 
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
