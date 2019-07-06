@@ -89,12 +89,15 @@ https://stackoverflow.com/questions/1211817/how-to-make-software-expire-on-a-cer
 https://github.com/keygen-sh/basic-example-electron-app<br>
 https://github.com/keygen-sh/example-electron-app<br>
 https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-keys-for-my-electron-application<br>
+## Jekyll
+https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
 
 ## Gitlab
 https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 
 ## Authentication
 1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
+2. [okta-auth0](https://ponyfoo.com/articles/okta-auth0-and-the-goblet-of-identity)
 
 ## SSL
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
