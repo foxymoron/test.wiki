@@ -118,6 +118,9 @@ https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applica
 2. [What is a Data Management Platform (DMP) and How Does it Work?](https://clearcode.cc/blog/data-management-platforms/)
 3. [What is Cookie Syncing and How Does it Work?](https://clearcode.cc/blog/cookie-syncing/)
 4. [Leveraging Lambda@Edge for AdTech: Cookie Syncing at the Edge](https://aws.amazon.com/blogs/networking-and-content-delivery/leveraging-lambda-at-edge-for-adtech-cookie-syncing-at-the-edge/)
+5. [What is a Data Management Platform (DMP)?](https://www.lotame.com/what-is-a-data-management-platform/)
+6. [DMP vs DSP](https://www.lotame.com/dmp-vs-dsp/)
+7. [Top 10 Data Management Platforms: An overview	](https://mopinion.com/top-10-data-management-platforms-dmp/)
 
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
