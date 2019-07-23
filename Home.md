@@ -117,6 +117,7 @@ https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applica
 1. [What Is a Demand-Side Platform (DSP) and How Does It Work?](https://clearcode.cc/blog/demand-side-platform/)
 2. [What is a Data Management Platform (DMP) and How Does it Work?](https://clearcode.cc/blog/data-management-platforms/)
 3. [What is Cookie Syncing and How Does it Work?](https://clearcode.cc/blog/cookie-syncing/)
+4. [Leveraging Lambda@Edge for AdTech: Cookie Syncing at the Edge](https://aws.amazon.com/blogs/networking-and-content-delivery/leveraging-lambda-at-edge-for-adtech-cookie-syncing-at-the-edge/)
 
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
