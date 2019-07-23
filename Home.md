@@ -113,6 +113,11 @@ https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applica
 3. [Use S3 and CloudFront to host Static Single Page Apps (SPAs) with HTTPs and www-redirects.](https://gist.github.com/bradwestfall/b5b0e450015dbc9b4e56e5f398df48ff)
 4. [vue-js-authentication-system-with-node-js-backend passport](https://blog.jscrambler.com/vue-js-authentication-system-with-node-js-backend)
 
+## Advertising
+1. [What Is a Demand-Side Platform (DSP) and How Does It Work?](https://clearcode.cc/blog/demand-side-platform/)
+2. [What is a Data Management Platform (DMP) and How Does it Work?](https://clearcode.cc/blog/data-management-platforms/)
+3. [What is Cookie Syncing and How Does it Work?](https://clearcode.cc/blog/cookie-syncing/)
+
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
 
