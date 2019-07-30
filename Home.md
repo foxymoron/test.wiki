@@ -125,6 +125,9 @@ https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applica
 ## ML
 https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-science-here-are-your-best-resources-c31928b53cd1<br>
 
+## Bootstrap
+1. [bootstrap learning](https://scrimba.com/p/pD5KUE/cdm3asD)
+
 ## codepen.io
 https://codepen.io/gcyrillo/pen/KWpQYY<br>
 https://codepen.io/jscottsmith/pen/oWyxjp<br>
