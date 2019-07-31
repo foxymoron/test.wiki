@@ -128,6 +128,7 @@ https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-sci
 ## Bootstrap
 1. [bootstrap learning](https://scrimba.com/p/pD5KUE/cdm3asD)
 2. [Bootstrap Dashboard SB Admin 2](https://startbootstrap.com/themes/sb-admin-2/)
+3. [Bootstrap Dashboard SB Admin 2 Vue](https://github.com/jadsonjs/sb-admin-2-vue)
 
 ## Okta
 https://dev-633774-admin.okta.com/
