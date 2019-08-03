@@ -133,8 +133,9 @@ https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-sci
 5. [Bootstrap Dashboard Adminty](https://colorlib.com//polygon/adminty/default/index.html)
 
 ## Internationalization Localization
-1. [Setting language with i18n by OS language in Vue router + Vuex](https://itnext.io/setting-language-with-i18n-by-os-language-in-vue-router-vuex-e42c9318c9ec)[(https://github.com/malmil/Language_demo)
-2. [vue.js: from internationalization (i18n) to localization (l10n) and back again](https://itnext.io/vue-js-from-internationalization-i18n-to-localization-l10n-and-back-again-c715c22adc9b)
+1. [Setting language with i18n by OS language in Vue router + Vuex](https://itnext.io/setting-language-with-i18n-by-os-language-in-vue-router-vuex-e42c9318c9ec)
+2. [Language_demo](https://github.com/malmil/Language_demo)
+3. [vue.js: from internationalization (i18n) to localization (l10n) and back again](https://itnext.io/vue-js-from-internationalization-i18n-to-localization-l10n-and-back-again-c715c22adc9b)
 
 ## Algo
 1. [opengenus](https://discourse.opengenus.org)
