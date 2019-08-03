@@ -132,6 +132,9 @@ https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-sci
 4. [Bootstrap Dashboard Admindek](https://colorlib.com//polygon/admindek/default/index.html)
 5. [Bootstrap Dashboard Adminty](https://colorlib.com//polygon/adminty/default/index.html)
 
+## Internationalization Localization
+1. (Language_demo)[https://github.com/malmil/Language_demo]
+
 ## Algo
 1. [opengenus](https://discourse.opengenus.org)
 
