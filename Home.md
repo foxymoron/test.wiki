@@ -95,6 +95,15 @@ https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
 ## Gitlab
 https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 
+## Tizen
+1. [The Ultimate Guide to Samsung Tizen TV Web Development](https://medium.com/norigintech/the-ultimate-guide-to-samsung-tizen-tv-web-development-f4613f672368)
+2. [AppCommon API](https://developer.samsung.com/tv/develop/api-references/samsung-product-api-references/appcommon-api)
+3. [Remote Control](https://developer.samsung.com/tv/develop/guides/user-interaction/remote-control)
+4. [Keyboard/IME](https://developer.samsung.com/tv/develop/guides/user-interaction/keyboardime)
+5. [VoiceControl API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/voicecontrol-api)
+6. [TVInputDevice API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/tvinputdevice-api)
+7. [MessagePort API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/messageport-api)
+
 ## Authentication
 1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
 2. [okta-auth0](https://ponyfoo.com/articles/okta-auth0-and-the-goblet-of-identity)
