@@ -103,6 +103,7 @@ https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 5. [VoiceControl API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/voicecontrol-api)
 6. [TVInputDevice API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/tvinputdevice-api)
 7. [MessagePort API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/messageport-api)
+8. [Seller Office](https://seller.samsungapps.com/tv/member/logout)
 
 ## Authentication
 1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
