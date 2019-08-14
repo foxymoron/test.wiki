@@ -95,6 +95,12 @@ https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
 ## Gitlab
 https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 
+## temp
+1. https://codepen.io/tedmcdo/pen/PqxKXg
+2. https://medium.muz.li/top-30-most-captivating-preloaders-for-your-website-95ed1beff99d
+3. https://codepen.io/loilo/pen/EKLJEq
+4. https://developers.google.com/web/fundamentals/web-components/shadowdom
+
 ## Tizen
 1. [The Ultimate Guide to Samsung Tizen TV Web Development](https://medium.com/norigintech/the-ultimate-guide-to-samsung-tizen-tv-web-development-f4613f672368)
 2. [AppCommon API](https://developer.samsung.com/tv/develop/api-references/samsung-product-api-references/appcommon-api)
