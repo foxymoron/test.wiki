@@ -90,8 +90,10 @@ https://github.com/keygen-sh/basic-example-electron-app<br>
 https://github.com/keygen-sh/example-electron-app<br>
 https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-keys-for-my-electron-application<br>
 
-## Good libs
+## Good Reads
 1. [Global Brain Sefirot Vue](https://github.com/globalbrain/sefirot)
+2. [TypeScript at Slack](https://slack.engineering/typescript-at-slack-a81307fa288d)
+3. [vue-js-create-a-vuex-store-using-typescript](https://egghead.io/lessons/vue-js-create-a-vuex-store-using-typescript)
 
 ## Jekyll
 https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
