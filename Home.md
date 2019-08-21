@@ -94,6 +94,9 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 1. [Global Brain Sefirot Vue](https://github.com/globalbrain/sefirot)
 2. [TypeScript at Slack](https://slack.engineering/typescript-at-slack-a81307fa288d)
 3. [vue-js-create-a-vuex-store-using-typescript](https://egghead.io/lessons/vue-js-create-a-vuex-store-using-typescript)
+4. [How to serve your local development application on local network using localhost domain to enable Service Worker, Push Notifications, etc.](https://medium.com/@sayhicoelho/how-to-serve-your-local-development-application-on-local-network-using-localhost-domain-to-enable-4f3c48c79137)
+5. [Complete Guide to Test PWA on Desktop](https://superpwa.com/doc/test-pwa-on-desktop/)
+6. [Testing your PWA: Progressive Web Application](https://cloudqa.io/testing-your-pwa-progressive-web-application/)
 
 ## Jekyll
 https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
