@@ -125,6 +125,8 @@ https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 ## Authentication
 1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
 2. [okta-auth0](https://ponyfoo.com/articles/okta-auth0-and-the-goblet-of-identity)
+3. [OAuth 2.0 Form Post Response Mode](https://openid.net/specs/oauth-v2-form-post-response-mode-1_0.html)
+4. [Authorize access to web applications using OpenID Connect and Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-protocols-openid-connect-code)
 
 ## SSL
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
