@@ -99,6 +99,9 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 5. [Complete Guide to Test PWA on Desktop](https://superpwa.com/doc/test-pwa-on-desktop/)
 6. [Testing your PWA: Progressive Web Application](https://cloudqa.io/testing-your-pwa-progressive-web-application/)
 
+## Lerna
+https://github.com/amaurymartiny/cra-lerna-electron
+
 ## Jekyll
 https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
 
