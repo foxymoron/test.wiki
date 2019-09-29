@@ -101,6 +101,7 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 
 ## Lerna
 https://github.com/amaurymartiny/cra-lerna-electron
+https://nklayman.github.io/vue-cli-plugin-electron-builder/guide/guide.html#native-modules
 
 ## Jekyll
 https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
