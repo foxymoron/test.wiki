@@ -99,6 +99,11 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 5. [Complete Guide to Test PWA on Desktop](https://superpwa.com/doc/test-pwa-on-desktop/)
 6. [Testing your PWA: Progressive Web Application](https://cloudqa.io/testing-your-pwa-progressive-web-application/)
 
+## Vue
+1. [news.vuejs.org](https://news.vuejs.org/)
+2. [vuedose.tips](https://vuedose.tips/tips/improve-performance-on-large-lists-in-vue-js)
+3. [vue-community.org](https://vue-community.org/guide/)
+
 ## Lerna
 https://github.com/amaurymartiny/cra-lerna-electron
 https://nklayman.github.io/vue-cli-plugin-electron-builder/guide/guide.html#native-modules
