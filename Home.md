@@ -99,6 +99,9 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 5. [Complete Guide to Test PWA on Desktop](https://superpwa.com/doc/test-pwa-on-desktop/)
 6. [Testing your PWA: Progressive Web Application](https://cloudqa.io/testing-your-pwa-progressive-web-application/)
 
+## Ads
+1. [How to Use UTMs to Track Facebook Ads in Google Analytics](https://blog.tryadhawk.com/facebook-ads/facebook-utm-tracking-for-google-analytics/)
+
 ## Vue
 1. [news.vuejs.org](https://news.vuejs.org/)
 2. [vuedose.tips](https://vuedose.tips/tips/improve-performance-on-large-lists-in-vue-js)
