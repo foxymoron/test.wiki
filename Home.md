@@ -108,8 +108,12 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 3. [vue-community.org](https://vue-community.org/guide/)
 
 ## Lerna
-https://github.com/amaurymartiny/cra-lerna-electron
-https://nklayman.github.io/vue-cli-plugin-electron-builder/guide/guide.html#native-modules
+1. https://github.com/amaurymartiny/cra-lerna-electron
+2. https://nklayman.github.io/vue-cli-plugin-electron-builder/guide/guide.html#native-modules
+3. https://blog.angularindepth.com/release-management-in-angular-with-lerna-21b4ab417c59
+4. https://github.com/vuejs/vue-next
+5. https://github.com/vuejs/vue/blob/dev/package.json
+6. https://medium.com/@askjkrishna/scaffolding-a-project-using-lerna-and-lerna-changelog-cad6156f6f36
 
 ## Jekyll
 https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
