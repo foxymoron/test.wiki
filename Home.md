@@ -114,6 +114,8 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 4. https://github.com/vuejs/vue-next
 5. https://github.com/vuejs/vue/blob/dev/package.json
 6. https://medium.com/@askjkrishna/scaffolding-a-project-using-lerna-and-lerna-changelog-cad6156f6f36
+7. https://michaljanaszek.com/blog/lerna-conventional-commits#configureCommitlint
+8. https://samhogy.co.uk/2018/08/lerna-independent-mode-with-semver.html
 
 ## Jekyll
 https://pmarsceill.github.io/just-the-docs/docs/ui-components<br>
