@@ -99,6 +99,11 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 5. [Complete Guide to Test PWA on Desktop](https://superpwa.com/doc/test-pwa-on-desktop/)
 6. [Testing your PWA: Progressive Web Application](https://cloudqa.io/testing-your-pwa-progressive-web-application/)
 
+## Git
+1. http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html
+2. https://randyfay.com/content/rebase-workflow-git
+3. https://randyfay.com/node/89
+
 ## Ads
 1. [How to Use UTMs to Track Facebook Ads in Google Analytics](https://blog.tryadhawk.com/facebook-ads/facebook-utm-tracking-for-google-analytics/)
 
