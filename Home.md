@@ -1,5 +1,10 @@
 # Welcome to the test wiki!
 
+## TODO
+1. upgrade to vue cli 4
+2. Use storybook
+3. https://github.com/viljamis/vue-design-system
+
 ## CSS Rainbow Border:<br>
 border: 10px solid white;<br>
 border-image: linear-gradient(90deg, #00C0FF 0%, #FFCF00 49%, #FC4F4F 100%) 10% stretch;<br>
