@@ -1,9 +1,9 @@
 # Welcome to the test wiki!
 
 ## TODO
-1. upgrade to vue cli 4
-2. Use storybook
-3. https://github.com/viljamis/vue-design-system
+1. [x] upgrade to vue cli 4
+2. [] Use storybook
+3. [] https://github.com/viljamis/vue-design-system
 
 ## CSS Rainbow Border:<br>
 border: 10px solid white;<br>
