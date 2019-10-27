@@ -5,6 +5,10 @@
 2. [] Use storybook
 3. [] https://github.com/viljamis/vue-design-system
 
+## DevOps
+1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
+2. https://www.edureka.co/blog/devops-vs-agile-everything-you-need-to-know/
+
 ## CSS Rainbow Border:<br>
 border: 10px solid white;<br>
 border-image: linear-gradient(90deg, #00C0FF 0%, #FFCF00 49%, #FC4F4F 100%) 10% stretch;<br>
