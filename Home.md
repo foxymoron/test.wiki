@@ -4,6 +4,10 @@
 1. [x] upgrade to vue cli 4
 2. [] Use storybook
 3. [] https://github.com/viljamis/vue-design-system
+4. https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
+5. https://momentjs.com/docs/#/parsing/special-formats/
+6. https://kazupon.github.io/vue-i18n/introduction.html#sponsors
+7. https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
 
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
