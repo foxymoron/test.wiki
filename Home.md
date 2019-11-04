@@ -8,6 +8,7 @@
 5. https://momentjs.com/docs/#/parsing/special-formats/
 6. https://kazupon.github.io/vue-i18n/introduction.html#sponsors
 7. https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
+8. https://github.com/visionmedia/debug
 
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
