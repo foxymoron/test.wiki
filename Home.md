@@ -8,6 +8,7 @@
 5. https://momentjs.com/docs/#/parsing/special-formats/
 6. https://kazupon.github.io/vue-i18n/introduction.html#sponsors
 7. https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
+7. https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
 8. https://github.com/visionmedia/debug
 9. -- Dockerize, CI, CD, $emit override, aria support, l10n support, axios, idle activity checker
 10. --- remind function, snackbarportal
