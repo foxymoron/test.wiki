@@ -9,7 +9,8 @@
 6. https://kazupon.github.io/vue-i18n/introduction.html#sponsors
 7. https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
 8. https://github.com/visionmedia/debug
-9. Microservices / DevOps - Dockerize, CI, CD
+9. -- Dockerize, CI, CD, $emit override, aria support, l10n support, axios, idle activity checker
+10. --- remind function, snackbarportal
 
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
