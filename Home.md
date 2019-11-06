@@ -11,8 +11,8 @@
 7. [] https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
 8. [] https://github.com/visionmedia/debug
 9. [] Dockerize, CI, CD, 
-10. [] $emit override
-10. [] aria support, 
+*. [] $emit override
+*. [] aria support, 
 10. [] l10n support, 
 10. [] axios, 
 10. [] idle activity checker
