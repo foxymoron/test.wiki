@@ -2,7 +2,7 @@
 
 ## TODO
 1. [x] upgrade to vue cli 4
-*. [] Use storybook
+2. [] Use storybook
 *. [] https://github.com/viljamis/vue-design-system
 *. [] https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
 *. [] https://momentjs.com/docs/#/parsing/special-formats/
