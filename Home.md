@@ -3,21 +3,21 @@
 ## TODO
 1. [x] upgrade to vue cli 4
 2. [] Use storybook
-*. [] https://github.com/viljamis/vue-design-system
-*. [] https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
-*. [] https://momentjs.com/docs/#/parsing/special-formats/
-*. [] https://kazupon.github.io/vue-i18n/introduction.html#sponsors
-*. [] https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
-*. [] https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
-*. [] https://github.com/visionmedia/debug
-*. [] Dockerize, CI, CD, 
-*. [] $emit override
-*. [] aria support, 
-*. [] l10n support, 
-*. [] axios, 
-*. [] idle activity checker
-*. [] common remind function,
-*. [x] snackbarportal - toast service
+3. [] https://github.com/viljamis/vue-design-system
+4. [] https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
+5. [] https://momentjs.com/docs/#/parsing/special-formats/
+6. [] https://kazupon.github.io/vue-i18n/introduction.html#sponsors
+7. [] https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
+8. [] https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
+9. [] https://github.com/visionmedia/debug
+10. [] Dockerize, CI, CD, 
+11. [] $emit override
+12. [] aria support, 
+13. [] l10n support, 
+14. [] axios, 
+15. [] idle activity checker
+16. [] common remind function,
+17. [x] snackbarportal - toast service
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
