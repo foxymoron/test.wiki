@@ -13,6 +13,12 @@
 9. -- Dockerize, CI, CD, $emit override, aria support, l10n support, axios, idle activity checker
 10. --- remind function, snackbarportal
 
+## Vue vs React
+1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
+2. https://www.quora.com/Has-any-ReactJS-developer-learned-Vue-js-What-s-your-experience
+3. Github stars. Vue > React
+4. Github usedby. React > Vue
+
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
 2. https://www.edureka.co/blog/devops-vs-agile-everything-you-need-to-know/
