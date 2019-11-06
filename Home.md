@@ -18,6 +18,7 @@
 15. [] idle activity checker
 16. [] common remind function,
 17. [x] snackbarportal - toast service
+18. [] use prettierrc
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
