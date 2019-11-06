@@ -1,7 +1,7 @@
 # Welcome to the test wiki!
 
 ## TODO
-*. [x] upgrade to vue cli 4
+1. [x] upgrade to vue cli 4
 *. [] Use storybook
 *. [] https://github.com/viljamis/vue-design-system
 *. [] https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
