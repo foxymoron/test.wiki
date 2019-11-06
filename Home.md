@@ -12,7 +12,7 @@
 9. [] Better debug logs using https://github.com/visionmedia/debug
 10. [] Dockerize, CI, CD, 
 11. [] $emit override
-12. [] aria support, 
+12. [] aria support, https://vanseodesign.com/web-design/five-rules-aria-html/
 13. [] l10n support, 
 14. [] axios, 
 15. [] idle activity checker
