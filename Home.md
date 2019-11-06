@@ -4,14 +4,20 @@
 1. [x] upgrade to vue cli 4
 2. [] Use storybook
 3. [] https://github.com/viljamis/vue-design-system
-4. https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
-5. https://momentjs.com/docs/#/parsing/special-formats/
-6. https://kazupon.github.io/vue-i18n/introduction.html#sponsors
-7. https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
-7. https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
-8. https://github.com/visionmedia/debug
-9. -- Dockerize, CI, CD, $emit override, aria support, l10n support, axios, idle activity checker
-10. --- remind function, snackbarportal
+4. [] https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
+5. [] https://momentjs.com/docs/#/parsing/special-formats/
+6. [] https://kazupon.github.io/vue-i18n/introduction.html#sponsors
+7. [] https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
+7. [] https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
+8. [] https://github.com/visionmedia/debug
+9. [] Dockerize, CI, CD, 
+10. [] $emit override
+10. [] aria support, 
+10. [] l10n support, 
+10. [] axios, 
+10. [] idle activity checker
+10. [] common remind function,
+10. [x] snackbarportal - toast service
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
