@@ -23,6 +23,7 @@
 17. [x] snackbarportal - toast service
 18. [] use prettierrc
 19. [] Enable and use Gitlab Pages
+20. [] Use Google Analytics
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
