@@ -24,6 +24,7 @@
 18. [] use prettierrc
 19. [] Enable and use Gitlab Pages
 20. [] Use Google Analytics
+21. [] https://www.contributor-covenant.org/
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
