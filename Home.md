@@ -4,7 +4,7 @@
 1. [x] upgrade to vue cli 4
 2. [] Use storybook
 3. [] Use Design Tokens https://github.com/viljamis/vue-design-system
-5. [] Use MomentJS https://momentjs.com/docs/#/parsing/special-formats/
+5. [x] Use MomentJS https://momentjs.com/docs/#/parsing/special-formats/
 6. [] Better debug logs using https://github.com/visionmedia/debug
 7. [] Dockerize, CI, CD, 
 8. [] $emit override
