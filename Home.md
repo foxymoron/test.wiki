@@ -21,7 +21,7 @@
 12. [] idle activity checker
 13. [] common remind function,
 14. [x] snackbarportal - toast service
-15. [] ~~use prettierrc~~
+15. ~~[] use prettierrc~~
 16. [] Enable and use Gitlab Pages
 17. [] Use Google Analytics
 18. [] https://www.contributor-covenant.org/
