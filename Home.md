@@ -21,7 +21,7 @@
 12. [] idle activity checker
 13. [] common remind function,
 14. [x] snackbarportal - toast service
-15. ~~[] use prettierrc~~
+15. [x] ~~use prettierrc~~ : dint like it, conflicts with vue style guide, requires vscode plugin additional.
 16. [] Enable and use Gitlab Pages
 17. [] Use Google Analytics
 18. [] https://www.contributor-covenant.org/
