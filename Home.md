@@ -25,7 +25,7 @@
 16. [] Enable and use Gitlab Pages
 17. [] Use Google Analytics
 18. [] https://www.contributor-covenant.org/
-19. [] Use ThreeJS - Vibe Animation
+19. [x] Use ThreeJS - Vibe Animation
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
