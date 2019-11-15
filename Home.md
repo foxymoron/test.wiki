@@ -34,9 +34,23 @@
 4. Github usedby. React > Vue
 
 ## Project Management
-1. Github Issues, Labels, Milestones, Projects
-- [x] https://www.youtube.com/watch?v=ff5cBkPg-bQ
-2. Zenhub - Integrates with Github (Enterprise) https://www.zenhub.com/
+1. [Github](https://github.com/)
+- Solution: Cloud, On-Premise (Enterprise - paid)
+- Features: Issues, Labels, Milestones, Projects, PR, Wiki, Gists, Organizations
+- Love this. Must use Issues and Projects especially.
+- Excellent video => https://www.youtube.com/watch?v=ff5cBkPg-bQ
+- [] Need to check Organizations
+2. [Zenhub](https://www.zenhub.com/)
+- Solution: On-Premise (Enterprise - paid)
+- Integrates with Github (Enterprise) 
+- Extends Github with better Agile Project Management features
+3. [Gitlab](https://gitlab.com/)
+- Solution: Cloud, On-Premise (Enterprise - paid), On-Premise (Community Edition - free)
+- Like subgrouping in this which is not in Github.
+- UI is different than Github. Not so intuitive like Github.
+- Considering CE it's free, its more than good enough.
+- Has Issues, Labels, PR, Wiki, Snippets
+- [] Need to check Milestones, Projects
 
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
