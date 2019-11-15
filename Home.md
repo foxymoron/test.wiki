@@ -51,6 +51,12 @@
 - Considering CE it's free, its more than good enough.
 - Has Issues, Labels, PR, Wiki, Snippets
 - [] Need to check Milestones, Projects
+4. Workflow Strategies
+- Git: VCS that lets you create, destroy and combine branches with minimal effort.
+- Github Flow:
+ - Single Master branch where all released work lives.
+ - Create temporary Feature branches where new development takes place
+- Git Flow: 
 
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
