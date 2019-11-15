@@ -35,6 +35,7 @@
 
 ## Project Management
 1. Github Issues, Labels, Milestones, Projects
+- [] https://www.youtube.com/watch?v=ff5cBkPg-bQ
 2. Zenhub - Integrates with Github (Enterprise) https://www.zenhub.com/
 
 ## DevOps
