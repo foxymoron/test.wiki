@@ -1,4 +1,9 @@
-## Project Management
+## VCS
+- Git: Distributed VCS that lets you create, destroy and combine branches with minimal effort. (Love it!)
+- SVN: too simple. not flexible. don't like. outdated.
+- Perforce: too complex. hate it..
+
+## Git vendors
 1. [Github](https://github.com/)
 - Solution: Cloud, On-Premise (Enterprise - paid)
 - Features: Issues, Labels, Milestones, Projects, PR, Wiki, Gists, Organizations
@@ -16,15 +21,15 @@
 - Considering CE it's free, its more than good enough.
 - Has Issues, Labels, PR, Wiki, Snippets
 - [] Need to check Milestones, Projects
-4. Workflow Strategies
-- Git: VCS that lets you create, destroy and combine branches with minimal effort.
-- Github Flow: (for simple workflow)
+
+## Workflow Strategies
+1. Github Flow: (for simple workflow)
   * Relies on short-lived branches.
   * 1 `master` branch where all released work lives.
   * Create temporary `feature` branches where new development takes place.
   * When changes are ready for review, open a PR and discuss them.
   * When changes are approved, merge `feature` branch into `master` and delete `feature` branch. 
-- Git Flow: (for complex and robust workflow)
+2. Git Flow: (for complex and robust workflow)
   * Relies on long-lived branches.
   * Simultaneously developing new features while supporting current releases.
   * 2 Primary branches: `master` and `develop`.
