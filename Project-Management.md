@@ -1,7 +1,13 @@
 ## VCS
-- Git: Distributed VCS that lets you create, destroy and combine branches with minimal effort. (Love it!)
-- SVN: too simple. not flexible. don't like. outdated.
-- Perforce: too complex. hate it..
+- Git
+  * Distributed VCS that lets you create, destroy and combine branches with minimal effort.
+  * Love it.
+- SVN
+  * Centralized VCS. It' too simple. Not flexible. It's outdated.
+  * Don't like.
+- Perforce
+  * It's too complex.
+  * Hate it.
 
 ## Git vendors
 1. [Github](https://github.com/)
