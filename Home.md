@@ -33,6 +33,10 @@
 3. Github stars. Vue > React
 4. Github usedby. React > Vue
 
+## Project Management
+1. Github Issues, Labels, Milestones, Projects
+2. Zenhub - Integrates with Github (Enterprise) https://www.zenhub.com/
+
 ## DevOps
 1. https://www.edureka.co/blog/devops-roles-which-is-your-dream/
 2. https://www.edureka.co/blog/devops-vs-agile-everything-you-need-to-know/
