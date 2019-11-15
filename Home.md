@@ -1,32 +1,5 @@
 # Welcome to the test wiki!
 
-## TODO
-1. [x] upgrade to vue cli 4
-2. [] Use storybook
-3. [] Use Design Tokens https://github.com/viljamis/vue-design-system
-5. [x] Use MomentJS https://momentjs.com/docs/#/parsing/special-formats/
-6. [] Better debug logs using https://github.com/visionmedia/debug
-7. [] Dockerize, CI, CD, 
-8. [] $emit override
-9. [] aria support, 
-- https://medium.com/@emilymears/getting-started-with-web-accessibility-2c7632c3a8bd
-- https://vanseodesign.com/web-design/five-rules-aria-html/
-- https://medium.com/@emilymears/getting-started-with-web-accessibility-in-vue-17e2c4ea0842
-10. [] l10n support
-- https://kazupon.github.io/vue-i18n/introduction.html#sponsors
-- https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
-- https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
-- https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
-11. [] axios, 
-12. [] idle activity checker
-13. [] common remind function,
-14. [x] snackbarportal - toast service
-15. [x] ~~use prettierrc~~ : dint like it, conflicts with vue style guide, requires vscode plugin additional.
-16. [] Enable and use Gitlab Pages
-17. [] Use Google Analytics
-18. [] https://www.contributor-covenant.org/
-19. [x] Use ThreeJS - Vibe Animation
-
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
 2. https://www.quora.com/Has-any-ReactJS-developer-learned-Vue-js-What-s-your-experience
