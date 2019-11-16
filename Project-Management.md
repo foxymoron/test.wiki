@@ -46,16 +46,17 @@
   * `release` branches help you prepare the work on develop, that will be included in the next release version.
   * `hotfix` branches let you make critical changes to the master branch without impeding work on develop or the next 
 release.
-  * Developers create `feature` branches off of the `develop` branch and merge them back into `develop` when features are ready.
-  * When it is time to make a new production release you'll make a decision about which new features will be included in it.
-  * At that point in the `develop` branch, you start a `release` branch.
-  * This allows work to continue on `develop` without disrupting the preparations for releasing the new features to production.
-  * You may find that there are a few bugs to fix before releasing.
-  * It's ok to add the work to the `release` branch. Avoid adding new big features to existing `release` branch.
-  * When the release is ready, merge the `release` branch into `master` and tag it with a version number.
-  * Github recognizes tags in your project and lets you easily create `releases` from them.
-  * Now, all of the work that you merged into `develop`, prior to the `release` branch, is available in production as part of the newest release.
-  * You can safely merge any bug fixes in the `release` branch back into develop and then delete the `release` branch.
-  * Suppose a critical bug arises in production, you can create a `hotfix` branch off of master to address the bug immediately while planned work continues on develop.
-  * When the bug is fixed you can merge the `hotfix` branch into master, tag the work and create a new release.
-  * You'll also want to merge the `hotfix` branch back into develop or to the next `release` branch if one currently exists.
+  * Process:
+    * Developers create `feature` branches off of the `develop` branch and merge them back into `develop` when features are ready.
+    * When it is time to make a new production release you'll make a decision about which new features will be included in it.
+    * At that point in the `develop` branch, you start a `release` branch.
+    * This allows work to continue on `develop` without disrupting the preparations for releasing the new features to production.
+    * You may find that there are a few bugs to fix before releasing.
+    * It's ok to add the work to the `release` branch. Avoid adding new big features to existing `release` branch.
+    * When the release is ready, merge the `release` branch into `master` and tag it with a version number.
+    * Github recognizes tags in your project and lets you easily create `releases` from them.
+    * Now, all of the work that you merged into `develop`, prior to the `release` branch, is available in production as part of the newest release.
+    * You can safely merge any bug fixes in the `release` branch back into develop and then delete the `release` branch.
+    * Suppose a critical bug arises in production, you can create a `hotfix` branch off of master to address the bug immediately while planned work continues on develop.
+    * When the bug is fixed you can merge the `hotfix` branch into master, tag the work and create a new release.
+    * You'll also want to merge the `hotfix` branch back into develop or to the next `release` branch if one currently exists.
