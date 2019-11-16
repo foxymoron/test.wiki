@@ -24,6 +24,9 @@
 17. [] Use Google Analytics
 18. [] https://www.contributor-covenant.org/
 19. [x] Use ThreeJS - Vibe Animation
+20. [] Bixby 
+- https://www.youtube.com/watch?v=frq-avByAKU
+- https://www.youtube.com/watch?v=C-3TrIpFLn8
 
 ## old
 https://github.com/ably/wiki-site<br>
