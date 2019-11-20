@@ -34,6 +34,11 @@
 - https://www.youtube.com/watch?v=Vkp_Di2qbsc
 - https://aws.amazon.com/sdk-for-browser/
 - https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-browser-credentials-cognito.html
+23. [] Google Cloud Text To Speech
+- https://cloud.google.com/text-to-speech/docs/quickstart-client-libraries
+- https://github.com/googleapis/nodejs-text-to-speech/blob/master/samples/quickstart.js
+24. [] Google Cloud Speech To Text
+- https://cloud.google.com/speech-to-text/docs/streaming-recognize#speech-streaming-recognize-nodejs
 
 ## old
 https://github.com/ably/wiki-site<br>
