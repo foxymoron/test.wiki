@@ -15,7 +15,7 @@
 - https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
 - https://github.com/dobromir-hristov/vue-i18n-starter/tree/master/src
 - https://medium.com/hypefactors/add-i18n-and-manage-translations-of-a-vue-js-powered-website-73b4511ca69c
-11. [] axios, 
+11. [x] axios, 
 12. [] idle activity checker
 13. [] common remind function,
 14. [x] snackbarportal - toast service
@@ -28,7 +28,7 @@
 - https://www.youtube.com/watch?v=frq-avByAKU
 - https://www.youtube.com/watch?v=C-3TrIpFLn8
 21. [] https://medium.com/@GeorgePerry/finding-intent-to-buy-from-instagram-comments-with-tensorflow-js-3f764c132be7
-22. [] Polly
+22. [x] Polly
 - https://docs.aws.amazon.com/code-samples/latest/catalog/javascript-browserstart-polly.html.html
 - https://www.youtube.com/watch?v=Vkp_Di2qbsc
 - https://aws.amazon.com/sdk-for-browser/
