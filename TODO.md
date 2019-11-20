@@ -22,7 +22,8 @@
 15. [x] ~~use prettierrc~~ : dint like it, conflicts with vue style guide, requires vscode plugin additional.
 16. [] Enable and use Gitlab Pages
 17. [] Use Google Analytics
-18. [] https://www.contributor-covenant.org/
+18. [] CODE OF CONDUCT
+- https://www.contributor-covenant.org/
 19. [x] Use ThreeJS - Vibe Animation
 20. [] Bixby 
 - https://www.youtube.com/watch?v=frq-avByAKU
