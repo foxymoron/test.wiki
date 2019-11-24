@@ -39,6 +39,7 @@
 - https://github.com/googleapis/nodejs-text-to-speech/blob/master/samples/quickstart.js
 24. [] Google Cloud Speech To Text
 - https://cloud.google.com/speech-to-text/docs/streaming-recognize#speech-streaming-recognize-nodejs
+25. [] Kubernetes
 
 ## old
 https://github.com/ably/wiki-site<br>
