@@ -40,6 +40,8 @@
 24. [] Google Cloud Speech To Text
 - https://cloud.google.com/speech-to-text/docs/streaming-recognize#speech-streaming-recognize-nodejs
 25. [] Kubernetes
+26. [] FuzzySet String matching
+- https://github.com/Glench/fuzzyset.js
 
 ## old
 https://github.com/ably/wiki-site<br>
