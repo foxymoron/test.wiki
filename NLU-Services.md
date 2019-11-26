@@ -40,11 +40,11 @@
 - Pricing model: Free to test + Pay per device
 - Interface: On Device
 
-Benchmark Performance:
+Benchmark Performance: (2,3,4 very close)
 1. IBM Watson, Microsoft LUIS, Google api.ai
-2.1. Facebook Wit.ai, snips
-2.2. recast.ai
-2.3. Amazon Lex
+2. Facebook Wit.ai, snips
+3. recast.ai
+4. Amazon Lex
 
 Benchmark Price:
 1. Google api.ai, Facebook wit.ai
