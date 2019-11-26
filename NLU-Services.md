@@ -1,4 +1,4 @@
-## NLU Services
+## Services to choose from
 1. [api.ai (Google)](https://dialogflow.com/)
 - Launched: 2010 (acquired by Google in 2016)
 - Pricing model: free
