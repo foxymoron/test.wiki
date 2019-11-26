@@ -1,3 +1,4 @@
+## NLU Services
 1. [api.ai (Google)](https://dialogflow.com/)
 - Launched: 2010 (acquired by Google in 2016)
 - Pricing model: free
@@ -33,19 +34,22 @@
 - Pricing model: Free to test + Pay per device
 - Interface: On Device
 
-Benchmark Performance: (2,3,4 very close)
+## Benchmark Performance: (2,3,4 very close)
 1. IBM Watson, Microsoft LUIS, Google api.ai
 2. Facebook Wit.ai, snips
 3. recast.ai
 4. Amazon Lex
 
-Benchmark Price:
+## Benchmark Price:
 1. Google api.ai, Facebook wit.ai
 2. Microsoft LUIS, Amazon Lex
 3. IBM Watson
 
-Summary of superiority:
+## Summary of superiority:
 1. Google api.ai at price (free)
 2. Microsoft LUIS at speed (50% faster response)
 3. IBM Watson at performance (esp. at smaller datasets)
 4. Facebook wit.ai at extreme language coverage
+
+## References
+1. https://www.slideshare.net/KonstantinSavenkov/nlu-intent-detection-benchmark-by-intento-august-2017
