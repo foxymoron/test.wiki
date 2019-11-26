@@ -41,6 +41,7 @@
 - https://cloud.google.com/speech-to-text/docs/streaming-recognize#speech-streaming-recognize-nodejs
 - https://github.com/gridcellcoder/cloud-speech-and-vision-demos/blob/master/src/app/services/gcloud-speech/gcloud-speech.service.ts
 - https://github.com/gridcellcoder/cloud-speech-and-vision-demos/blob/master/speech-server/src/server.ts
+- http://www.jingpingji.com/blog/2015/8/4/transferring-sound-data-with-binaryjs-and-buffering-for-smooth-playbac
 25. [] Kubernetes
 26. [x] FuzzySet String matching
 - https://github.com/Glench/fuzzyset.js
