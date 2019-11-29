@@ -1,3 +1,7 @@
+## Dec 2019
+1. [] understand socket.io msg schema
+- https://github.com/phretaddin/schemapack
+
 ## Nov 2019
 1. [x] upgrade to vue cli 4
 2. [] Use storybook
