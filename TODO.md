@@ -1,6 +1,9 @@
 ## Dec 2019
 1. [] understand socket.io msg schema
 - https://github.com/phretaddin/schemapack
+2. [] understand socket.io redis
+- https://hackernoon.com/enforcing-a-single-web-socket-connection-per-user-with-node-js-socket-io-and-redis-65f9eb57f66a
+- https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-socket-io-redis-and-aws-fargate-4ed63fb1b681
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
