@@ -3,6 +3,8 @@
 - https://github.com/phretaddin/schemapack
 2. [] understand socket.io redis
 - https://hackernoon.com/enforcing-a-single-web-socket-connection-per-user-with-node-js-socket-io-and-redis-65f9eb57f66a
+3. [] realtime chat app with aws fargate
+- https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
 - https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-socket-io-redis-and-aws-fargate-4ed63fb1b681
 
 ## Nov 2019
