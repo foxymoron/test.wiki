@@ -6,6 +6,13 @@
 3. [] realtime chat app with aws fargate
 - https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
 - https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-socket-io-redis-and-aws-fargate-4ed63fb1b681
+4. Read
+- [] https://medium.com/@Mewsse/file-upload-with-socket-io-9d2d1229494
+- [] https://developers.google.com/web/fundamentals/media/recording-audio
+- [] http://hackingui.com/front-end/a-pure-css-solution-for-multiline-text-truncation/
+- [] https://socket.io/docs/rooms-and-namespaces/
+- [] https://stackoverflow.com/questions/6458083/get-the-clients-ip-address-in-socket-io
+- [] https://codeburst.io/dont-use-nodemon-there-are-better-ways-fc016b50b45e
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
