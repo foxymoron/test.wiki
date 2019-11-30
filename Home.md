@@ -194,6 +194,7 @@ https://medium.freecodecamp.org/if-youre-a-developer-transitioning-into-data-sci
 3. [Bootstrap Dashboard SB Admin 2 Vue](https://github.com/jadsonjs/sb-admin-2-vue)
 4. [Bootstrap Dashboard Admindek](https://colorlib.com//polygon/admindek/default/index.html)
 5. [Bootstrap Dashboard Adminty](https://colorlib.com//polygon/adminty/default/index.html)
+6. [CoreUI Dashboard](https://github.com/coreui/coreui-free-vue-admin-template/)
 
 ## Internationalization Localization
 1. [Setting language with i18n by OS language in Vue router + Vuex](https://itnext.io/setting-language-with-i18n-by-os-language-in-vue-router-vuex-e42c9318c9ec)
