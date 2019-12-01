@@ -1,2 +1,46 @@
 # JavaScript
-1. Optional_chaining
+
+# Upcoming ES2020 Features (Experimental)
+## Private fields in classes.
+```javascript
+class Counter {
+  #x = 0;
+  increment() {
+    this.#x++;
+  }
+  decrement() {
+    this.#x--;
+  }
+  getNum(){
+    return this.#x;
+  }
+}
+const c = new Counter();
+c.increment(); // 1
+c.decrement(); // 0
+c.getNum(); // 0
+c.#x; // Uncaught SyntaxError: Private field '#x'
+```
+
+## Optional Chaining Operator
+```javascript
+// old school
+const val = obj.prop1 &&
+  obj.prop1.prop2 &&
+  obj.prop1.prop2 &&
+  obj.prop1.prop2.prop3 &&
+  obj.prop1.prop2.prop3.prop4 &&
+  obj.prop1.prop2.prop3.prop4.prop5;
+
+// new proposed way
+const val = obj?.prop1?.prop2?.prop3?.prop4?.prop5
+```
+
+## Nullish Coalescing Operator
+```javascript
+// old school
+const y = x || 500; // fails when x is falsy like 0, false etc...
+
+// new proposed way
+const y = x ?? 500; // activates only for null/undefined
+```
