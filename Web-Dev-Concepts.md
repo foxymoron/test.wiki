@@ -1,7 +1,17 @@
 # JavaScript
 
-# Upcoming ES2020 Features (Experimental)
-## Private fields in classes.
+## ES6 Features (Must Know)
+1. Object destructuring
+2. Rest parameters
+3. Spread operator
+4. Arrow functions
+5. class / super / extends
+6. import / export / default / *
+7. 
+
+## Upcoming ES2020 Features (Experimental)
+
+### Private fields in classes.
 ```javascript
 class Counter {
   #x = 0;
@@ -22,7 +32,7 @@ c.getNum(); // 0
 c.#x; // Uncaught SyntaxError: Private field '#x'
 ```
 
-## Optional Chaining Operator
+### Optional Chaining Operator
 ```javascript
 // old school
 const val = obj.prop1 &&
@@ -36,7 +46,7 @@ const val = obj.prop1 &&
 const val = obj?.prop1?.prop2?.prop3?.prop4?.prop5
 ```
 
-## Nullish Coalescing Operator
+### Nullish Coalescing Operator
 ```javascript
 // old school
 const y = x || 500; // fails when x is falsy like 0, false etc...
