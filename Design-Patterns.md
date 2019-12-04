@@ -1,5 +1,9 @@
 # Def
-> a general, reusable solution to a commonly occurring problem in software design.
+> A general, reusable solution to a commonly occurring problem in software design.
+
+# History
+- Design Patterns: Elements Of Reusable Object-Oriented Software written by Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides — the famous Gang of Four (GoF) — was instrumental in pushing the formalised concept of design patterns in software engineering.
+- There are the Classic 23 Patterns introduced by GoF.
 
 # Categories
 Design patterns are categorized into 3 major groups:
