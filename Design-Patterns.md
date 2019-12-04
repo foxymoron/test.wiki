@@ -14,28 +14,14 @@ Design patterns are categorized into 3 major groups:
  - concerned with improving communication between dissimilar objects.
 
 ## Creational Design Patterns
-1. Constructor Pattern
-2. Factory Pattern
-3. Prototype Pattern
-4. Singleton Pattern
+![](https://miro.medium.com/max/1344/1*wPH4aXJ_Arv4jnliLUySyQ.png)
+
 
 ## Structural Design Patterns
-1. Adapter Pattern
-2. Composite Pattern
-3. Decorator Pattern
-4. Façade Pattern
-5. Flyweight Pattern
-6. Proxy Pattern
+![](https://miro.medium.com/max/1364/1*pD3iU_fQx56oDlIMMBnbNw.png)
 
 ## Behavioral Design Patterns
-1. Chain of Responsibility Pattern
-2. Command Pattern
-3. Iterator Pattern
-4. Mediator Pattern
-5. Observer Pattern
-6. State Pattern
-7. Strategy Pattern
-8. Template Pattern
+![](https://miro.medium.com/max/1346/1*weYSJ2_ZxVY8yZ8reEGq6g.png)
 
 ### References:
 - https://medium.com/better-programming/javascript-design-patterns-25f0faaaa15
