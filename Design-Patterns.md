@@ -36,3 +36,6 @@ Design patterns are categorized into 3 major groups:
 6. State Pattern
 7. Strategy Pattern
 8. Template Pattern
+
+### References:
+- https://medium.com/better-programming/javascript-design-patterns-25f0faaaa15
