@@ -1,5 +1,16 @@
 # JavaScript
 
+## Concepts
+1. Hoisting
+2. Closures
+3. Prototypes
+4. Prototypal inheritance
+5. Event Loop
+6. Double bang !!
+7. Short circuiting
+8. Currying
+9. Promises
+
 ## ES6 Features (Must Know)
 1. Object destructuring
 2. Rest parameters
