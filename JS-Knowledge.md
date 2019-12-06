@@ -1,6 +1,5 @@
-# JavaScript
 
-## Concepts
+## Basic stuff
 1. Hoisting
 2. Closures
 3. Prototypes
