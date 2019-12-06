@@ -65,3 +65,6 @@ const y = x || 500; // fails when x is falsy like 0, false etc...
 // new proposed way
 const y = x ?? 500; // activates only for null/undefined
 ```
+
+References:
+1. https://github.com/getify/You-Dont-Know-JS
