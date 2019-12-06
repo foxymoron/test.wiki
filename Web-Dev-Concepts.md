@@ -67,4 +67,4 @@ const y = x ?? 500; // activates only for null/undefined
 ```
 
 References:
-1. https://github.com/getify/You-Dont-Know-JS
+- https://github.com/getify/You-Dont-Know-JS
