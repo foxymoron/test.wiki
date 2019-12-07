@@ -9,6 +9,10 @@
 7. Short circuiting
 8. Currying
 9. Promises
+10. IIFE
+11. Function declaration vs Function expression
+12. Named vs anonymous Functions
+13. Higher Order Functions
 
 ## ES6 Features (Must Know)
 1. Object destructuring
