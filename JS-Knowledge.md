@@ -13,6 +13,7 @@
 11. Function declaration vs Function expression
 12. Named vs anonymous Functions
 13. Higher Order Functions
+14. Lexical scoping
 
 ## ES6 Features (Must Know)
 1. Object destructuring
