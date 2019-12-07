@@ -14,6 +14,7 @@
 12. Named vs anonymous Functions
 13. Higher Order Functions
 14. Lexical scoping
+15. call, apply, bind
 
 ## ES6 Features (Must Know)
 1. Object destructuring
