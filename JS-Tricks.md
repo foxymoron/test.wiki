@@ -1,3 +1,68 @@
+## Double Asterisks (**) — Exponentiation
+```javascript
+2 ** 3 === Math.pow(2, 3) // 8
+-(2 ** 2) === -Math.pow(2, 2) // -4
+10 ** -1 === Math.pow(10, -1) // 0.1
+```
+
+## Tilde(~) — Bitwise NOT
+```javascript
+// The formula is actually dead simple. If an integer is K, ~K becomes -(K + 1)
+~9 => -(9 + 1) => -10
+~-10 => -(-10 + 1) => 9
+```
+
+## Double Tilde(~~) — Math.floor
+```javascript
+// once we put a tilde at the beginning of a number, 
+// the float numbers that are on the right side of the decimal point(.) are ignored
+// A single tilde(~) is a bitwise NOT for a number. 
+// And it’s MSG, most significant bit, is changed from positive to negative, or from negative to positive. 
+// With the result of a single tilde, we just put in an extra tilde to put it back to the original sign-number.
+~5.5 => -6
+~-6 => 5
+~~5.5 === Math.floor(5.5) // true
+```
+
+## Double Period(..) With toString
+```javascript
+// converting a decimal number to a binary number
+// toString is a typical way to change the decimal to the binary
+5..toString(2) // '101'
+Number(5).toString(2) === 5..toString(2) // true
+```
+
+## IIFE With Operators
+```javascript
+const msg = [];
+
++function(){
+   msg.push('Hello');
+}()
+
+-function() {
+  msg.push('World');
+}()
+
+~function(){
+  msg.push('!');
+}()
+
+~~function() {
+  msg.push('My name');
+}()
+
+!function() {
+  msg.push('is');
+}()
+
+!!function() {
+  msg.push('Moon');
+}()
+
+console.log(msg.join(' ')); // Hello World ! My name is Moon
+```
+
 ## Swap Two Values Without Temporary Variables
 ```javascript
 // Solution for Integers Only 
