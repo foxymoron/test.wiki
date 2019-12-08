@@ -103,3 +103,7 @@ b = (function(a){ return a })(a, a=b);
 // ES6+ method
 [a, b] = [b, a]
 ```
+
+References:
+- https://medium.com/better-programming/a-list-of-interesting-operators-in-javascript-22fdacfbbce9
+- https://medium.com/better-programming/how-swap-two-values-without-temporary-variables-using-javascript-8bb28f96b5f6
