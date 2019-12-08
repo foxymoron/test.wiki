@@ -23,7 +23,7 @@
 4. Arrow functions
 5. class / super / extends
 6. import / export / default / *
-7. 
+7. async / await
 
 ## Upcoming ES2020 Features (Experimental)
 
