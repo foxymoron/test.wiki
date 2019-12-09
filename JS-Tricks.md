@@ -1,9 +1,5 @@
-## WTF Moments
+## Insidious try..catch
 ```javascript
-
-
-// *************
-// Insidious try..catch
 (() => {
   try {
     return 2;
@@ -12,10 +8,10 @@
   }
 })();
 // -> 3
-// ------------
+```
 
-// *************
-// Labels
+## Labels
+```javascript
 foo: {
   console.log("first");
   break foo;
@@ -23,36 +19,36 @@ foo: {
 }
 // > first
 // -> undefined
-// ------------
+```
 
-// *************
-// Dots and spreading
+## Dots and spreading
+```javascript
 [...[..."..."]].length; // -> 3
-// ------------
+```
 
-// *************
-// Destructuring with default values
+## Destructuring with default values
+```javascript
 let x, { x: y = 1 } = { x };
 y; // -> 1
-// ------------
+```
 
-// *************
-// a constructor property
+## a constructor property
+```javascript
 const c = "constructor";
 c[c][c]('console.log("WTF?")')(); // > WTF?
 
 // c.constructor.constructor
 // Call the Function constructor and pass the body of new function as an argument
 // call this anonymous function The result is console-logging a string 'WTF?'
-// ------------
+```
 
-// *************
-// call call call
+## call call call
+```javascript
 console.log.call.call.call.call.call.apply(a => a, [1, 2]); // 2
-// ------------
+```
 
-// *************
-// Calling functions with backticks
+## Calling functions with backticks
+```javascript
 function f(...args) {
   return args;
 }
@@ -64,10 +60,10 @@ f`true is ${true}, false is ${false}, array is ${[1, 2, 3]}`;
 // ->   true,
 // ->   false,
 // ->   [ 1, 2, 3 ] ]
-// ------------
+```
 
-// *************
-// Comparison of three numbers
+## Comparison of three numbers
+```javascript
 1 < 2 < 3; // -> true
 3 > 2 > 1; // -> false
 
@@ -78,24 +74,24 @@ f`true is ${true}, false is ${false}, array is ${[1, 2, 3]}`;
 // 3 > 2 > 1; // 3 > 2 -> true
 // true > 1; // true -> 1
 // 1 > 1; // -> false
-// ------------
+```
 
-// *************
-// Minimal value is greater than zero
+## Minimal value is greater than zero
+```javascript
 Number.MIN_VALUE > 0; // -> true
 // Number.MIN_VALUE is 5e-324, i.e. the smallest positive number that can be represented within float precision, 
 // i.e. that's as close as you can get to zero. It defines the best resolution that floats can give you.
-// ------------
+```
 
-// *************
-// Trailing commas in array
+## Trailing commas in array
+```javascript
 let a = [, , ,];
 a.length; // -> 3
 a.toString(); // -> ',,'
-// ------------
+```
 
-// *************
-// FAIL
+## FAIL
+```javascript
 (![] + [])[+[]] +
   (![] + [])[+!+[]] +
   ([![]] + [][[]])[+!+[] + [+[]]] +
@@ -105,22 +101,22 @@ a.toString(); // -> ',,'
 // ![]; // -> false
 // "false"[0]; // -> 'f'
 // i in fail is grabbed by generating the string 'falseundefined' and grabbing the element on index ['10']
-// ------------
+```
 
-// *************
-// BANANA
+## BANANA
+```javascript
 ('b' + 'a' + + 'a' + 'a').toLowerCase(); // banana
 // +'a' evaluates to NaN and then remaining are concatenated and lowercased
-// ------------
+```
 
-// *************
-// Adding arrays
+## Adding arrays
+```javascript
 [1,2,3] + [4,5,6]; // 1,2,34,5,6
 // array's toString method is called before addition, then concatenate strings
-// ------------
+```
 
-// *************
-// parseInt() function
+## parseInt() function
+```javascript
 parseInt(null, 24); // 23
 parseInt('unll',24)); // NaN 
 
@@ -130,10 +126,20 @@ parseInt('unll',24)); // NaN
 // The value of the letter "n" in this number system is 23. Hence the result is printed as 23.
 // parseInt will continue parsing character-by-character until it hits a character it doesn't know.
 // 'unll' is a random word will return 'NaN' as the character 'u' is unknown to the base 24 number system.
-// ------------
 
-// *************
-// floating point precision
+parseInt(0.000001); // -> 0
+parseInt(0.0000001); // -> 1
+parseInt(1 / 1999999); // -> 5
+
+// ParseInt takes a string argument and returns an integer of the specified radix. 
+// ParseInt also strips anything after and including the first non-digit in the string parameter.
+// 0.000001 is converted to a string "0.000001" and the parseInt returns 0.
+// When 0.0000001 is converted to a string it is treated as "1e-7" and hence parseInt returns 1.
+// 1/1999999 is interpreted as 5.00000250000125e-7 and parseInt returns 5.
+```
+
+## floating point precision
+```javascript
 0.1 + 0.2 === 0.3; // false, actually its equal to 0.30000000000000004
 // constants 0.2 and 0.3 in your program are actually approximations to their true values
 // closest double to 0.2 is larger than the rational number 0.2 
@@ -143,10 +149,6 @@ parseInt('unll',24)); // NaN
 // avoid === or == floating point numbers
 // instead try to use
 if (abs(x - y) < toleranceValue) { ... }
-// ------------
-
-
-
 ```
 
 ## Object APIs
