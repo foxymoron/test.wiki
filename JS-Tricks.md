@@ -1,3 +1,37 @@
+## WTF Moments
+```javascript
+// BANANA
+('b' + 'a' + + 'a' + 'a').toLowerCase(); // banana
+
+// Adding arrays
+[1,2,3] + [4,5,6]; // 1,2,34,5,6
+
+// parseInt() function
+parseInt(null, 24); // 23
+parseInt('unll',24)); // NaN 
+
+// null is converted to the string "null" and then converted to a number with base 24. 
+// The letter "n" is added to the numeral in base 24. 
+// base-24 system: 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,G,H,I,J,K,L,M,N
+// The value of the letter "n" in this number system is 23. Hence the result is printed as 23.
+// parseInt will continue parsing character-by-character until it hits a character it doesn't know.
+// 'unll' is a random word will return 'NaN' as the character 'u' is unknown to the base 24 number system.
+
+// floating point precision
+0.1 + 0.2 === 0.3; // false, actually its equal to 0.30000000000000004
+// constants 0.2 and 0.3 in your program are actually approximations to their true values
+// closest double to 0.2 is larger than the rational number 0.2 
+// but that the closest double to 0.3 is smaller than the rational number 0.3. 
+// Hence, the sum of 0.1 and 0.2 winds up being larger than the rational number 0.3
+// note that this is not a JavaScript problem, its a C problem and exists in other languages as well.
+// avoid === or == floating point numbers
+// instead try to use
+if (abs(x - y) < toleranceValue) { ... }
+
+
+
+```
+
 ## Object APIs
 ```javascript
 // Object.entries
