@@ -1,3 +1,42 @@
+## Object APIs
+```javascript
+// Object.entries
+const credits = { producer: 'John', director: 'Jane', assistant: 'Peter' };
+const arr = Object.entries(credits);
+console.log(arr);
+
+/** Output:
+[ [ 'producer', 'John' ],
+  [ 'director', 'Jane' ],
+  [ 'assistant', 'Peter' ]
+]
+**/
+
+// Object.values
+const credits = { producer: 'John', director: 'Jane', assistant: 'Peter' };
+const arr = Object.values(credits);
+console.log(arr);
+
+/** Output:
+[ 'John', 'Jane', 'Peter' ]
+**/
+
+// @primer: Object.entries and Object.values are useful. Now we don't have to do Object.keys(obj).forEach(o => obj[o])
+```
+
+## Converting a String into a Number
+```javascript
+// longhand
+const num1 = parseInt('100');
+const num2 =  parseFloat('100.01');
+
+// Shorthand
+const num1 = +'100'; // converts to int data type
+const num2 =  +'100.01'; // converts to float data type
+
+// @primer: handy replacement for quick conversion without parseInt, parseFloat
+```
+
 ## Decimal Base Exponents
 ```javascript
 // a fancy way to write numbers without the trailing zeros
@@ -10,6 +49,9 @@ for (let i = 0; i < 1e7; i++) {}
 1e3 === 1000;
 1e4 === 10000;
 1e5 === 100000;
+2e7 === 20000000;
+
+// @primer: handy replacement to write numbers without trailing zeros
 ```
 
 ## Double Asterisks (**) — Exponentiation
@@ -17,6 +59,8 @@ for (let i = 0; i < 1e7; i++) {}
 2 ** 3 === Math.pow(2, 3) // 8
 -(2 ** 2) === -Math.pow(2, 2) // -4
 10 ** -1 === Math.pow(10, -1) // 0.1
+
+// @primer: handy replacement for Math.pow
 ```
 
 ## Tilde(~) — Bitwise NOT
@@ -34,6 +78,8 @@ if (~array.indexOf(4)) // true
 if (array.includes(3)) // true
 // new way find
 if (array.find(val => val === 2)) // true
+
+// @primer: useful for checking if a value is in an Array
 ```
 
 ## Double Tilde(~~) — Math.floor
@@ -46,6 +92,8 @@ if (array.find(val => val === 2)) // true
 ~5.5 => -6
 ~-6 => 5
 ~~5.5 === Math.floor(5.5) // true
+
+// @primer: its a handy replacement for Math.floor and faster also
 ```
 
 ## Double Period(..) With toString
@@ -54,6 +102,8 @@ if (array.find(val => val === 2)) // true
 // toString is a typical way to change the decimal to the binary
 5..toString(2) // '101'
 Number(5).toString(2) === 5..toString(2) // true
+
+// @primer: useful for converting decimal to binary string
 ```
 
 ## IIFE With Operators
