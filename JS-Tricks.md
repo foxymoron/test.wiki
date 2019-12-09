@@ -1,6 +1,6 @@
 ## Decimal Base Exponents
-- a fancy way to write numbers without the trailing zeros
 ```javascript
+// a fancy way to write numbers without the trailing zeros
 for (let i = 0; i < 1e7; i++) {}
 
 // All the below will evaluate to true
@@ -57,15 +57,14 @@ Number(5).toString(2) === 5..toString(2) // true
 ```
 
 ## IIFE With Operators
-- self executing IIFE
-- You can also use any unary operator (!, +, -, ~) to self-execute a function.
 ```javascript
 const msg = [];
 
-// IIFE
+// self executing IIFE
 (function() {})()
 
 // self calling anonymous functions with unary operators
+// You can also use any unary operator (!, +, -, ~) to self-execute a function.
 +function(){
    msg.push('Hello');
 }()
