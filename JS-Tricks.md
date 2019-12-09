@@ -2,9 +2,11 @@
 ```javascript
 // BANANA
 ('b' + 'a' + + 'a' + 'a').toLowerCase(); // banana
+// +'a' evaluates to NaN and then remaining are concatenated and lowercased
 
 // Adding arrays
 [1,2,3] + [4,5,6]; // 1,2,34,5,6
+// array's toString method is called before addition, then concatenate strings
 
 // parseInt() function
 parseInt(null, 24); // 23
