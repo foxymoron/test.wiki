@@ -1,6 +1,51 @@
 ## WTF Moments
 ```javascript
 
+
+// *************
+// Insidious try..catch
+(() => {
+  try {
+    return 2;
+  } finally {
+    return 3;
+  }
+})();
+// -> 3
+// ------------
+
+// *************
+// Labels
+foo: {
+  console.log("first");
+  break foo;
+  console.log("second");
+}
+// > first
+// -> undefined
+// ------------
+
+// *************
+// Dots and spreading
+[...[..."..."]].length; // -> 3
+// ------------
+
+// *************
+// Destructuring with default values
+let x, { x: y = 1 } = { x };
+y; // -> 1
+// ------------
+
+// *************
+// a constructor property
+const c = "constructor";
+c[c][c]('console.log("WTF?")')(); // > WTF?
+
+// c.constructor.constructor
+// Call the Function constructor and pass the body of new function as an argument
+// call this anonymous function The result is console-logging a string 'WTF?'
+// ------------
+
 // *************
 // call call call
 console.log.call.call.call.call.call.apply(a => a, [1, 2]); // 2
@@ -290,5 +335,6 @@ b = (function(a){ return a })(a, a=b);
 ```
 
 References:
+- https://github.com/denysdovhan/wtfjs/blob/master/README.md
 - https://medium.com/better-programming/a-list-of-interesting-operators-in-javascript-22fdacfbbce9
 - https://medium.com/better-programming/how-swap-two-values-without-temporary-variables-using-javascript-8bb28f96b5f6
