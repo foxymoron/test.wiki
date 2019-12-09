@@ -72,6 +72,15 @@ f("a"); // -> Uncaught ReferenceError: arguments is not defined
   }
 })();
 // -> 3
+
+// If the return in the try block is reached, 
+// it transfers control to the finally block, 
+// and the function eventually returns normally (not a throw).
+
+// If an exception occurs, but then the code reaches a return from the catch block, 
+// control is transferred to the finally block and the function eventually returns normally (not a throw).
+
+// it's best to avoid using return in finally
 ```
 
 ## Labels
