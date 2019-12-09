@@ -1,3 +1,67 @@
+
+## Chaining assignments on object
+```javascript
+var foo = {n: 1};
+var bar = foo;
+
+foo.x = foo = {n: 2};
+
+foo.x // -> undefined
+foo   // -> {n: 2}
+bar   // -> {n: 1, x: {n: 2}}
+
+// Foo and bar references the same object {n: 1}, and lvalues are resolved before assignations. 
+// foo = {n: 2} is creating a new object, and so foo is updated to reference that new object. 
+// The trick here is foo in foo.x = ... as a lvalue was resolved beforehand 
+// and still reference the old foo = {n: 1} object and update it by adding the x value. 
+// After that chain assignments, bar still reference the old foo object, 
+// but foo reference the new {n: 2} object, where x is not existing.
+```
+
+## Arrow functions
+```javascript
+let f = () => {
+  this.a = 1;
+};
+new f(); // -> TypeError: f is not a constructor
+
+// Arrow functions cannot be used as constructors and will throw an error when used with new. 
+// Because has a lexical this, and do not have a prototype property, so it would not make much sense.
+
+let f = () => arguments;
+f("a"); // -> Uncaught ReferenceError: arguments is not defined
+
+// Arrow functions are a lightweight version of regular functions with a focus on being short and lexical this. 
+// At the same time arrow functions do not provide a binding for the arguments object.
+```
+
+## Tricky return
+```javascript
+(function() {
+  return
+  {
+    b: 10;
+  }
+})(); // -> undefined
+
+// return and the returned expression must be in the same line
+// This is because of a concept called Automatic Semicolon Insertion, 
+// which automagically inserts semicolons after most newlines
+```
+
+## Magically increasing numbers
+```javascript
+999999999999999; // -> 999999999999999
+9999999999999999; // -> 10000000000000000
+
+10000000000000000; // -> 10000000000000000
+10000000000000000 + 1; // -> 10000000000000000
+10000000000000000 + 1.1; // -> 10000000000000002
+
+// This is caused by IEEE 754-2008 standard for Binary Floating-Point Arithmetic. 
+// At this scale, it rounds to the nearest even number
+```
+
 ## Insidious try..catch
 ```javascript
 (() => {
@@ -141,11 +205,14 @@ parseInt(1 / 1999999); // -> 5
 ## floating point precision
 ```javascript
 0.1 + 0.2 === 0.3; // false, actually its equal to 0.30000000000000004
+
 // constants 0.2 and 0.3 in your program are actually approximations to their true values
 // closest double to 0.2 is larger than the rational number 0.2 
 // but that the closest double to 0.3 is smaller than the rational number 0.3. 
 // Hence, the sum of 0.1 and 0.2 winds up being larger than the rational number 0.3
-// note that this is not a JavaScript problem, its a C problem and exists in other languages as well.
+// This problem is so known that there is even a website called 0.30000000000000004.com. 
+// It occurs in every language that uses floating-point math, not just JavaScript.
+
 // avoid === or == floating point numbers
 // instead try to use
 if (abs(x - y) < toleranceValue) { ... }
