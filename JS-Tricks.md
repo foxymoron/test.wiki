@@ -10,6 +10,16 @@
 // The formula is actually dead simple. If an integer is K, ~K becomes -(K + 1)
 ~9 => -(9 + 1) => -10
 ~-10 => -(-10 + 1) => 9
+// use cases (Checking if a value is in an Array)
+// old way indexOf and -1 check
+const array = [0, 1, 2, 3, 4];
+if (array.indexOf(5) !== -1) // true
+// new way bitwise
+if (~array.indexOf(4)) // true
+// new way includes
+if (array.includes(3)) // true
+// new way find
+if (array.find(val => val === 2)) // true
 ```
 
 ## Double Tilde(~~) — Math.floor
@@ -33,9 +43,15 @@ Number(5).toString(2) === 5..toString(2) // true
 ```
 
 ## IIFE With Operators
+- self executing IIFE
+- You can also use any unary operator (!, +, -, ~) to self-execute a function.
 ```javascript
 const msg = [];
 
+// IIFE
+(function() {})()
+
+// self calling anonymous functions with unary operators
 +function(){
    msg.push('Hello');
 }()
