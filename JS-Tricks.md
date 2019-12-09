@@ -1,13 +1,80 @@
 ## WTF Moments
 ```javascript
+
+// *************
+// call call call
+console.log.call.call.call.call.call.apply(a => a, [1, 2]); // 2
+// ------------
+
+// *************
+// Calling functions with backticks
+function f(...args) {
+  return args;
+}
+f(1, 2, 3); // -> [ 1, 2, 3 ]
+
+// you can call any function with backticks (Tagged template literals)
+f`true is ${true}, false is ${false}, array is ${[1, 2, 3]}`;
+// -> [ [ 'true is ', ', false is ', ', array is ', '' ],
+// ->   true,
+// ->   false,
+// ->   [ 1, 2, 3 ] ]
+// ------------
+
+// *************
+// Comparison of three numbers
+1 < 2 < 3; // -> true
+3 > 2 > 1; // -> false
+
+// 1 < 2 < 3; // 1 < 2 -> true
+// true < 3; // true -> 1
+// 1 < 3; // -> true
+
+// 3 > 2 > 1; // 3 > 2 -> true
+// true > 1; // true -> 1
+// 1 > 1; // -> false
+// ------------
+
+// *************
+// Minimal value is greater than zero
+Number.MIN_VALUE > 0; // -> true
+// Number.MIN_VALUE is 5e-324, i.e. the smallest positive number that can be represented within float precision, 
+// i.e. that's as close as you can get to zero. It defines the best resolution that floats can give you.
+// ------------
+
+// *************
+// Trailing commas in array
+let a = [, , ,];
+a.length; // -> 3
+a.toString(); // -> ',,'
+// ------------
+
+// *************
+// FAIL
+(![] + [])[+[]] +
+  (![] + [])[+!+[]] +
+  ([![]] + [][[]])[+!+[] + [+[]]] +
+  (![] + [])[!+[] + !+[]]; // -> fail
+
+// ![] + []; // -> 'false'
+// ![]; // -> false
+// "false"[0]; // -> 'f'
+// i in fail is grabbed by generating the string 'falseundefined' and grabbing the element on index ['10']
+// ------------
+
+// *************
 // BANANA
 ('b' + 'a' + + 'a' + 'a').toLowerCase(); // banana
 // +'a' evaluates to NaN and then remaining are concatenated and lowercased
+// ------------
 
+// *************
 // Adding arrays
 [1,2,3] + [4,5,6]; // 1,2,34,5,6
 // array's toString method is called before addition, then concatenate strings
+// ------------
 
+// *************
 // parseInt() function
 parseInt(null, 24); // 23
 parseInt('unll',24)); // NaN 
@@ -18,7 +85,9 @@ parseInt('unll',24)); // NaN
 // The value of the letter "n" in this number system is 23. Hence the result is printed as 23.
 // parseInt will continue parsing character-by-character until it hits a character it doesn't know.
 // 'unll' is a random word will return 'NaN' as the character 'u' is unknown to the base 24 number system.
+// ------------
 
+// *************
 // floating point precision
 0.1 + 0.2 === 0.3; // false, actually its equal to 0.30000000000000004
 // constants 0.2 and 0.3 in your program are actually approximations to their true values
@@ -29,6 +98,7 @@ parseInt('unll',24)); // NaN
 // avoid === or == floating point numbers
 // instead try to use
 if (abs(x - y) < toleranceValue) { ... }
+// ------------
 
 
 
