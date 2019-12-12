@@ -13,6 +13,7 @@
 - [] https://socket.io/docs/rooms-and-namespaces/
 - [] https://stackoverflow.com/questions/6458083/get-the-clients-ip-address-in-socket-io
 - [] https://codeburst.io/dont-use-nodemon-there-are-better-ways-fc016b50b45e
+- [] https://medium.com/bauer-kirch/a-domain-driven-vue-js-architecture-77771c20f0da
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
