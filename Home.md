@@ -1,5 +1,7 @@
 # Welcome to the test wiki!
 
+
+
 ## Face Recognition
 1. https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07
 
@@ -8,6 +10,13 @@
 2. https://medium.com/canal-tech/how-video-streaming-works-on-the-web-an-introduction-7919739f7e1
 3. https://medium.com/@alexcambose/webcam-live-streaming-with-websockets-and-base64-64b1b4992db8
 4. https://blog.bitsrc.io/build-a-webcam-communication-app-using-webrtc-9737384e84be
+
+## Vue
+1. [news.vuejs.org](https://news.vuejs.org/)
+2. [vuedose.tips](https://vuedose.tips/tips/improve-performance-on-large-lists-in-vue-js)
+3. [vue-community.org](https://vue-community.org/guide/)
+4. [Vue-js-Project-Folder-Structure](https://kruties-diagrams.s3-ap-southeast-2.amazonaws.com/vuejs/Vue-js-Project-Folder-Structure.pdf)
+5. [Nuxt-Js-Universal-Code-Structure](https://s3-ap-southeast-2.amazonaws.com/kruties-diagrams/nuxtjs/Nuxt-Js-Universal-Code-Structure.pdf)
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
@@ -126,11 +135,6 @@ https://stackoverflow.com/questions/44708242/is-it-possible-to-create-product-ke
 
 ## Ads
 1. [How to Use UTMs to Track Facebook Ads in Google Analytics](https://blog.tryadhawk.com/facebook-ads/facebook-utm-tracking-for-google-analytics/)
-
-## Vue
-1. [news.vuejs.org](https://news.vuejs.org/)
-2. [vuedose.tips](https://vuedose.tips/tips/improve-performance-on-large-lists-in-vue-js)
-3. [vue-community.org](https://vue-community.org/guide/)
 
 ## Lerna
 1. https://github.com/amaurymartiny/cra-lerna-electron
