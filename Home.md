@@ -4,6 +4,7 @@
 1. https://calendar.perfplanet.com/2017/animated-gif-without-the-gif/
 2. https://medium.com/canal-tech/how-video-streaming-works-on-the-web-an-introduction-7919739f7e1
 3. https://medium.com/@alexcambose/webcam-live-streaming-with-websockets-and-base64-64b1b4992db8
+4. https://blog.bitsrc.io/build-a-webcam-communication-app-using-webrtc-9737384e84be
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
