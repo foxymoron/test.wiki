@@ -1,7 +1,7 @@
 # Welcome to the test wiki!
 
 ## Links
-1. https://bugs.chromium.org/p/chromium/issues/detail?id=791658
+1. https://calendar.perfplanet.com/2017/animated-gif-without-the-gif/
 
 ## Vue vs React
 1. https://dev.to/vincentntang/learning-vue-as-a-react-developer-385l
