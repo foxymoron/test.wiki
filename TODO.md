@@ -14,6 +14,9 @@
 - [] https://stackoverflow.com/questions/6458083/get-the-clients-ip-address-in-socket-io
 - [] https://codeburst.io/dont-use-nodemon-there-are-better-ways-fc016b50b45e
 - [x] https://medium.com/bauer-kirch/a-domain-driven-vue-js-architecture-77771c20f0da
+- [] https://www.binarcode.com/resources/draggable-kanban-board/
+- [] https://www.binarcode.com/resources/draggable-list/
+- [] https://www.telerik.com/blogs/20-nuxt-modules-with-tips-to-increase-productivity-build-web-apps-faster
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
