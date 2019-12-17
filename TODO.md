@@ -18,6 +18,7 @@
 - [] https://www.binarcode.com/resources/draggable-list/
 - [] https://www.telerik.com/blogs/20-nuxt-modules-with-tips-to-increase-productivity-build-web-apps-faster
 - [] https://www.grpc.io/docs/tutorials/basic/node/
+- [] https://www.florin-pop.com/blog/2019/03/css-pulse-effect/
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
