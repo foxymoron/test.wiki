@@ -9,6 +9,7 @@
 
 ## Face Recognition
 1. https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07
+2. https://medium.com/@andreas.schallwig/do-not-laugh-a-simple-ai-powered-game-3e22ad0f8166
 
 ## Video Streaming
 1. https://calendar.perfplanet.com/2017/animated-gif-without-the-gif/
