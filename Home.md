@@ -1,6 +1,11 @@
 # Welcome to the test wiki!
 
-
+## Bluetooth
+1. https://medium.com/swlh/your-phone-as-bluetooth-controller-for-web-applications-81acfe53dd64
+- https://github.com/noble/bleno
+- https://github.com/andypotato/ble-controller-demo
+- https://github.com/andypotato/ble-receiver-demo
+- https://github.com/andypotato/ble-html-demo
 
 ## Face Recognition
 1. https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07
