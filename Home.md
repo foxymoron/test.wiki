@@ -11,6 +11,9 @@
 1. https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07
 2. https://medium.com/@andreas.schallwig/do-not-laugh-a-simple-ai-powered-game-3e22ad0f8166
 
+## Push Notifications
+1. https://pusher.com/tutorials/push-notifications-node-service-workers
+
 ## Video Streaming
 1. https://calendar.perfplanet.com/2017/animated-gif-without-the-gif/
 2. https://medium.com/canal-tech/how-video-streaming-works-on-the-web-an-introduction-7919739f7e1
