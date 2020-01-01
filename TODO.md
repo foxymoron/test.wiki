@@ -19,6 +19,7 @@
 - [] https://www.telerik.com/blogs/20-nuxt-modules-with-tips-to-increase-productivity-build-web-apps-faster
 - [] https://www.grpc.io/docs/tutorials/basic/node/
 - [] https://www.florin-pop.com/blog/2019/03/css-pulse-effect/
+- [] https://medium.com/@xiaolishen/develop-in-docker-a-node-backend-and-a-react-front-end-talking-to-each-other-5c522156f634
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
