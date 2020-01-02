@@ -21,6 +21,7 @@
 - [] https://www.florin-pop.com/blog/2019/03/css-pulse-effect/
 - [] https://medium.com/@xiaolishen/develop-in-docker-a-node-backend-and-a-react-front-end-talking-to-each-other-5c522156f634
 - [] https://codeburst.io/introduction-to-docker-with-a-simple-dockerized-node-js-application-1c25680f07d7
+- [] https://medium.com/@robertz/nginx-vuejs-and-express-with-docker-4177cb506fbf
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
