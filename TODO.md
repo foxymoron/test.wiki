@@ -25,6 +25,7 @@
 - [] https://github.com/duluca/minimal-mean
 - [] https://github.com/robertz/fullstack
 - [] https://blog.codeship.com/using-docker-compose-for-nodejs-development/
+- [] https://github.com/chrisvfritz/vue-enterprise-boilerplate/issues/25
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
