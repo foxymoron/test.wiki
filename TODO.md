@@ -1,3 +1,10 @@
+## Jan 2020
+1. Read
+- [] https://blog.sqreen.com/authentication-best-practices-vue/
+- [] https://vuejs.org/v2/cookbook/dockerize-vuejs-app.html
+- [] https://weffe.github.io/axios-api-versioning/#/guides/using-axios-create
+- [] https://github.com/ctimmerm/axios-mock-adapter
+
 ## Dec 2019
 1. [] understand socket.io msg schema
 - https://github.com/phretaddin/schemapack
