@@ -1,9 +1,17 @@
 ## Jan 2020
 1. Read
+- [] https://medium.com/@xiaolishen/develop-in-docker-a-node-backend-and-a-react-front-end-talking-to-each-other-5c522156f634
+- [] https://codeburst.io/introduction-to-docker-with-a-simple-dockerized-node-js-application-1c25680f07d7
+- [] https://medium.com/@robertz/nginx-vuejs-and-express-with-docker-4177cb506fbf
+- [] https://github.com/duluca/minimal-mean
+- [] https://github.com/robertz/fullstack
+- [] https://blog.codeship.com/using-docker-compose-for-nodejs-development/
+- [] https://github.com/chrisvfritz/vue-enterprise-boilerplate/issues/25
 - [] https://blog.sqreen.com/authentication-best-practices-vue/
 - [] https://vuejs.org/v2/cookbook/dockerize-vuejs-app.html
 - [] https://weffe.github.io/axios-api-versioning/#/guides/using-axios-create
 - [] https://github.com/ctimmerm/axios-mock-adapter
+- [] https://devopscube.com/docker-container-clustering-tools/
 
 ## Dec 2019
 1. [] understand socket.io msg schema
@@ -26,13 +34,6 @@
 - [] https://www.telerik.com/blogs/20-nuxt-modules-with-tips-to-increase-productivity-build-web-apps-faster
 - [] https://www.grpc.io/docs/tutorials/basic/node/
 - [] https://www.florin-pop.com/blog/2019/03/css-pulse-effect/
-- [] https://medium.com/@xiaolishen/develop-in-docker-a-node-backend-and-a-react-front-end-talking-to-each-other-5c522156f634
-- [] https://codeburst.io/introduction-to-docker-with-a-simple-dockerized-node-js-application-1c25680f07d7
-- [] https://medium.com/@robertz/nginx-vuejs-and-express-with-docker-4177cb506fbf
-- [] https://github.com/duluca/minimal-mean
-- [] https://github.com/robertz/fullstack
-- [] https://blog.codeship.com/using-docker-compose-for-nodejs-development/
-- [] https://github.com/chrisvfritz/vue-enterprise-boilerplate/issues/25
 
 ## Nov 2019
 1. [x] upgrade to vue cli 4
