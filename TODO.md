@@ -4,6 +4,8 @@
 - [] https://designrevision.com/demo/shards-dashboard-lite-vue/blog-overview
 - [] https://www.bootstrapdash.com/product/star-admin-free/
 - [] http://www.bootstrapdash.com/demo/star-admin-vue/#/
+- [] https://blackrockdigital.github.io/startbootstrap-sb-admin-2/index.html#
+- [] https://github.com/BlackrockDigital/startbootstrap-sb-admin-2
 1. Security
 - [] https://auth0.com/docs/security/store-tokens
 - [] https://cheatsheetseries.owasp.org/
@@ -23,6 +25,10 @@
 - [] https://weffe.github.io/axios-api-versioning/#/guides/using-axios-create
 - [] https://github.com/ctimmerm/axios-mock-adapter
 - [] https://devopscube.com/docker-container-clustering-tools/
+- [] http://www2.microstrategy.com/producthelp/10.4/manuals/en/InstallationConfig.pdf
+- [] https://www.xplenty.com/blog/amazon-quicksight-overview-and-review/
+- [] https://panoply.io/images/v2/artwork/stylizedui-any-bi-tool.svg
+- [] https://panoply.io/images/v2/integrations/single-diagram-big-bi.svg
 
 ## Dec 2019
 1. [] understand socket.io msg schema
