@@ -29,6 +29,8 @@
 - [] https://www.xplenty.com/blog/amazon-quicksight-overview-and-review/
 - [] https://panoply.io/images/v2/artwork/stylizedui-any-bi-tool.svg
 - [] https://panoply.io/images/v2/integrations/single-diagram-big-bi.svg
+- fab fa-gg, fas fa-robot, fas fa-meteor, fab fa-earlybirds, fab fa-dev, fab fa-buysellads, 
+- fab fa-phoenix-squadron, fab fa-vuejs
 
 ## Dec 2019
 1. [] understand socket.io msg schema
