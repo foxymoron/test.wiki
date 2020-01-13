@@ -3,6 +3,24 @@
 ## Insp
 1. https://marinaaisa.com/
 
+## Authentication
+1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
+2. [okta-auth0](https://ponyfoo.com/articles/okta-auth0-and-the-goblet-of-identity)
+3. [OAuth 2.0 Form Post Response Mode](https://openid.net/specs/oauth-v2-form-post-response-mode-1_0.html)
+4. [Authorize access to web applications using OpenID Connect and Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-protocols-openid-connect-code)
+5. [Passport SAML 2.0](https://github.com/bergie/passport-saml)
+6. [Testing SAML 2.0 Flow in nodejs](https://medium.com/@Ratnaparkhi/testing-saml-flow-in-your-node-js-application-1ab82f95b69d)
+7. [OneLogin SAML 2.0 in nodejs](https://developers.onelogin.com/quickstart/authentication/nodejs)
+
+## SSL
+https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
+https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
+https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/<br>
+https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4<br>
+https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348<br>
+https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applications-to-aws-using-lets-encrypt-a7aff5a417ee<br>
+
+
 ## Node
 1. https://github.com/amarpreetsingh29/node-workflows
 
@@ -185,20 +203,6 @@ https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 6. [TVInputDevice API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/tvinputdevice-api)
 7. [MessagePort API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/messageport-api)
 8. [Seller Office](https://seller.samsungapps.com/tv/member/logout)
-
-## Authentication
-1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
-2. [okta-auth0](https://ponyfoo.com/articles/okta-auth0-and-the-goblet-of-identity)
-3. [OAuth 2.0 Form Post Response Mode](https://openid.net/specs/oauth-v2-form-post-response-mode-1_0.html)
-4. [Authorize access to web applications using OpenID Connect and Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-protocols-openid-connect-code)
-
-## SSL
-https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
-https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
-https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/<br>
-https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4<br>
-https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348<br>
-https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applications-to-aws-using-lets-encrypt-a7aff5a417ee<br>
 
 ## Deployment
 1. [how-you-can-host-multiple-domain-names-and-projects-in-one-vps](https://medium.com/free-code-camp/how-you-can-host-multiple-domain-names-and-projects-in-one-vps-7aed4f56e7a1)
