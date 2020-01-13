@@ -31,6 +31,7 @@
 - [] https://panoply.io/images/v2/integrations/single-diagram-big-bi.svg
 - fab fa-gg, fas fa-robot, fas fa-meteor, fab fa-earlybirds, fab fa-dev, fab fa-buysellads, 
 - fab fa-phoenix-squadron, fab fa-vuejs
+- [] https://gist.github.com/sochix/475c9d6b32780c56db909c72bde0f150
 
 ## Dec 2019
 1. [] understand socket.io msg schema
