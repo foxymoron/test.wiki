@@ -35,6 +35,7 @@
 - [] https://www.npmjs.com/package/axios-mock-adapter
 - [] https://medium.com/@zitko/structuring-a-vue-project-authentication-87032e5bfe16
 - [] https://bezkoder.com/jwt-vue-vuex-authentication/
+- [] https://medium.com/@athiththan11/saml-sso-with-passport-1690d2c38921
 
 ## Dec 2019
 1. [] understand socket.io msg schema
