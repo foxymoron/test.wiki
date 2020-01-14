@@ -33,6 +33,8 @@
 - fab fa-phoenix-squadron, fab fa-vuejs
 - [] https://gist.github.com/sochix/475c9d6b32780c56db909c72bde0f150
 - [] https://www.npmjs.com/package/axios-mock-adapter
+- [] https://medium.com/@zitko/structuring-a-vue-project-authentication-87032e5bfe16
+- [] https://bezkoder.com/jwt-vue-vuex-authentication/
 
 ## Dec 2019
 1. [] understand socket.io msg schema
