@@ -3,8 +3,12 @@
 ## Insp
 1. https://marinaaisa.com/
 
+## Misc
+1. https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html?q=
+
 ## Docker
 1. https://gist.github.com/duluca/25de70e41347f38b2283ef90ed69840a
+2. https://devopscube.com/docker-container-clustering-tools/
 
 ## Authentication
 1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
