@@ -3,6 +3,9 @@
 ## Insp
 1. https://marinaaisa.com/
 
+## Docker
+1. https://gist.github.com/duluca/25de70e41347f38b2283ef90ed69840a
+
 ## Authentication
 1. [what-the-heck-is-oauth](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
 2. [okta-auth0](https://ponyfoo.com/articles/okta-auth0-and-the-goblet-of-identity)
