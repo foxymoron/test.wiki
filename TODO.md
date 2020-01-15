@@ -38,6 +38,10 @@
 - [] https://medium.com/@athiththan11/saml-sso-with-passport-1690d2c38921
 - [] https://stackoverflow.com/questions/26901368/saml-adfs-node-js-implementation-guide
 - [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/README.md
+- [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/retrieve_adfs_certificate.sh
+- [] http://www.jbmurphy.com/2016/09/15/extract-adfs-signing-certificate-from-the-federation-metadat-url/
+- [] 
+
 
 ## Dec 2019
 1. [] understand socket.io msg schema
