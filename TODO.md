@@ -36,6 +36,8 @@
 - [] https://medium.com/@zitko/structuring-a-vue-project-authentication-87032e5bfe16
 - [] https://bezkoder.com/jwt-vue-vuex-authentication/
 - [] https://medium.com/@athiththan11/saml-sso-with-passport-1690d2c38921
+- [] https://stackoverflow.com/questions/26901368/saml-adfs-node-js-implementation-guide
+- [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/README.md
 
 ## Dec 2019
 1. [] understand socket.io msg schema
