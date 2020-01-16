@@ -40,8 +40,9 @@
 - [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/README.md
 - [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/retrieve_adfs_certificate.sh
 - [] http://www.jbmurphy.com/2016/09/15/extract-adfs-signing-certificate-from-the-federation-metadat-url/
-- [] 
-
+- [] https://stackoverflow.com/questions/44593120/saml2-0-authentication-with-node-js-and-spa
+- [] https://github.com/bergie/passport-saml/issues/157
+- [] https://stackoverflow.com/questions/24601188/how-do-i-redirect-back-to-the-originally-requested-url-after-authentication-with
 
 ## Dec 2019
 1. [] understand socket.io msg schema
