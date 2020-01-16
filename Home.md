@@ -18,6 +18,7 @@
 5. [Passport SAML 2.0](https://github.com/bergie/passport-saml)
 6. [Testing SAML 2.0 Flow in nodejs](https://medium.com/@Ratnaparkhi/testing-saml-flow-in-your-node-js-application-1ab82f95b69d)
 7. [OneLogin SAML 2.0 in nodejs](https://developers.onelogin.com/quickstart/authentication/nodejs)
+8. [SAML for Web Developers](https://github.com/jch/saml)
 
 ## SSL
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
