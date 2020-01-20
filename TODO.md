@@ -48,6 +48,7 @@
 - [] https://medium.com/@nilasini/id-token-vs-access-token-17e7dd622084
 - [] https://stackoverflow.com/questions/31495063/what-is-the-difference-between-id-token-and-access-token-in-auth0
 - [] https://github.com/onelogin/onelogin-oidc-node/blob/master/1.%20Auth%20Flow/app.js
+- [] https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts
 
 ## Dec 2019
 1. [] understand socket.io msg schema
