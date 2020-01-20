@@ -49,6 +49,10 @@
 - [] https://stackoverflow.com/questions/31495063/what-is-the-difference-between-id-token-and-access-token-in-auth0
 - [] https://github.com/onelogin/onelogin-oidc-node/blob/master/1.%20Auth%20Flow/app.js
 - [] https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts
+- [] https://medium.com/the-new-control-plane/validating-an-adfs-jwt-token-1146bb529a2a
+- [] https://github.com/auth0/node-jsonwebtoken
+- [] https://www.npmjs.com/package/session-file-store
+- [] https://github.com/valery-barysok/session-file-store/blob/master/examples/express-example/app.js
 
 ## Dec 2019
 1. [] understand socket.io msg schema
