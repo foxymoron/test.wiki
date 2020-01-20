@@ -43,6 +43,11 @@
 - [] https://stackoverflow.com/questions/44593120/saml2-0-authentication-with-node-js-and-spa
 - [] https://github.com/bergie/passport-saml/issues/157
 - [] https://stackoverflow.com/questions/24601188/how-do-i-redirect-back-to-the-originally-requested-url-after-authentication-with
+- [] https://medium.com/@darutk/diagrams-of-all-the-openid-connect-flows-6968e3990660
+- [] https://thehftguy.com/2019/01/02/the-difference-between-id_token-and-access_token-in-openid-connect/
+- [] https://medium.com/@nilasini/id-token-vs-access-token-17e7dd622084
+- [] https://stackoverflow.com/questions/31495063/what-is-the-difference-between-id-token-and-access-token-in-auth0
+- [] https://github.com/onelogin/onelogin-oidc-node/blob/master/1.%20Auth%20Flow/app.js
 
 ## Dec 2019
 1. [] understand socket.io msg schema
