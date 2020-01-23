@@ -37,27 +37,25 @@
 - [] https://bezkoder.com/jwt-vue-vuex-authentication/
 - [] https://medium.com/@athiththan11/saml-sso-with-passport-1690d2c38921
 - [] https://stackoverflow.com/questions/26901368/saml-adfs-node-js-implementation-guide
-- [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/README.md
-- [] https://github.com/bergie/passport-saml/blob/master/docs/adfs/retrieve_adfs_certificate.sh
+- [x] https://github.com/bergie/passport-saml/blob/master/docs/adfs/README.md
+- [x] https://github.com/bergie/passport-saml/blob/master/docs/adfs/retrieve_adfs_certificate.sh
 - [] http://www.jbmurphy.com/2016/09/15/extract-adfs-signing-certificate-from-the-federation-metadat-url/
 - [] https://stackoverflow.com/questions/44593120/saml2-0-authentication-with-node-js-and-spa
 - [] https://github.com/bergie/passport-saml/issues/157
+- [] https://github.com/bergie/passport-saml/issues/176
 - [] https://stackoverflow.com/questions/24601188/how-do-i-redirect-back-to-the-originally-requested-url-after-authentication-with
-
 - [] https://community.apigee.com/questions/55353/how-can-i-verify-a-token-generated-by-adfs-via-an.html
 - [] https://medium.com/@darutk/diagrams-of-all-the-openid-connect-flows-6968e3990660
 - [] https://thehftguy.com/2019/01/02/the-difference-between-id_token-and-access_token-in-openid-connect/
 - [] https://medium.com/@nilasini/id-token-vs-access-token-17e7dd622084
 - [] https://stackoverflow.com/questions/31495063/what-is-the-difference-between-id-token-and-access-token-in-auth0
 - [] https://github.com/onelogin/onelogin-oidc-node/blob/master/1.%20Auth%20Flow/app.js
-- [] https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts
+- [x] https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/development/ad-fs-openid-connect-oauth-concepts
 - [] https://medium.com/the-new-control-plane/validating-an-adfs-jwt-token-1146bb529a2a
-- [] https://github.com/auth0/node-jsonwebtoken
-
-- [] https://www.npmjs.com/package/session-file-store
-- [] https://github.com/valery-barysok/session-file-store/blob/master/examples/express-example/app.js
-
-- [] https://wrappixel.com/demos/free-admin-templates/nice-admin-lite/nice-html/ltr/index.html
+- [x] https://github.com/auth0/node-jsonwebtoken
+- [x] https://www.npmjs.com/package/session-file-store
+- [x] https://github.com/valery-barysok/session-file-store/blob/master/examples/express-example/app.js
+- [x] https://wrappixel.com/demos/free-admin-templates/nice-admin-lite/nice-html/ltr/index.html
 
 ## Dec 2019
 1. [] understand socket.io msg schema
