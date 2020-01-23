@@ -43,6 +43,7 @@
 - [] https://stackoverflow.com/questions/44593120/saml2-0-authentication-with-node-js-and-spa
 - [] https://github.com/bergie/passport-saml/issues/157
 - [] https://github.com/bergie/passport-saml/issues/176
+- [] https://github.com/bergie/passport-saml/issues/221
 - [] https://stackoverflow.com/questions/24601188/how-do-i-redirect-back-to-the-originally-requested-url-after-authentication-with
 - [] https://community.apigee.com/questions/55353/how-can-i-verify-a-token-generated-by-adfs-via-an.html
 - [] https://medium.com/@darutk/diagrams-of-all-the-openid-connect-flows-6968e3990660
