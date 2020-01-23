@@ -57,6 +57,8 @@
 - [x] https://www.npmjs.com/package/session-file-store
 - [x] https://github.com/valery-barysok/session-file-store/blob/master/examples/express-example/app.js
 - [x] https://wrappixel.com/demos/free-admin-templates/nice-admin-lite/nice-html/ltr/index.html
+- [] https://auth0.com/blog/create-a-simple-and-secure-node-express-app/
+- [] https://blog.scottlogic.com/2015/03/09/OAUTH2-Authentication-with-ADFS-3.0.html
 
 ## Dec 2019
 1. [] understand socket.io msg schema
