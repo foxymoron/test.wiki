@@ -64,6 +64,7 @@
 - [] https://github.com/bergie/passport-saml/issues/281
 - [] https://itnext.io/implementing-json-web-tokens-passport-js-in-a-javascript-application-with-react-b86b1f313436
 - [] https://blog.usejournal.com/sessionless-authentication-withe-jwts-with-node-express-passport-js-69b059e4b22c
+- [] https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage
 
 ## Dec 2019
 1. [] understand socket.io msg schema
