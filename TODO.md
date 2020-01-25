@@ -59,6 +59,8 @@
 - [x] https://wrappixel.com/demos/free-admin-templates/nice-admin-lite/nice-html/ltr/index.html
 - [] https://auth0.com/blog/create-a-simple-and-secure-node-express-app/
 - [] https://blog.scottlogic.com/2015/03/09/OAUTH2-Authentication-with-ADFS-3.0.html
+- [] https://www.samltool.com/validate_response.php
+- [] https://www.samltool.com/decrypt.php
 - [] https://github.com/bergie/passport-saml/issues/281
 - [] https://itnext.io/implementing-json-web-tokens-passport-js-in-a-javascript-application-with-react-b86b1f313436
 
