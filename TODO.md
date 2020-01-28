@@ -65,6 +65,8 @@
 - [] https://itnext.io/implementing-json-web-tokens-passport-js-in-a-javascript-application-with-react-b86b1f313436
 - [] https://blog.usejournal.com/sessionless-authentication-withe-jwts-with-node-express-passport-js-69b059e4b22c
 - [] https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage
+- [] https://github.com/ankur-anand/simple-sso
+- [] https://codeburst.io/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js-ea6ee5fdf340
 
 ## Dec 2019
 1. [] understand socket.io msg schema
