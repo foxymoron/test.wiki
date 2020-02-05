@@ -67,6 +67,7 @@
 - [] https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage
 - [] https://github.com/ankur-anand/simple-sso
 - [] https://codeburst.io/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js-ea6ee5fdf340
+- [] https://blog.ankuranand.com/2018/08/28/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js/
 
 ## Dec 2019
 1. [] understand socket.io msg schema
