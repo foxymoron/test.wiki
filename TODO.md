@@ -68,6 +68,9 @@
 - [] https://github.com/ankur-anand/simple-sso
 - [] https://codeburst.io/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js-ea6ee5fdf340
 - [] https://blog.ankuranand.com/2018/08/28/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js/
+- [] https://stackoverflow.com/questions/7722062/google-oauth2-redirect-uri-with-several-parameters
+- [] https://github.com/bergie/passport-saml/issues/157
+
 
 ## Dec 2019
 1. [] understand socket.io msg schema
