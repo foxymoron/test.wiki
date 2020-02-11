@@ -70,6 +70,7 @@
 - [] https://blog.ankuranand.com/2018/08/28/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js/
 - [] https://stackoverflow.com/questions/7722062/google-oauth2-redirect-uri-with-several-parameters
 - [] https://github.com/bergie/passport-saml/issues/157
+- [] https://segment.com/docs/segment-app/iam/sso/
 
 
 ## Dec 2019
