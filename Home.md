@@ -23,7 +23,11 @@
 
 ## SSL
 https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
+https://geekflare.com/san-ssl-certificate/
+https://www.endpoint.com/blog/2014/10/30/openssl-csr-with-alternative-names-one
+https://gist.github.com/croxton/ebfb5f3ac143cd86542788f972434c96
 https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
+https://github.com/chef-boneyard/openssl/issues/37
 https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/<br>
 https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4<br>
 https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348<br>
