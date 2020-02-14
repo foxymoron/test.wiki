@@ -22,17 +22,17 @@
 9. [passport-saml-example](https://github.com/gbraad/passport-saml-example)
 
 ## SSL
-https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
-https://geekflare.com/san-ssl-certificate/
-https://www.endpoint.com/blog/2014/10/30/openssl-csr-with-alternative-names-one
-https://gist.github.com/croxton/ebfb5f3ac143cd86542788f972434c96
-https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309<br>
-https://github.com/chef-boneyard/openssl/issues/37
-https://superuser.com/questions/1499401/ssl-cert-does-not-work-with-ip-address-for-san
-https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/<br>
-https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4<br>
-https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348<br>
-https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applications-to-aws-using-lets-encrypt-a7aff5a417ee<br>
+1. https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec<br>
+2. https://geekflare.com/san-ssl-certificate/
+3. https://www.endpoint.com/blog/2014/10/30/openssl-csr-with-alternative-names-one
+4. https://gist.github.com/croxton/ebfb5f3ac143cd86542788f972434c96
+5. https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309
+6. https://github.com/chef-boneyard/openssl/issues/37
+7. https://superuser.com/questions/1499401/ssl-cert-does-not-work-with-ip-address-for-san
+8. https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development
+9. https://medium.com/beyond-the-helpdesk/lets-encrypt-for-windows-10-e07556c811b4
+10. https://community.letsencrypt.org/t/running-certbot-on-windows-phase-1/28348
+11. https://levelup.gitconnected.com/deploying-ssl-enabled-react-angular-vue-applications-to-aws-using-lets-encrypt-a7aff5a417ee
 
 ## Tunneling
 1. https://www.pluralsight.com/guides/exposing-your-local-node-js-app-to-the-world
