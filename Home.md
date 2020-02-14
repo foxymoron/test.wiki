@@ -22,6 +22,7 @@
 9. [passport-saml-example](https://github.com/gbraad/passport-saml-example)
 
 ## SSL
+0. https://zerossl.com/free-ssl/#self
 0. https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309
 0. https://docs.scylladb.com/operating-scylla/security/generate_certificate/
 0. https://www.akadia.com/services/ssh_test_certificate.html
