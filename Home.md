@@ -43,6 +43,9 @@
 
 ## Node
 1. https://github.com/amarpreetsingh29/node-workflows
+2. https://dev.to/santypk4/bulletproof-node-js-project-architecture-4epf
+- https://github.com/santiq/bulletproof-nodejs
+3. https://medium.com/blackmirror-media/enterprise-grade-node-js-part-1-222bf23658ce
 
 ## Bluetooth
 1. https://medium.com/swlh/your-phone-as-bluetooth-controller-for-web-applications-81acfe53dd64
