@@ -20,6 +20,7 @@
 7. [OneLogin SAML 2.0 in nodejs](https://developers.onelogin.com/quickstart/authentication/nodejs)
 8. [SAML for Web Developers](https://github.com/jch/saml)
 9. [passport-saml-example](https://github.com/gbraad/passport-saml-example)
+10. [Github Login](https://medium.com/shriram-navaratnalingam/authentication-using-github-oauth-2-0-with-nodejs-be1091ce10a7)
 
 ## SSL
 0. https://zerossl.com/free-ssl/#self
