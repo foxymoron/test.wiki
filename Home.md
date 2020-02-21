@@ -24,6 +24,9 @@
 - https://shiya.io/how-to-do-3-legged-oauth-with-github-a-general-guide-by-example-with-node-js/
 
 ## SSL
+0. https://security.stackexchange.com/questions/133254/how-does-ssl-proxy-server-in-company-work
+0. https://www.cloudflare.com/learning/ssl/what-happens-in-a-tls-handshake/
+0. https://anyproxy.io/en/?q=
 0. https://zerossl.com/free-ssl/#self
 0. https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309
 0. https://docs.scylladb.com/operating-scylla/security/generate_certificate/
