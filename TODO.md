@@ -1,3 +1,10 @@
+## Mar 2020
+1. Python Flask
+- [] https://www.freecodecamp.org/news/structuring-a-flask-restplus-web-service-for-production-builds-c2ec676de563/
+- [] https://scotch.io/tutorials/build-a-restful-api-with-flask-the-tdd-way
+- [] https://github.com/gitgik/flask-rest-api
+
+
 ## Jan 2020
 0. Dashboards
 - [] https://designrevision.com/downloads/shards-dashboard-lite-vue/?irgwc=1
