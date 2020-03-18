@@ -3,6 +3,9 @@
 - [] https://www.freecodecamp.org/news/structuring-a-flask-restplus-web-service-for-production-builds-c2ec676de563/
 - [] https://scotch.io/tutorials/build-a-restful-api-with-flask-the-tdd-way
 - [] https://github.com/gitgik/flask-rest-api
+- [] https://www.kennethreitz.org/essays/a-better-pip-workflow
+- [] https://stackoverflow.com/questions/19135867/what-is-pips-equivalent-of-npm-install-package-save-dev
+- [] https://github.com/onelogin/python3-saml
 
 
 ## Jan 2020
