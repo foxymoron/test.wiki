@@ -6,7 +6,7 @@
 - [] https://www.kennethreitz.org/essays/a-better-pip-workflow
 - [] https://stackoverflow.com/questions/19135867/what-is-pips-equivalent-of-npm-install-package-save-dev
 - [] https://github.com/onelogin/python3-saml
-
+- [] https://github.com/mehcode/python-xmlsec
 
 ## Jan 2020
 0. Dashboards
