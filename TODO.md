@@ -7,6 +7,7 @@
 - [] https://stackoverflow.com/questions/19135867/what-is-pips-equivalent-of-npm-install-package-save-dev
 - [] https://github.com/onelogin/python3-saml
 - [] https://github.com/mehcode/python-xmlsec
+- [] https://stackoverflow.com/questions/51795089/could-not-find-xmlsec1-config-are-libxmlsec1-dev-and-pkg-config-installed
 
 ## Jan 2020
 0. Dashboards
