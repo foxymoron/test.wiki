@@ -1,3 +1,10 @@
+## Apr 2020
+- [] https://medium.com/@mbha_phoenix/the-subtle-art-of-sharing-views-in-bigquery-7fc553cb9e77
+- [] https://github.com/GoogleCloudPlatform/professional-services/tree/master/examples/cloud-composer-examples
+- [] https://github.com/GoogleCloudPlatform/professional-services
+- [] https://www.reddit.com/r/googlecloud/comments/cesz2x/difference_in_dataflow_and_cloud_composer/
+- [] http://davidmcdaniel.me/wp-content/uploads/2019/09/GCP-Bootcamp.pptx.pdf
+
 ## Mar 2020
 1. Python Flask
 - [] https://www.freecodecamp.org/news/structuring-a-flask-restplus-web-service-for-production-builds-c2ec676de563/
