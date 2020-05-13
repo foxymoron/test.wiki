@@ -4,6 +4,8 @@
 - [] https://github.com/GoogleCloudPlatform/professional-services
 - [] https://www.reddit.com/r/googlecloud/comments/cesz2x/difference_in_dataflow_and_cloud_composer/
 - [] http://davidmcdaniel.me/wp-content/uploads/2019/09/GCP-Bootcamp.pptx.pdf
+- [] https://medium.com/google-developer-experts/trimming-down-over-95-of-your-bigquery-costs-using-file-loads-d08dd3d8b2fd
+- [] https://medium.com/@harshithdwivedi/how-disabling-external-ips-helped-us-cut-down-over-80-of-our-cloud-dataflow-costs-259d25aebe74
 
 ## Mar 2020
 1. Python Flask
