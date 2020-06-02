@@ -1,18 +1,14 @@
 ## 2020
-1. [x] Python
-2. [x] Flask
-3. [] Go
-4. [] Deno
-5. [] Flutter
+[x] Python
+[x] Flask
+[] Go
+[] Deno
+[] Flutter
 
 ## 2019
-1. Blockchain
-2. Typescript
-3. React
-4. GraphQL
-5. 
-6. Open Source TV UI framework
-7. TV Launcher: LG, Samsung, Apple
-
-
-## SET AMBITION AND ACHIEVE IT (must)
+[] Blockchain
+[] Typescript
+[] React
+[] GraphQL
+[] Make Open Source TV UI framework
+[] Make TV Launcher: LG, Samsung, Apple
