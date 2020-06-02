@@ -4,8 +4,13 @@
 - [ ] Go
 - [ ] Deno
 - [ ] Flutter
+- [ ] Svelte
+- [ ] Vue 3
 
 ## 2019
+- [x] Nuxt
+- [x] HTTPS, SSL
+- [x] SSO
 - [ ] Blockchain
 - [ ] Typescript
 - [ ] React
