@@ -1,3 +1,11 @@
+## 2020
+1. Python
+2. Flask
+3. Go
+4. Deno
+5. Flutter
+
+## 2019
 1. Blockchain
 2. Typescript
 3. React
