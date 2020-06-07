@@ -5,6 +5,8 @@
 - [] [Marshmallow Extending Shcemas](https://marshmallow.readthedocs.io/en/stable/extending.html)
 - [] [Flask-SQLAlchemy to JSON With Flask-Marshmallow](https://www.youtube.com/watch?v=kRNXKzfYrPU)  
 - [] [Flask Marshmallow Validators](https://www.youtube.com/watch?v=YgguC8p5B24)
+- [] [webargs](https://webargs.readthedocs.io/en/latest/)
+- [] https://stackoverflow.com/questions/30779584/flask-restful-passing-parameters-to-get-request
 - [] https://stackoverflow.com/questions/41149409/flask-restful-custom-error-handling
 - [] https://dev.to/paurakhsharma/flask-rest-api-part-4-exception-handling-5c6a
 - [] https://flask.palletsprojects.com/en/1.1.x/deploying/wsgi-standalone/
