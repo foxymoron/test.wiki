@@ -10,6 +10,7 @@
 - [] https://stackoverflow.com/questions/41149409/flask-restful-custom-error-handling
 - [] https://dev.to/paurakhsharma/flask-rest-api-part-4-exception-handling-5c6a
 - [] https://flask.palletsprojects.com/en/1.1.x/deploying/wsgi-standalone/
+- [] https://www.kevinpeters.net/auto-formatters-for-python
 
 ## Apr 2020
 - [] https://medium.com/@mbha_phoenix/the-subtle-art-of-sharing-views-in-bigquery-7fc553cb9e77
