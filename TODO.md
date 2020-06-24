@@ -11,6 +11,14 @@
 - [] https://dev.to/paurakhsharma/flask-rest-api-part-4-exception-handling-5c6a
 - [] https://flask.palletsprojects.com/en/1.1.x/deploying/wsgi-standalone/
 - [] https://www.kevinpeters.net/auto-formatters-for-python
+- [] https://www.mockplus.com/enterprise
+- [] https://startbootstrap.com/snippets/
+- [] https://icons8.com/icons/pack/flags--black
+- [] https://usersnap.com/blog/design-language-switch/
+- [] https://bixbydevelopers.com/
+- [] https://developer.samsung.com/distribute
+- [] https://stackabuse.com/single-page-apps-with-vue-js-and-flask-deployment/#settingupnginx
+- [] https://github.com/conventional-changelog/standard-version
 
 ## Apr 2020
 - [] https://medium.com/@mbha_phoenix/the-subtle-art-of-sharing-views-in-bigquery-7fc553cb9e77
