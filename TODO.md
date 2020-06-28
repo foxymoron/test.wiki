@@ -21,6 +21,12 @@
 - [] https://github.com/conventional-changelog/standard-version
 - [] https://www.cyberciti.biz/faq/how-do-i-check-if-a-port-is-in-use-on-linux/
 - [] https://themes.startbootstrap.com/sb-ui-kit-pro/
+- [] https://medium.com/maatwebsite/lets-see-wyg-with-these-editors-e5720e91a626
+- [] https://summernote.org/getting-started/#integration
+- [] https://ckeditor.com/docs/ckeditor5/latest/builds/guides/integration/frameworks/vuejs.html
+- [] https://tiptap.scrumpy.io/
+- [] https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-18-04
+- [] https://blog.miguelgrinberg.com/post/how-to-deploy-a-react--flask-project
 
 ## Apr 2020
 - [] https://medium.com/@mbha_phoenix/the-subtle-art-of-sharing-views-in-bigquery-7fc553cb9e77
