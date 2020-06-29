@@ -27,6 +27,10 @@
 - [] https://tiptap.scrumpy.io/
 - [] https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-18-04
 - [] https://blog.miguelgrinberg.com/post/how-to-deploy-a-react--flask-project
+- [] https://doks.themejack.com/blue/404/
+- [] https://html.themejack.com/demo-doks.html
+- [] https://youssefraafatnasry.me/portfolYOU/projects/
+- [] https://getflywheel.com/404
 
 ## Apr 2020
 - [] https://medium.com/@mbha_phoenix/the-subtle-art-of-sharing-views-in-bigquery-7fc553cb9e77
