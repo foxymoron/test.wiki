@@ -1,3 +1,10 @@
+## Jul 2020
+- [] https://cloud.google.com/appengine/docs/flexible/python/using-cloud-storage
+- [] https://pypi.org/project/google-cloud-storage/
+- [] https://github.com/marshmallow-code/webargs/issues/230
+- [] https://github.com/flask-restful/flask-restful/issues/485
+- [] https://subscription.packtpub.com/book/web_development/9781782169628/1/ch01lvl1sec12/handling-static-files-simple
+
 ## Jun 2020
 - [] [Flask Rest API starter template](https://github.com/solnsumei/flask-rest-api-setup)
 - [] [Flask Restful reqparse deprecation](https://flask-restful.readthedocs.io/en/latest/reqparse.html)
