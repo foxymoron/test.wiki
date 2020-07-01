@@ -4,6 +4,7 @@
 - [] https://github.com/marshmallow-code/webargs/issues/230
 - [] https://github.com/flask-restful/flask-restful/issues/485
 - [] https://subscription.packtpub.com/book/web_development/9781782169628/1/ch01lvl1sec12/handling-static-files-simple
+- [] https://blog.zittatech.com/google-cloud-platform/securing-flask-container-app-on-gcp/
 
 ## Jun 2020
 - [] [Flask Rest API starter template](https://github.com/solnsumei/flask-rest-api-setup)
