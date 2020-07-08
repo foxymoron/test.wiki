@@ -6,6 +6,10 @@
 - [] https://subscription.packtpub.com/book/web_development/9781782169628/1/ch01lvl1sec12/handling-static-files-simple
 - [] https://blog.zittatech.com/google-cloud-platform/securing-flask-container-app-on-gcp/
 - [] https://medium.com/@akiatoji/securing-flask-container-app-on-gcp-79befad104d7
+- [] https://cloud.google.com/storage/docs/uploading-objects#storage-upload-object-code-sample
+- [] https://www.airbnb.com/404
+- [] https://www.airbnb.co.in/d/onlinehost
+- [] https://www.vue2editor.com/examples/#custom-image-handler
 
 ## Jun 2020
 - [] [Flask Rest API starter template](https://github.com/solnsumei/flask-rest-api-setup)
