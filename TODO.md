@@ -12,6 +12,7 @@
 - [] https://www.vue2editor.com/examples/#custom-image-handler
 - [] http://carolynsun.com/alation.html
 - [] https://stackoverflow.com/questions/46765197/how-to-enable-image-upload-support-in-ckeditor-5
+- [] https://stackoverflow.com/questions/41865214/how-to-serve-an-image-from-google-cloud-storage-using-python-flask
 
 ## Jun 2020
 - [] [Flask Rest API starter template](https://github.com/solnsumei/flask-rest-api-setup)
