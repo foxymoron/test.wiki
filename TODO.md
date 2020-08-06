@@ -1,3 +1,6 @@
+# Aug 2020
+- [] https://medium.muz.li/file-upload-ui-inspiration-a82949ed191b
+
 ## Jul 2020
 - [] https://cloud.google.com/appengine/docs/flexible/python/using-cloud-storage
 - [] https://pypi.org/project/google-cloud-storage/
