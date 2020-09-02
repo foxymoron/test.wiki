@@ -3,6 +3,7 @@
 - [] https://skyvia.com/privacy-policy
 - [] https://www.jwt.com/en/terms
 - [] https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/logging/cloud-client/snippets.py
+- [] https://termify.io/preview-privacy-policy/1598377094
 
 ## Jul 2020
 - [] https://cloud.google.com/appengine/docs/flexible/python/using-cloud-storage
