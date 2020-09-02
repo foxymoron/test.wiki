@@ -2,6 +2,7 @@
 - [] https://medium.muz.li/file-upload-ui-inspiration-a82949ed191b
 - [] https://skyvia.com/privacy-policy
 - [] https://www.jwt.com/en/terms
+- [] https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/logging/cloud-client/snippets.py
 
 ## Jul 2020
 - [] https://cloud.google.com/appengine/docs/flexible/python/using-cloud-storage
