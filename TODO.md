@@ -1,5 +1,7 @@
 # Aug 2020
 - [] https://medium.muz.li/file-upload-ui-inspiration-a82949ed191b
+- [] https://skyvia.com/privacy-policy
+- [] https://www.jwt.com/en/terms
 
 ## Jul 2020
 - [] https://cloud.google.com/appengine/docs/flexible/python/using-cloud-storage
