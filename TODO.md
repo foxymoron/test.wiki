@@ -1,3 +1,8 @@
+# Sep 2020
+- [] https://dev.to/googlecloud/using-secrets-in-google-cloud-functions-5aem
+- [] https://cloud.google.com/secret-manager/docs/overview#secret
+- [] https://github.com/DavidAnson/vscode-markdownlint
+
 # Aug 2020
 - [] https://medium.muz.li/file-upload-ui-inspiration-a82949ed191b
 - [] https://skyvia.com/privacy-policy
