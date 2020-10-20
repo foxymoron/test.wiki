@@ -1,3 +1,9 @@
+# Oct 2020
+- [] https://blog.tecladocode.com/jwt-authentication-and-token-refreshing-in-rest-apis/
+- [] https://github.com/vimalloc/flask-jwt-extended/blob/master/examples/redis_blacklist.py
+- [] https://flask-jwt-extended.readthedocs.io/en/stable/refresh_tokens/
+- [] https://flask-jwt-extended.readthedocs.io/en/stable/blacklist_and_token_revoking/
+
 # Sep 2020
 - [] https://dev.to/googlecloud/using-secrets-in-google-cloud-functions-5aem
 - [] https://cloud.google.com/secret-manager/docs/overview#secret
