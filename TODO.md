@@ -3,6 +3,9 @@
 - [] https://github.com/vimalloc/flask-jwt-extended/blob/master/examples/redis_blacklist.py
 - [] https://flask-jwt-extended.readthedocs.io/en/stable/refresh_tokens/
 - [] https://flask-jwt-extended.readthedocs.io/en/stable/blacklist_and_token_revoking/
+- [] https://blog.devcloud.hosting/configuring-nginx-for-quickly-switching-to-maintenance-mode-e4136cf497f3
+- [] https://www.monterail.com/blog/2012/custom-maintenance-page-for-nginx
+- [] https://moz.com/blog/how-to-handle-downtime-during-site-maintenance
 
 # Sep 2020
 - [] https://dev.to/googlecloud/using-secrets-in-google-cloud-functions-5aem
