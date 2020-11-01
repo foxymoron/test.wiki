@@ -1,5 +1,12 @@
 # Welcome to the test wiki!
 
+## ACR
+1. https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/
+2. https://medium.com/intrasonics/a-fingerprint-for-audio-3b337551a671
+3. https://www.toptal.com/algorithms/shazam-it-music-processing-fingerprinting-and-recognition
+4. https://www.forbes.com/sites/alanwolk/2018/02/19/why-acr-data-is-poised-to-become-the-future-of-tv-measurement/?sh=32e8b5051821
+
+
 ## Insp
 1. https://marinaaisa.com/
 
