@@ -6,6 +6,7 @@
 3. https://www.toptal.com/algorithms/shazam-it-music-processing-fingerprinting-and-recognition
 4. https://www.forbes.com/sites/alanwolk/2018/02/19/why-acr-data-is-poised-to-become-the-future-of-tv-measurement/?sh=32e8b5051821
 5. [10 - Understanding audio data for deep learning](https://www.youtube.com/watch?v=m3XbqfIij_Y)
+6. [Deep Learning in Audio - Follow this Youtube Channel](https://www.youtube.com/channel/UCZPFjMe1uRSirmSpznqvJfQ)
 
 
 ## Insp
