@@ -1,5 +1,12 @@
 # Welcome to the test wiki!
 
+## Wireless
+1. https://www.autodesk.com/products/eagle/blog/wifi-vs-bluetooth-wireless-electronics-basics/
+2. http://large.stanford.edu/courses/2012/ph250/roth1/
+3. https://www.iop.org/explore-physics/technology-our-lives/lifi
+4. https://purelifi.com/faq/#question-61
+5. https://purelifi.com/lifi-technology/
+
 ## ACR
 1. https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/
 2. https://medium.com/intrasonics/a-fingerprint-for-audio-3b337551a671
