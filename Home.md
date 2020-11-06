@@ -1,11 +1,18 @@
 # Welcome to the test wiki!
 
+## Math
+1. [How to Take Derivatives](https://web.ma.utexas.edu/users/sadun/F11/408N/derivatives.pdf)
+
 ## Wireless
 1. https://www.autodesk.com/products/eagle/blog/wifi-vs-bluetooth-wireless-electronics-basics/
 2. http://large.stanford.edu/courses/2012/ph250/roth1/
 3. https://www.iop.org/explore-physics/technology-our-lives/lifi
 4. https://purelifi.com/faq/#question-61
 5. https://purelifi.com/lifi-technology/
+6. [Sensor Fusion on Android Devices: A Revolution in Motion Processing](https://www.youtube.com/watch?v=C7JQ7Rpwn2k)
+7. [NFC vs. Bluetooth: First-Ever Tabularized Comparison](https://www.konstantinfo.com/blog/bluetooth-vs-nfc/)
+8. [What is NFC and how does it work](https://www.androidauthority.com/what-is-nfc-270730/)
+9. [NFC Explained: What is NFC? How NFC Works? Applications of NFC](https://www.youtube.com/watch?v=eWPtt2hLnJk)
 
 ## ACR
 1. https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/
