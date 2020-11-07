@@ -13,6 +13,7 @@
 7. [NFC vs. Bluetooth: First-Ever Tabularized Comparison](https://www.konstantinfo.com/blog/bluetooth-vs-nfc/)
 8. [What is NFC and how does it work](https://www.androidauthority.com/what-is-nfc-270730/)
 9. [NFC Explained: What is NFC? How NFC Works? Applications of NFC](https://www.youtube.com/watch?v=eWPtt2hLnJk)
+10. [7 Wireless/WiFi network](https://www.youtube.com/watch?v=HPJonmd8z1c&list=PLSNNzog5eydvJG48PYnWnNY7-tQIfxTRb&index=6)
 
 ## ACR
 1. https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/
