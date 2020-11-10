@@ -24,6 +24,7 @@
 6. [Deep Learning in Audio - Follow this Youtube Channel](https://www.youtube.com/channel/UCZPFjMe1uRSirmSpznqvJfQ)
 7. https://keras.io/examples/audio/speaker_recognition_using_cnn/
 8. https://github.com/astorfi/3D-convolutional-speaker-recognition
+9. https://codelabs.developers.google.com/codelabs/tensorflowjs-audio-codelab/index.html#0
 
 
 ## Insp
