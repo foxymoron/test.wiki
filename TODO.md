@@ -1,3 +1,7 @@
+# Nov 2020
+- [] https://www.samsung.com/au/support/tv-audio-video/using-bixby-on-a-samsung-remote-control/
+
+
 # Oct 2020
 - [] https://blog.tecladocode.com/jwt-authentication-and-token-refreshing-in-rest-apis/
 - [] https://github.com/vimalloc/flask-jwt-extended/blob/master/examples/redis_blacklist.py
