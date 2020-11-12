@@ -6,8 +6,11 @@
 - [] https://www.freecodecamp.org/news/how-to-enable-es6-and-beyond-syntax-with-node-and-express-68d3e11fe1ab/
 - [] https://codepen.io/thebabydino/details/zGmdep
 - [] https://codepen.io/bhadupranjal/details/vYLZYqQ
+- [] https://jsfiddle.net/ona98L23/
 - [] https://codepen.io/Shay_Reichert/pen/abvGmBy
+- [] https://jsfiddle.net/dp7t4wxy/
 - [] https://codepen.io/edwardbryant/pen/EKXzLa
+- [] https://jsfiddle.net/L1ryamgv/
 - [] https://codepen.io/wraitii/pen/eZPboy
 - [] https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn.dribbble.com%2Fusers%2F904274%2Fscreenshots%2F3236776%2Frectangle_7.png&imgrefurl=https%3A%2F%2Fdribbble.com%2Fshots%2F3236776-Ubuntu-inspired-login&tbnid=d9MHPbuuZyetZM&vet=10CAsQxiAoCWoXChMIuLu66rD77AIVAAAAAB0AAAAAEAs..i&docid=e5Cpkt_3qHekgM&w=800&h=600&itg=1&q=desktop%20lock%20screen%20ui&ved=0CAsQxiAoCWoXChMIuLu66rD77AIVAAAAAB0AAAAAEAs
 - [] https://www.bypeople.com/svg-low-poly-background-css-js-snippet/
