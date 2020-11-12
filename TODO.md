@@ -21,6 +21,10 @@
 - [] https://jsfiddle.net/5ykwgb01/3/
 - [] https://codepen.io/balapa/pen/xwPdrx
 - [] https://codepen.io/numerhero/full/PbpwmE
+- [] https://www.pinterest.com/pin/623326404653312507/
+- [] https://codepen.io/bsepiolo/pen/rNVYvWy
+- [] https://codepen.io/HamishMW/pen/VBqgzV
+- [] https://jsfiddle.net/knxpfer1/
 
 
 # Oct 2020
