@@ -14,6 +14,10 @@
 - [] https://trianglify.io/
 - [] https://jsfiddle.net/czq5ky3a/
 - [] https://codepen.io/zessx/pen/ZGBMXZ
+- [] https://codepen.io/NyX/pen/bEbKZz
+- [] https://jsfiddle.net/5ykwgb01/3/
+- [] https://codepen.io/balapa/pen/xwPdrx
+- [] https://codepen.io/numerhero/full/PbpwmE
 
 
 # Oct 2020
