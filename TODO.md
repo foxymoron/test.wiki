@@ -1,3 +1,7 @@
+# Dec 2020
+- [] https://www.youtube.com/watch?v=hCckk1Nj51Y
+- [] 
+
 # Nov 2020
 - [] https://www.samsung.com/au/support/tv-audio-video/using-bixby-on-a-samsung-remote-control/
 - [] https://www.freecodecamp.org/news/how-to-enable-es6-and-beyond-syntax-with-node-and-express-68d3e11fe1ab/
