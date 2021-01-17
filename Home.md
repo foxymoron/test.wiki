@@ -1,5 +1,15 @@
 # Welcome to the test wiki!
 
+## Audio
+1. https://www.digikey.in/en/maker/projects/tensorflow-lite-tutorial-part-1-wake-word-feature-extraction/54e1ce8520154081a58feb301ef9d87a
+2. https://www.digikey.in/en/maker/projects/generate-real-time-graph-from-bluetooth-device/e2a42aa56b314cbeacd62a75f8f6954c
+3. https://github.com/VaibhavBhapkar/Speaker-Identification-Using-Machine-Learning
+4. https://medium.com/analytics-vidhya/speaker-identification-using-machine-learning-3080ee202920
+5. https://github.com/astorfi/3D-convolutional-speaker-recognition
+6. https://github.com/Janghyun1230/Speaker_Verification
+7. https://github.com/Atul-Anand-Jha/Speaker-Identification-Python
+8. https://www.coursera.org/lecture/audio-signal-processing/audio-features-ZRurD
+
 ## Math
 1. [How to Take Derivatives](https://web.ma.utexas.edu/users/sadun/F11/408N/derivatives.pdf)
 
