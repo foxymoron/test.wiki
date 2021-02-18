@@ -1,3 +1,11 @@
+# Feb 2021
+- [] https://geekflare.com/gcp-load-balancer/
+- [] https://cloud.google.com/load-balancing/docs/https/setting-up-https
+- [] https://blog.percy.io/tuning-nginx-behind-google-cloud-platform-http-s-load-balancer-305982ddb340
+- [] https://medium.com/@duhroach/removing-the-need-for-caching-servers-with-gcps-load-balancers-ae516497c7fb
+- [] https://serverfault.com/questions/314574/nginx-real-ip-header-and-x-forwarded-for-seems-wrong
+- [] https://codelabs.developers.google.com/codelabs/cloud-webapp-hosting-gce#0
+
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
 - [] 
