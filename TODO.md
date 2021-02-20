@@ -6,6 +6,9 @@
 - [] https://serverfault.com/questions/314574/nginx-real-ip-header-and-x-forwarded-for-seems-wrong
 - [] https://codelabs.developers.google.com/codelabs/cloud-webapp-hosting-gce#0
 - [] https://github.com/in28minutes/spring-boot-vuejs-fullstack-examples/tree/master/spring-boot-jwt-auth-login-logout/backend-spring-boot-jwt-auth-login-logout/src/main/java/com/in28minutes/fullstack/springboot/jwt/basic/authentication/springbootreactjwtauthloginlogout/jwt
+- [] https://mherman.org/blog/dockerizing-a-vue-app/
+- [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
+- [] https://github.com/marwoj/seed-spring-vue-aws-ec2#prerequisites
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
