@@ -9,6 +9,8 @@
 - [] https://mherman.org/blog/dockerizing-a-vue-app/
 - [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
 - [] https://github.com/marwoj/seed-spring-vue-aws-ec2#prerequisites
+- [] https://medium.com/@milosbiljanovic/linting-spring-boot-with-sonarqube-b283facde6d4
+- [] 
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
