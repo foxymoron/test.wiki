@@ -5,6 +5,7 @@
 - [] https://medium.com/@duhroach/removing-the-need-for-caching-servers-with-gcps-load-balancers-ae516497c7fb
 - [] https://serverfault.com/questions/314574/nginx-real-ip-header-and-x-forwarded-for-seems-wrong
 - [] https://codelabs.developers.google.com/codelabs/cloud-webapp-hosting-gce#0
+- [] https://github.com/in28minutes/spring-boot-vuejs-fullstack-examples/tree/master/spring-boot-jwt-auth-login-logout/backend-spring-boot-jwt-auth-login-logout/src/main/java/com/in28minutes/fullstack/springboot/jwt/basic/authentication/springbootreactjwtauthloginlogout/jwt
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
