@@ -10,7 +10,12 @@
 - [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
 - [] https://github.com/marwoj/seed-spring-vue-aws-ec2#prerequisites
 - [] https://medium.com/@milosbiljanovic/linting-spring-boot-with-sonarqube-b283facde6d4
-- [] 
+- [] https://itnext.io/docker-101-fundamentals-the-dockerfile-b33b59d0f14b
+- [] https://itnext.io/docker-102-docker-compose-6bec46f18a0e
+- [] https://github.com/paigen11/docker-compose-example
+- [] https://docs.cloudfoundry.org/devguide/deploy-apps/blue-green.html
+- [] https://octopus.com/docs/deployments/patterns/canary-deployments
+- [] https://codeburst.io/a-complete-guide-to-deploying-your-web-app-to-amazon-web-service-2854ff6bc399
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
