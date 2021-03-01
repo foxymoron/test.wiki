@@ -16,6 +16,11 @@
 - [] https://docs.cloudfoundry.org/devguide/deploy-apps/blue-green.html
 - [] https://octopus.com/docs/deployments/patterns/canary-deployments
 - [] https://codeburst.io/a-complete-guide-to-deploying-your-web-app-to-amazon-web-service-2854ff6bc399
+- [] https://medium.com/@paigen11/using-docker-docker-compose-to-improve-your-full-stack-application-development-1e41280748f4
+- [] https://github.com/paigen11/mySqlRegistration
+- [] https://betterprogramming.pub/get-a-full-stack-development-environment-ready-with-docker-compose-b88d4a56a7f2
+- [] https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/dockerizing-our-front-and-backend
+- [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
