@@ -21,6 +21,7 @@
 - [] https://betterprogramming.pub/get-a-full-stack-development-environment-ready-with-docker-compose-b88d4a56a7f2
 - [] https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/dockerizing-our-front-and-backend
 - [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
+- [] https://itnext.io/a-beginners-guide-to-deploying-a-docker-application-to-production-using-docker-compose-de1feccd2893
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
