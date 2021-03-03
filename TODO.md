@@ -1,3 +1,7 @@
+# Me 2021
+- [] https://blog.56k.cloud/how-to-deploy-containers-directly-to-aws-ecs-using-docker/
+- [] https://github.com/vegasbrianc/docker-ecs-demo
+
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
 - [] https://cloud.google.com/load-balancing/docs/https/setting-up-https
