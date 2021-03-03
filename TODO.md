@@ -2,6 +2,8 @@
 - [] https://blog.56k.cloud/how-to-deploy-containers-directly-to-aws-ecs-using-docker/
 - [] https://github.com/vegasbrianc/docker-ecs-demo
 - [] https://cloud.google.com/compute/docs/containers/deploying-containers
+- [] https://medium.com/swlh/how-to-deploy-an-asp-net-application-with-kubernetes-3c00c5fa1c6e
+- [] https://github.com/zeppaman/kubernets-on-azure
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
