@@ -1,11 +1,15 @@
 # Me 2021
 - [] https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/
+- [] https://github.com/mreferre/yelb
 - [] https://aws.amazon.com/getting-started/hands-on/deploy-docker-containers/
 - [] https://blog.56k.cloud/how-to-deploy-containers-directly-to-aws-ecs-using-docker/
 - [] https://github.com/vegasbrianc/docker-ecs-demo
 - [] https://cloud.google.com/compute/docs/containers/deploying-containers
 - [] https://medium.com/swlh/how-to-deploy-an-asp-net-application-with-kubernetes-3c00c5fa1c6e
 - [] https://github.com/zeppaman/kubernets-on-azure
+- [] https://devspace.cloud/blog/2019/09/30/deploy-vue-js-to-kubernetes
+- [] https://www.fairwinds.com/blog/how-to-deploy-multi-tiered-web-application-with-kubernetes
+- [] https://github.com/FairwindsOps/k8s-workshop
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
@@ -31,7 +35,6 @@
 - [] https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/dockerizing-our-front-and-backend
 - [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
 - [] https://itnext.io/a-beginners-guide-to-deploying-a-docker-application-to-production-using-docker-compose-de1feccd2893
-- [] https://github.com/mreferre/yelb
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
