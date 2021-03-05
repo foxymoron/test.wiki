@@ -1,4 +1,4 @@
-# Me 2021
+# Mar 2021
 - [] https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/
 - [] https://github.com/mreferre/yelb
 - [] https://aws.amazon.com/getting-started/hands-on/deploy-docker-containers/
@@ -10,6 +10,8 @@
 - [] https://devspace.cloud/blog/2019/09/30/deploy-vue-js-to-kubernetes
 - [] https://www.fairwinds.com/blog/how-to-deploy-multi-tiered-web-application-with-kubernetes
 - [] https://github.com/FairwindsOps/k8s-workshop
+- [] https://cdk8s.io/docs/v1.0.0-beta.10/getting-started/
+- [] 
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
