@@ -37,6 +37,7 @@
 - [] https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/dockerizing-our-front-and-backend
 - [] https://medium.com/swlh/fullstack-with-vue-spring-boot-and-nginx-d22d13898d3e
 - [] https://itnext.io/a-beginners-guide-to-deploying-a-docker-application-to-production-using-docker-compose-de1feccd2893
+- [] https://www.callicoder.com/spring-boot-mysql-react-docker-compose-example/
 
 # Dec 2020
 - [] https://www.youtube.com/watch?v=hCckk1Nj51Y
