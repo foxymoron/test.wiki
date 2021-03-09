@@ -15,6 +15,10 @@
 - [] https://cloud.google.com/iap/docs/faq#what_domain_does_for_tcp_use
 - [] https://cloud.google.com/compute/docs/startupscript
 - [] https://cloud.google.com/compute/docs/instance-groups/autohealing-instances-in-migs#example_health_check_set_up
+- [] https://github.com/sasikumarvenkat/Spring-boot-mybatis
+- [] https://medium.com/@theopendle/setting-up-mybatis-for-spring-boot-for-an-sql-database-with-transactions-a87de8e63b13
+- [] https://howtodoinjava.com/spring-boot/actuator-endpoints-example/
+- [] https://www.baeldung.com/spring-boot-actuators
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
