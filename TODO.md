@@ -12,6 +12,7 @@
 - [] https://github.com/FairwindsOps/k8s-workshop
 - [] https://cdk8s.io/docs/v1.0.0-beta.10/getting-started/
 - [] https://cloud.google.com/load-balancing/docs/https/ext-https-lb-simple
+- [] https://cloud.google.com/iap/docs/faq#what_domain_does_for_tcp_use
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
