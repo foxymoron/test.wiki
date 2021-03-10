@@ -20,6 +20,7 @@
 - [] https://howtodoinjava.com/spring-boot/actuator-endpoints-example/
 - [] https://www.baeldung.com/spring-boot-actuators
 - [] https://github.com/kleingtm/docker-nginx-node-python
+- [] https://gist.github.com/devlim/a6258e2e8823e5470ee800c4724cf2b0
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
