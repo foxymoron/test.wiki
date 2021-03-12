@@ -23,6 +23,7 @@
 - [] https://gist.github.com/devlim/a6258e2e8823e5470ee800c4724cf2b0
 - [] https://geko.cloud/forward-real-ip-to-a-nginx-behind-a-gcp-load-balancer/
 - [] https://sonnguyen.ws/logrotate-nginx-custom-logs/
+- [] https://blog.percy.io/tuning-nginx-behind-google-cloud-platform-http-s-load-balancer-305982ddb340
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
