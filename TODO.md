@@ -24,6 +24,7 @@
 - [] https://geko.cloud/forward-real-ip-to-a-nginx-behind-a-gcp-load-balancer/
 - [] https://sonnguyen.ws/logrotate-nginx-custom-logs/
 - [] https://blog.percy.io/tuning-nginx-behind-google-cloud-platform-http-s-load-balancer-305982ddb340
+- [] https://stackoverflow.com/questions/35694457/how-to-log-only-5xx-errors-on-uwsgi
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
