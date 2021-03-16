@@ -26,6 +26,7 @@
 - [] https://blog.percy.io/tuning-nginx-behind-google-cloud-platform-http-s-load-balancer-305982ddb340
 - [] https://stackoverflow.com/questions/35694457/how-to-log-only-5xx-errors-on-uwsgi
 - [] https://www.techatbloomberg.com/blog/configuring-uwsgi-production-deployment/
+- [] https://flask.palletsprojects.com/en/1.1.x/tutorial/deploy/
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
