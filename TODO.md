@@ -25,6 +25,7 @@
 - [] https://sonnguyen.ws/logrotate-nginx-custom-logs/
 - [] https://blog.percy.io/tuning-nginx-behind-google-cloud-platform-http-s-load-balancer-305982ddb340
 - [] https://stackoverflow.com/questions/35694457/how-to-log-only-5xx-errors-on-uwsgi
+- [] https://www.techatbloomberg.com/blog/configuring-uwsgi-production-deployment/
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
