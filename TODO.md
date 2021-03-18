@@ -27,6 +27,14 @@
 - [] https://stackoverflow.com/questions/35694457/how-to-log-only-5xx-errors-on-uwsgi
 - [] https://www.techatbloomberg.com/blog/configuring-uwsgi-production-deployment/
 - [] https://flask.palletsprojects.com/en/1.1.x/tutorial/deploy/
+- [] https://images.samsung.com/is/content/samsung/p5/in/air-conditioners/2021-air-conditioners-catalogue.pdf
+- [] https://www.youtube.com/watch?v=W8pNGx8TIIk
+- [] https://www.youtube.com/watch?v=3geHBAVmNPM
+- [] https://www.fonearena.com/blog/331024/samsung-2021-ac-india-price-features.html
+- [] https://www.coolingpost.com/products/samsung-adds-air-cleaning-to-windfree-air-conditioner/
+- [] https://www.businesstoday.in/technology/launch/samsung-launches-51-new-air-conditioners-for-2021-check-out-details/story/427823.html
+- [] https://www.bijlibachao.com/air-conditioners/ac-vs-air-purifier-which-is-better-for-air-purification.html
+- [] https://www.samsung.com/in/air-conditioners/split-ac/split-ac-ar18ty3cawk/
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
