@@ -35,6 +35,7 @@
 - [] https://www.businesstoday.in/technology/launch/samsung-launches-51-new-air-conditioners-for-2021-check-out-details/story/427823.html
 - [] https://www.bijlibachao.com/air-conditioners/ac-vs-air-purifier-which-is-better-for-air-purification.html
 - [] https://www.samsung.com/in/air-conditioners/split-ac/split-ac-ar18ty3cawk/
+- [] https://downloadcenter.samsung.com/content/UM/201610/20161026105334470/SSEC_ACR_Jupiter_India_Malaysia_AX40K__IB_DB68-06207A-02_161025.pdf
 
 # Feb 2021
 - [] https://geekflare.com/gcp-load-balancer/
