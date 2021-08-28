@@ -73,3 +73,9 @@ Ref: [Cohort Analysis: Beginners Guide to Improving Retention](https://clevertap
 ## Cohort Analysis Example
 Daily cohort of users who have launched an app first time and revisited the app in the next 10 days.
 <img src="https://d35fo82fjcw0y8.cloudfront.net/2016/03/03210554/table1a2.png"></img>
+Acquisition Cohorts:  Finding Problem Moments in Your App
+<img src="https://d35fo82fjcw0y8.cloudfront.net/2016/03/03210553/table1b.png"></img>
+<img src="https://d35fo82fjcw0y8.cloudfront.net/2016/03/03210540/line-chart.png"></img>
+Behavioral Cohorts: Customer Retention Analysis
+<img src="https://d35fo82fjcw0y8.cloudfront.net/2016/03/03210553/behavioral-cohorts.png"></img>
+<img src="https://d35fo82fjcw0y8.cloudfront.net/2016/03/03210553/behavioral-cohorts.png"></img>
