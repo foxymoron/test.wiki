@@ -60,4 +60,16 @@ Insight into marketing, sales, revenue and growth
 7. TAM - Total Addressable Market
 - A superset of all current and potential users
 
-# [https://clevertap.com/blog/cohort-analysis/](Cohort Analysis: Beginners Guide to Improving Retention)
+# Cohort Analysis
+Ref: [Cohort Analysis: Beginners Guide to Improving Retention](https://clevertap.com/blog/cohort-analysis/)
+- Subset of Behavioural analytics
+- Rather than looking at all users as one unit, it breaks them into related groups for analysis. 
+- These related groups, or cohorts, usually share common characteristics or experiences within a defined time-span.
+- Tool to measure user engagement over time. 
+- It helps to know whether user engagement is actually getting better over time or is only appearing to improve because of growth.
+- Valuable because it helps to separate growth metrics from engagement metrics as growth can easily mask engagement problems. 
+- In reality, the lack of activity of the old users is being hidden by the impressive growth numbers of new users, which results in concealing the lack of engagement from a small number of people.
+
+## Cohort Analysis Example
+Daily cohort of users who have launched an app first time and revisited the app in the next 10 days.
+<img src="https://d35fo82fjcw0y8.cloudfront.net/2016/03/03210554/table1a2.png"></img>
