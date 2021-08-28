@@ -59,3 +59,5 @@ Insight into marketing, sales, revenue and growth
 6. ARPU - Avg. Revenue Per User
 7. TAM - Total Addressable Market
 - A superset of all current and potential users
+
+# [https://clevertap.com/blog/cohort-analysis/](Cohort Analysis: Beginners Guide to Improving Retention)
