@@ -1,3 +1,9 @@
+# Oct 2021
+- https://mixkit.co/free-stock-video/beautiful-sunrise-landscape-1944/
+- https://mixkit.co/free-stock-video/lake-surrounded-by-dry-grass-in-the-savanna-5030/
+- https://mixkit.co/free-stock-video/small-boat-in-a-great-heavenly-place-4997/
+- https://www.videvo.net/video/incredible-rippling-off-rocks-motion-background/784/
+
 # Apr 2021
 - [] https://github.com/docker/for-win/issues/5326
 
