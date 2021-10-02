@@ -3,6 +3,12 @@
 - https://mixkit.co/free-stock-video/lake-surrounded-by-dry-grass-in-the-savanna-5030/
 - https://mixkit.co/free-stock-video/small-boat-in-a-great-heavenly-place-4997/
 - https://www.videvo.net/video/incredible-rippling-off-rocks-motion-background/784/
+- https://gist.github.com/flpvsk/047140b31c968001dc563998f7440cc1
+- https://warpdesign.fr/webaudio-from-scriptprocessornode-to-the-new-audioworklet-api
+- https://developers.google.com/web/updates/2017/12/audio-worklet
+- https://docs.houndify.com/sdks/docs/javascript
+- https://gist.github.com/Restuta/e400a555ba24daa396cc
+- https://stackoverflow.com/questions/65447236/scriptnode-onaudioprocess-is-deprecated-any-alternative
 
 # Apr 2021
 - [] https://github.com/docker/for-win/issues/5326
