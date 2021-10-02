@@ -9,6 +9,7 @@
 - https://docs.houndify.com/sdks/docs/javascript
 - https://gist.github.com/Restuta/e400a555ba24daa396cc
 - https://stackoverflow.com/questions/65447236/scriptnode-onaudioprocess-is-deprecated-any-alternative
+- https://www.youtube.com/watch?v=aJun0Q0CG_A
 
 # Apr 2021
 - [] https://github.com/docker/for-win/issues/5326
