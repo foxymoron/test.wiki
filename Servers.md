@@ -122,4 +122,4 @@ A content delivery network (CDN) is a globally distributed network of proxy serv
 We need to ensure no data loss in the service. Hence, we need to store multiple copies of each file so that if one storage server dies we can retrieve it from the other copy present on a different storage server. The same principle can be applied to other parts. We can have multiple replicas of services running in the system, so if a few services die down, the system still remains available and running. If only one instance of a service is required to run at any point, we can run a redundant secondary copy of the service that is not serving any traffic, but it can take control after the failover when primary has a problem.
 
 #### 6.4 Final Design:
-<img src="https://miro.medium.com/max/2000/1*XlT7K0TeMfn2Yu4azqcG0g.jpeg width="500">
+<img src="https://miro.medium.com/max/2000/1*XlT7K0TeMfn2Yu4azqcG0g.jpeg" width="500">
