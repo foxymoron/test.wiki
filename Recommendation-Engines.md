@@ -52,4 +52,7 @@ Advantages over User-based Collaborative Filtering:
 - There are usually a lot fewer items than people, therefore easier to maintain and compute the matrices.
 - Shilling attacks are much harder because items cannot be faked.
 
-Ref: https://www.analyticsvidhya.com/blog/2020/11/create-your-own-movie-movie-recommendation-system/
+References: 
+- [Recommendation System: Item-based Collaborative Filtering](https://www.analyticsvidhya.com/blog/2020/11/create-your-own-movie-movie-recommendation-system/)
+- [Recommendation System: Matrix Factorization](https://towardsdatascience.com/recommendation-system-matrix-factorization-d61978660b4b)
+- 
