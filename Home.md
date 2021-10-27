@@ -1,5 +1,11 @@
 # Welcome to the test wiki!
 
+## Read
+1. npm workspaces vs pnpm workspace vs lerna
+2. matomo - self hosted website analytics server and tracking script
+3. dynamodb - nosql at scale but expensive. good with single table design
+4. graphql - query execution engine, database agnostic
+
 ## Audio
 1. https://www.digikey.in/en/maker/projects/tensorflow-lite-tutorial-part-1-wake-word-feature-extraction/54e1ce8520154081a58feb301ef9d87a
 2. https://www.digikey.in/en/maker/projects/generate-real-time-graph-from-bluetooth-device/e2a42aa56b314cbeacd62a75f8f6954c
