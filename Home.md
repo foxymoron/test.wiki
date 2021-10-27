@@ -6,6 +6,7 @@
 3. dynamodb - nosql at scale but expensive. good with single table design
 4. graphql - query execution engine, database agnostic
 5. winkNLP
+6. mindmeld - https://github.com/cisco/mindmeld
 
 ## Audio
 1. https://www.digikey.in/en/maker/projects/tensorflow-lite-tutorial-part-1-wake-word-feature-extraction/54e1ce8520154081a58feb301ef9d87a
