@@ -1,3 +1,11 @@
+# Dec 2021
+- https://robotics.stackexchange.com/questions/15884/whats-the-difference-among-rgb-d-camera-depth-camera-3d-camera-and-stereo-ca
+- https://www.reddit.com/r/computervision/comments/mtgir1/what_is_the_difference_between_stereo_camera_and/
+- https://downloadcenter.samsung.com/content/UM/201312/20131223184830406/[ENG_US]FPATSCF-4.103.pdf
+- https://www.geeksforgeeks.org/realtime-distance-estimation-using-opencv-python/
+- https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/
+- 
+
 # Nov 2021
 - https://dev.to/bryanleetc/vue-renderless-component-fun-google-analytics-event-tracker-5e2p
 - https://dev.to/webdeasy/how-to-integrate-matomo-into-your-vue-js-application-3oho
