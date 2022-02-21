@@ -19,4 +19,4 @@
 - Pig, Hive, Spark
 
 # Data storage
-- MySQL, NoSQL, HDFS, HBase, Cassandra, MongoDB, Impala
+- MySQL, HDFS, HBase, Cassandra, MongoDB, Impala
