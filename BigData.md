@@ -20,3 +20,4 @@
 
 # Data storage
 - MySQL, HDFS, HBase, Cassandra, MongoDB, Impala
+- ACID, CAP
