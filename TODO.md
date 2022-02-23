@@ -1,5 +1,6 @@
 # Feb 2022
 - https://www.objectivity.co.uk/blog/how-to-live-without-docker-desktop-developers-perspective/
+- https://lippertmarkus.com/2021/09/04/containers-without-docker-desktop/
 
 # Dec 2021
 - https://robotics.stackexchange.com/questions/15884/whats-the-difference-among-rgb-d-camera-depth-camera-3d-camera-and-stereo-ca
