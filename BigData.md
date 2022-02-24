@@ -4,6 +4,8 @@
 - Distributed storage, Distributed processing
 - process is moved to data rather than vice versa
 
+# 5Ps of Data Science
+- Purpose, People, Process, Platform, Programmability
 
 # Data logging, monitoring
 - minikube, K8s
