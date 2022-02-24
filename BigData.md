@@ -27,10 +27,10 @@
 - ACID, CAP
 
 # Security
-- Kerberos
-- Knox (controls external access)
-- Ranger (controls internal access of bigdata applications)
-- Sentry (new player)
+- Kerberos - authentication protocols developed at MIT
+- Knox (controls external access, its a http proxy gateway for hadoop services)
+- Ranger (controls internal access of bigdata applications, its role and attribute based authorization)
+- Sentry (new player, role base authentication and authorization)
 
 # Bigdata Vendors
 Opensource is free but Enterprises need bundled support. That's where vendors come in.
@@ -53,6 +53,9 @@ They basically provide the same opensource tech maybe enhanced and with tech sup
 - need to be processed as soon as data comes
 - fault tolerance and exactly once processing are important
 - Tools: Flume, NiFi, Flink
+
+- track realtime GPS data from vehicles - Storm
+- analyze Sports data in realtime - Stream Sets
 
 Activity: Solve these storage exercises
 Storage Exercises
