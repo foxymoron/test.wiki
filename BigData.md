@@ -10,6 +10,8 @@
 - ELK, EFK
 - Prometheus, AlertManager, Grafana
 - Nagios
+- Sqoop
+- Flink
 - NiFi
 - Flume
 - Kafka, Kafka streams
