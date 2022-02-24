@@ -24,6 +24,26 @@
 - MySQL, HDFS, HBase, Cassandra, MongoDB, Impala
 - ACID, CAP
 
+# Security
+- Kerberos
+- Knox (controls external access)
+- Ranger (controls internal access of bigdata applications)
+- Sentry (new player)
+
+# Batch data
+- data comes in periodically (once a day or week)
+- Eg. data from rdbms, archived files, clients sending periodically
+- can be processed through a scheduler
+- bulk loading to bigdata file system like HDFS, HBase, Cassandra etc..
+- Tools: Sqoop, distcp
+
+# Streaming data
+- data comes in continuously
+- Eg. from twitter, application log files, messaging system etc..
+- need to be processed as soon as data comes
+- fault tolerance and exactly once processing are important
+- Tools: Flume, NiFi, Flink
+
 Activity: Solve these storage exercises
 Storage Exercises
 
