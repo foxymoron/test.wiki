@@ -30,6 +30,14 @@
 - Ranger (controls internal access of bigdata applications)
 - Sentry (new player)
 
+# Bigdata Vendors
+Opensource is free but Enterprises need bundled support. That's where vendors come in.
+They basically provide the same opensource tech maybe enhanced and with tech support, warranty etc...
+- Cloudera -  provides Cloudera Data Platform
+- MapR - provides MapR Data Platform
+- Hortonworks - 
+- AWS, Google, Azure also obviously
+
 # Batch data
 - data comes in periodically (once a day or week)
 - Eg. data from rdbms, archived files, clients sending periodically
