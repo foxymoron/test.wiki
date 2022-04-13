@@ -1,6 +1,7 @@
 # Apr 2022
 - https://marketplace.visualstudio.com/items?itemName=laithsaid.wdc-extension
 - https://laithsaid.gallerycdn.vsassets.io/extensions/laithsaid/wdc-extension/1.1.7/1529144914438/Microsoft.VisualStudio.Services.Screenshots.1
+- https://soshace.com/implementing-role-based-access-control-in-a-node-js-application/
 
 # Feb 2022
 - https://www.objectivity.co.uk/blog/how-to-live-without-docker-desktop-developers-perspective/
