@@ -276,6 +276,7 @@ https://github.com/a-hurst/Installation-guide-for-GitLab-on-OS-X<br>
 6. [TVInputDevice API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/tvinputdevice-api)
 7. [MessagePort API](https://developer.samsung.com/tv/develop/api-references/tizen-web-device-api-references/messageport-api)
 8. [Seller Office](https://seller.samsungapps.com/tv/member/logout)
+9. [How to Develop & Publish Tizen Apps for Samsung Smart TV: Our Guide for Javascript Engineers](https://promwad.com/company/news/how-develop-publish-tizen-apps-smart-tv-our-guide-javascript-engineers)
 
 ## Deployment
 1. [how-you-can-host-multiple-domain-names-and-projects-in-one-vps](https://medium.com/free-code-camp/how-you-can-host-multiple-domain-names-and-projects-in-one-vps-7aed4f56e7a1)
