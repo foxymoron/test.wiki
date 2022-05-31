@@ -1,3 +1,6 @@
+# Jun 2022
+- https://github.com/bencodezen/vue-enterprise-boilerplate
+
 # Apr 2022
 - https://marketplace.visualstudio.com/items?itemName=laithsaid.wdc-extension
 - https://laithsaid.gallerycdn.vsassets.io/extensions/laithsaid/wdc-extension/1.1.7/1529144914438/Microsoft.VisualStudio.Services.Screenshots.1
