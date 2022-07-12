@@ -1,5 +1,6 @@
 # Jun 2022
 - https://github.com/bencodezen/vue-enterprise-boilerplate
+- https://codevoweb.com/github-oauth-authentication-vue-and-node/
 
 # Apr 2022
 - https://marketplace.visualstudio.com/items?itemName=laithsaid.wdc-extension
