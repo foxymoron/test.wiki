@@ -1,3 +1,7 @@
+# Aug 2022
+- https://medium.com/teamzerolabs/node-js-monitoring-with-prometheus-grafana-3056362ccb80
+- https://grafana.com/grafana/dashboards/12230-node-js-dashboard/
+
 # Jun 2022
 - https://github.com/bencodezen/vue-enterprise-boilerplate
 - https://codevoweb.com/github-oauth-authentication-vue-and-node/
