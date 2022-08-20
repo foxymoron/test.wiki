@@ -5,6 +5,8 @@
 - https://blog.risingstack.com/nodejs-microservices-scaling-case-study/
 - https://www.gspann.com/resources/blogs/mysql-database-monitoring-with-grafana-and-prometheus/
 - https://phoenixnap.com/blog/technical-debt
+- https://github.com/mcollina/autocannon
+- https://github.com/denji/awesome-http-benchmark
 
 # Jun 2022
 - https://github.com/bencodezen/vue-enterprise-boilerplate
