@@ -4,6 +4,7 @@
 - https://github.com/RisingStack/example-prometheus-nodejs
 - https://blog.risingstack.com/nodejs-microservices-scaling-case-study/
 - https://www.gspann.com/resources/blogs/mysql-database-monitoring-with-grafana-and-prometheus/
+- https://phoenixnap.com/blog/technical-debt
 
 # Jun 2022
 - https://github.com/bencodezen/vue-enterprise-boilerplate
