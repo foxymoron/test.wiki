@@ -10,6 +10,7 @@
 - https://blog.appsignal.com/2021/02/03/improving-node-application-performance-with-clustering.html
 - https://codersociety.com/blog/articles/nodejs-application-monitoring-with-prometheus-and-grafana
 - https://www.digitalocean.com/community/tutorials/how-to-set-up-replication-in-mysql
+- https://devtails.xyz/using-github-actions-to-deploy-a-react-app-and-express-api-over-ssh-in-15-seconds#my-workflow
 
 # Jun 2022
 - https://github.com/bencodezen/vue-enterprise-boilerplate
