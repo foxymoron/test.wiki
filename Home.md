@@ -1,5 +1,9 @@
 # Welcome to the test wiki!
 
+## Statistics
+1. https://www.scribbr.com/methodology/types-of-variables/
+2. https://www.scribbr.com/statistics/quartiles-quantiles/
+
 ## Read
 1. npm workspaces vs pnpm workspace vs lerna
 2. matomo - self hosted website analytics server and tracking script
