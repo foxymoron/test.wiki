@@ -1,3 +1,6 @@
+# Oct 2022
+- https://aws.amazon.com/premiumsupport/knowledge-center/eks-iam-permissions-namespaces/
+
 # Aug 2022
 - https://medium.com/teamzerolabs/node-js-monitoring-with-prometheus-grafana-3056362ccb80
 - https://grafana.com/grafana/dashboards/12230-node-js-dashboard/
