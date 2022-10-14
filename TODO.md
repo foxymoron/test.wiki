@@ -1,6 +1,9 @@
 # Oct 2022
 - https://aws.amazon.com/premiumsupport/knowledge-center/eks-iam-permissions-namespaces/
 - https://marcincuber.medium.com/amazon-eks-rbac-and-iam-access-f124f1164de7
+- https://www.padok.fr/en/blog/aws-eks-cluster
+- https://eksctl.io/usage/iam-identity-mappings/
+- https://aws.amazon.com/premiumsupport/knowledge-center/amazon-eks-cluster-access/
 
 # Aug 2022
 - https://medium.com/teamzerolabs/node-js-monitoring-with-prometheus-grafana-3056362ccb80
