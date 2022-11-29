@@ -1,4 +1,5 @@
 # Nov 2022
+- https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
 - https://github.com/toddaustin07/MQTT_SmartApp#readme
 
 # Oct 2022
