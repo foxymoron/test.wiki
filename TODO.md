@@ -1,3 +1,6 @@
+# Nov 2022
+- https://github.com/toddaustin07/MQTT_SmartApp#readme
+
 # Oct 2022
 - https://aws.amazon.com/premiumsupport/knowledge-center/eks-iam-permissions-namespaces/
 - https://marcincuber.medium.com/amazon-eks-rbac-and-iam-access-f124f1164de7
