@@ -1,3 +1,11 @@
+# Dec 2022
+- https://towardsdatascience.com/anomaly-detection-def662294a4e
+- https://docs.aws.amazon.com/quicksight/latest/user/how-does-rcf-detect-anomalies.html
+- http://proceedings.mlr.press/v48/guha16.pdf
+- https://arxiv.org/abs/2202.01891
+- https://help.qsensei.com/hc/en-us/articles/4406830404753-Method-for-Outlier-Detection-Random-cut-forest-RCF-
+- 
+
 # Nov 2022
 - https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
 - https://github.com/toddaustin07/MQTT_SmartApp#readme
