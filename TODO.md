@@ -4,7 +4,7 @@
 - http://proceedings.mlr.press/v48/guha16.pdf
 - https://arxiv.org/abs/2202.01891
 - https://help.qsensei.com/hc/en-us/articles/4406830404753-Method-for-Outlier-Detection-Random-cut-forest-RCF-
-- 
+- https://noise.getoto.net/2020/11/25/a-deep-dive-into-high-cardinality-anomaly-detection-in-elasticsearch/
 
 # Nov 2022
 - https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
