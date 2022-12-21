@@ -6,6 +6,10 @@
 - https://help.qsensei.com/hc/en-us/articles/4406830404753-Method-for-Outlier-Detection-Random-cut-forest-RCF-
 - https://noise.getoto.net/2020/11/25/a-deep-dive-into-high-cardinality-anomaly-detection-in-elasticsearch/
 
+- https://coralogix.com/blog/elasticsearch-disk-and-data-storage-optimizations-with-benchmarks/
+- https://coralogix.com/blog/flux-tutorial-implementing-continuous-integration-into-your-kubernetes-cluster/
+- https://coralogix.com/blog/running-elk-on-kubernetes-with-eck-part-3/
+
 # Nov 2022
 - https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
 - https://github.com/toddaustin07/MQTT_SmartApp#readme
