@@ -9,6 +9,7 @@
 - https://coralogix.com/blog/flux-tutorial-implementing-continuous-integration-into-your-kubernetes-cluster/
 - https://coralogix.com/blog/running-elk-on-kubernetes-with-eck-part-3/
 - https://morioh.com/p/91ef450fe563
+- https://github.com/thatisuday/npm-no-avatar
 
 # Nov 2022
 - https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
