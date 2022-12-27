@@ -10,6 +10,10 @@
 - https://coralogix.com/blog/running-elk-on-kubernetes-with-eck-part-3/
 - https://morioh.com/p/91ef450fe563
 - https://github.com/thatisuday/npm-no-avatar
+- https://cdn.dribbble.com/userupload/2812091/file/original-fa92cdd7df1203e8b4848e172f3648a5.png?compress=1&resize=2400x1800
+- https://cdn.dribbble.com/userupload/2896378/file/original-ded7131afebfb27f43feabb61e42d15a.png?compress=1&resize=1600x1200
+- https://cdn.dribbble.com/users/1325623/screenshots/15020239/media/529df68a4b73551f521a4c5bc4b57528.png
+- https://cdn.dribbble.com/users/1325623/screenshots/15020239/media/529df68a4b73551f521a4c5bc4b57528.png
 
 # Nov 2022
 - https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
