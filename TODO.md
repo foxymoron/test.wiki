@@ -13,7 +13,16 @@
 - https://cdn.dribbble.com/userupload/2812091/file/original-fa92cdd7df1203e8b4848e172f3648a5.png?compress=1&resize=2400x1800
 - https://cdn.dribbble.com/userupload/2896378/file/original-ded7131afebfb27f43feabb61e42d15a.png?compress=1&resize=1600x1200
 - https://cdn.dribbble.com/users/1325623/screenshots/15020239/media/529df68a4b73551f521a4c5bc4b57528.png
-- https://cdn.dribbble.com/users/1325623/screenshots/15020239/media/529df68a4b73551f521a4c5bc4b57528.png
+- https://cdn.dribbble.com/users/2281714/screenshots/14139442/media/4415fd2e9e5d65dee0b6787f4eb389bc.png
+- https://cdn.dribbble.com/users/5751074/screenshots/18174717/media/b24284a73286a5cb8d43e6003808fe5c.png
+- https://cdn.dribbble.com/userupload/3940590/file/original-014d757a58734db8cb850590733e4228.png?compress=1&resize=3200x2400
+- https://cdn.dribbble.com/users/3577980/screenshots/10490036/media/01117b38e5503c1f4b13fb76fbd7ecae.jpg
+- https://assets.materialup.com/uploads/cd9f2af9-5738-47a6-bb32-bc75ff65a94c/preview.jpg
+- https://cdn.dribbble.com/userupload/4171061/file/original-f6b8f95578d4a438df8a708c348c8fa5.png?compress=1&resize=2400x1801
+- https://cdn.dribbble.com/users/4235434/screenshots/17797193/media/4ba9aceddf26acca6f83a775f083c58e.png
+- https://cdn.dribbble.com/userupload/2812091/file/original-fa92cdd7df1203e8b4848e172f3648a5.png?compress=1&resize=2048x1536
+- https://cdn.dribbble.com/userupload/2745586/file/original-7f0fa031e809b3802ff3a65736b38259.png?compress=1&resize=2048x1536&vertical=center
+- 
 
 # Nov 2022
 - https://community.smartthings.com/t/integration-solutions-using-mqtt/245186
