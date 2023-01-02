@@ -1,3 +1,7 @@
+# Jan 2023
+- https://www.pinterest.com/pin/824018063050369449/
+- 
+
 # Dec 2022
 - https://towardsdatascience.com/anomaly-detection-def662294a4e
 - https://docs.aws.amazon.com/quicksight/latest/user/how-does-rcf-detect-anomalies.html
