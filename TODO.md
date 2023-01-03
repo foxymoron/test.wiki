@@ -1,5 +1,9 @@
 # Jan 2023
 - https://www.pinterest.com/pin/824018063050369449/
+- https://github.com/man15h/vue-jazzicon
+- https://github.com/LeCoupa/vuetimeline
+- https://www.smashingmagazine.com/2018/02/sse-websockets-data-flow-http2/
+- https://www.digitalocean.com/community/tutorials/nodejs-server-sent-events-build-realtime-app
 - 
 
 # Dec 2022
