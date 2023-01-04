@@ -6,7 +6,7 @@
 - https://www.digitalocean.com/community/tutorials/nodejs-server-sent-events-build-realtime-app
 - https://openconnectivity.org/specs/OCF_Device_To_Cloud_Services_Specification_v2.2.3.pdf
 - https://www.mdpi.com/2079-9292/8/3/311
-- 
+- https://openconnectivity.org/specs/OCF_Device_Specification_v2.0.0.pdf
 
 # Dec 2022
 - https://towardsdatascience.com/anomaly-detection-def662294a4e
