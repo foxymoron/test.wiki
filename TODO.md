@@ -7,6 +7,8 @@
 - https://openconnectivity.org/specs/OCF_Device_To_Cloud_Services_Specification_v2.2.3.pdf
 - https://www.mdpi.com/2079-9292/8/3/311
 - https://openconnectivity.org/specs/OCF_Device_Specification_v2.0.0.pdf
+- https://downloadcenter.samsung.com/content/UC/202210/20221013152829127/EN/English/RF8000B_US_EN-US_home.html
+- https://www.youtube.com/@SamsungCare
 
 # Dec 2022
 - https://towardsdatascience.com/anomaly-detection-def662294a4e
