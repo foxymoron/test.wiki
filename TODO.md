@@ -9,6 +9,8 @@
 - https://openconnectivity.org/specs/OCF_Device_Specification_v2.0.0.pdf
 - https://downloadcenter.samsung.com/content/UC/202210/20221013152829127/EN/English/RF8000B_US_EN-US_home.html
 - https://www.youtube.com/@SamsungCare
+- https://www.youtube.com/watch?v=7NwxMyqUyJw
+- 
 
 # Dec 2022
 - https://towardsdatascience.com/anomaly-detection-def662294a4e
