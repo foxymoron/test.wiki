@@ -10,6 +10,7 @@
 - https://downloadcenter.samsung.com/content/UC/202210/20221013152829127/EN/English/RF8000B_US_EN-US_home.html
 - https://www.youtube.com/@SamsungCare
 - https://www.youtube.com/watch?v=7NwxMyqUyJw
+- https://www.superradiatorcoils.com/blog/4-main-refrigeration-cycle-components
 - https://dribbble.com/shots/14349474-eLearning-Platform-Exploration/attachments/6014705?mode=media
 - https://dribbble.com/shots/14928245-Trainee-Dashboard/attachments/6643927?mode=media
 - https://dribbble.com/shots/14961002-Completion-Activity-Overview/attachments/6679211?mode=media
