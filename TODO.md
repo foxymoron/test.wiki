@@ -16,6 +16,7 @@
 - https://dribbble.com/shots/14961002-Completion-Activity-Overview/attachments/6679211?mode=media
 - https://dribbble.com/shots/3161212-HL-Dashboard-Dark-WIP/attachments/9679890?mode=media
 - https://dribbble.com/shots/2511136-Dashboard-for-HR-service/attachments/494466?mode=media
+- https://cdn.dribbble.com/users/739023/screenshots/11374416/media/2831a93830e5d834fc76e4ffd0b58ceb.mp4
 
 # Dec 2022
 - https://towardsdatascience.com/anomaly-detection-def662294a4e
