@@ -17,6 +17,12 @@
 - https://dribbble.com/shots/3161212-HL-Dashboard-Dark-WIP/attachments/9679890?mode=media
 - https://dribbble.com/shots/2511136-Dashboard-for-HR-service/attachments/494466?mode=media
 - https://cdn.dribbble.com/users/739023/screenshots/11374416/media/2831a93830e5d834fc76e4ffd0b58ceb.mp4
+- https://dribbble.com/shots/4696013-Subject-with-assignments-Study-System
+- https://dribbble.com/shots/11112665-Pending-Invitation/attachments/2712992?mode=media
+- https://dribbble.com/shots/4596612-Daily-UI-078-Pending-Invitation/attachments/10485797?mode=media
+- https://dribbble.com/shots/2978448/attachments/2978448-Invite-members?mode=media
+- https://asana.com/guide/help/premium/approvals
+- https://www.digitalocean.com/community/tutorials/nodejs-server-sent-events-build-realtime-app
 
 # Dec 2022
 - https://towardsdatascience.com/anomaly-detection-def662294a4e
