@@ -29,7 +29,7 @@
 - https://cdn.dribbble.com/users/559871/avatars/normal/d2ab046eb2d65cdaa77b7aeb839e0948.png?1652193072
 -  
 - https://vueschool.io/articles/vuejs-tutorials/how-to-migrate-from-vue-cli-to-vite/
-- 
+- https://dev.to/goodidea/setting-up-pm2-ci-deployments-with-github-actions-1494
 
 # Jan 2023
 - https://www.pinterest.com/pin/824018063050369449/
