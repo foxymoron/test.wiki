@@ -30,6 +30,10 @@
 -  
 - https://vueschool.io/articles/vuejs-tutorials/how-to-migrate-from-vue-cli-to-vite/
 - https://dev.to/goodidea/setting-up-pm2-ci-deployments-with-github-actions-1494
+-
+- https://ictinstitute.nl/wp-content/uploads/2020/09/5.-Zandvliet-Learning-Analytics-Dashboards_2585387_FINAL.pdf
+- https://www.ispringsolutions.com/blog/lms-reports
+- 
 
 # Jan 2023
 - https://www.pinterest.com/pin/824018063050369449/
