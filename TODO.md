@@ -36,6 +36,8 @@
 - https://www.ispringsolutions.com/blog/lms-reports
 - https://github.com/massgov/dashboard-style-helpers/blob/master/app/css/dashboard--master.css
 - 
+- https://cdn.dribbble.com/userupload/3393400/file/original-467235a3453aaf787ed78c920c9fbbf5.png?compress=1&resize=3200x2400
+- 
 
 # Jan 2023
 - https://www.pinterest.com/pin/824018063050369449/
