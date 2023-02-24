@@ -51,6 +51,13 @@
 - https://cdn.dribbble.com/users/2117939/screenshots/17098240/media/35a1b4737af353933d400ad6157e7921.png
 - https://cdn.dribbble.com/users/593304/screenshots/15924228/media/37089ab9d792fa23d65ea4961a4a4ccd.png
 - 
+- https://dashbird.io/blog/aws-api-gateway-vs-application-load-balancer/
+- https://dashbird.io/blog/can-api-gateway-act-load-balancer/
+- https://dashbird.io/knowledge-base/logging/lambda-invocation-function-and-runtime-errors/
+- https://docs.preset.io/docs/caching-in-preset
+- https://stackoverflow.com/questions/73066916/understand-how-caching-helps-in-auto-refreshing-superset-dashboards
+- https://github.com/apache/superset/issues/18933
+- 
 
 # Jan 2023
 - https://www.pinterest.com/pin/824018063050369449/
