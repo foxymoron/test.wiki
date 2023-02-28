@@ -57,7 +57,7 @@
 - https://docs.preset.io/docs/caching-in-preset
 - https://stackoverflow.com/questions/73066916/understand-how-caching-helps-in-auto-refreshing-superset-dashboards
 - https://github.com/apache/superset/issues/18933
-- 
+- https://www.ataccama.com/platform/data-catalog
 
 # Jan 2023
 - https://www.pinterest.com/pin/824018063050369449/
