@@ -1,3 +1,8 @@
+# Mar 2023
+- https://emilygorcenski.com/post/configuring-a-data-science-workbench/
+- https://github.com/sachua/mlflow-docker-compose
+- https://towardsdatascience.com/deploy-mlflow-with-docker-compose-8059f16b6039
+
 # Feb 2023
 - https://www.uidesigntemplates.com/wp-content/uploads/edd/2020/05/figma-black-white-dashboard-min.png
 - https://cdn.dribbble.com/users/427857/screenshots/11278841/media/a1b01f4af6558f7c446f3ed1bf57beea.jpg
