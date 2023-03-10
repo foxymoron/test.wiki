@@ -2,6 +2,10 @@
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
 - https://github.com/sachua/mlflow-docker-compose
 - https://towardsdatascience.com/deploy-mlflow-with-docker-compose-8059f16b6039
+- 
+- https://modelserving.com/blog/mlops-with-bentoml
+- https://medium.com/codex/deploying-the-best-model-in-a-few-minutes-with-bentoml-and-mlflow-dd28befd5caa
+- https://github.com/BexTuychiev/pet_pawpularity
 
 # Feb 2023
 - https://www.uidesigntemplates.com/wp-content/uploads/edd/2020/05/figma-black-white-dashboard-min.png
