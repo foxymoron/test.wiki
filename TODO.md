@@ -6,6 +6,7 @@
 - https://modelserving.com/blog/mlops-with-bentoml
 - https://medium.com/codex/deploying-the-best-model-in-a-few-minutes-with-bentoml-and-mlflow-dd28befd5caa
 - https://github.com/BexTuychiev/pet_pawpularity
+- https://github.com/sdf94/bentoml-mlflow
 
 # Feb 2023
 - https://www.uidesigntemplates.com/wp-content/uploads/edd/2020/05/figma-black-white-dashboard-min.png
