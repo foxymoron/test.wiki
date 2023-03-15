@@ -7,6 +7,7 @@
 - https://medium.com/codex/deploying-the-best-model-in-a-few-minutes-with-bentoml-and-mlflow-dd28befd5caa
 - https://github.com/BexTuychiev/pet_pawpularity
 - https://github.com/sdf94/bentoml-mlflow
+- https://engineering.linecorp.com/ko/blog/mlops-bentoml-1/
 - 
 - https://realpython.com/python-data-version-control/
 - 
