@@ -1,3 +1,7 @@
+# Apr 2023
+- https://github.com/manceps/fashion-mnist-kfp-lab/blob/master/KF_Fashion_MNIST.ipynb
+- https://ubuntu.com/blog/data-science-workflows-on-kubernetes-with-kubeflow-pipelines-part-2
+
 # Mar 2023
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
 - https://github.com/sachua/mlflow-docker-compose
