@@ -4,6 +4,7 @@
 -
 - https://iterative.ai/blog/cml-self-hosted-runners-on-demand-with-gpus/
 - https://discuss.dvc.org/t/cml-self-hosted-runners-on-demand-with-gpus/462/2
+- https://github.com/iterative/cml/issues/908
 - https://cml.dev/doc/ref/runner#using---cloud-startup-script
 - https://github.com/iterative/cml_dvc_case
 - https://github.com/iterative/cml#using-cml-with-dvc
