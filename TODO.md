@@ -1,6 +1,14 @@
 # Apr 2023
 - https://github.com/manceps/fashion-mnist-kfp-lab/blob/master/KF_Fashion_MNIST.ipynb
 - https://ubuntu.com/blog/data-science-workflows-on-kubernetes-with-kubeflow-pipelines-part-2
+-
+- https://iterative.ai/blog/cml-self-hosted-runners-on-demand-with-gpus/
+- https://discuss.dvc.org/t/cml-self-hosted-runners-on-demand-with-gpus/462/2
+- https://cml.dev/doc/ref/runner#using---cloud-startup-script
+- https://github.com/iterative/cml_dvc_case
+- https://github.com/iterative/cml#using-cml-with-dvc
+- https://cml.dev/doc/self-hosted-runners
+- 
 
 # Mar 2023
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
