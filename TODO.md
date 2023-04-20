@@ -10,6 +10,8 @@
 - https://github.com/iterative/cml#using-cml-with-dvc
 - https://cml.dev/doc/self-hosted-runners
 - 
+- https://experience.sap.com/fiori-design-android/sort-and-filter/
+-
 
 # Mar 2023
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
