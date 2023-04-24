@@ -11,7 +11,13 @@
 - https://cml.dev/doc/self-hosted-runners
 - 
 - https://experience.sap.com/fiori-design-android/sort-and-filter/
--
+- https://dribbble.com/shots/16476062-Website-Log-in-Page/attachments/11266382?mode=media
+- https://dribbble.com/shots/14349251-Sychromedics-Registration-Process
+- https://dribbble.com/shots/14902447-Employees-Profile-Screen
+- https://dribbble.com/shots/13634106-Admintory-Order-Details
+- https://dribbble.com/shots/21269841-Dashboard-Elements
+- https://learnvue.co/articles/vue-router-transitions
+- 
 
 # Mar 2023
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
