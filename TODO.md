@@ -18,6 +18,8 @@
 - https://dribbble.com/shots/21269841-Dashboard-Elements
 - https://learnvue.co/articles/vue-router-transitions
 - https://github.com/GeekyAnts/vue-js-animation-starter-kit/blob/master/src/components/LoginScreen.vue
+- https://blog.geekyants.com/vue-login-animation-8adbb88c4047
+- https://miro.medium.com/v2/resize:fit:1400/1*rueJnoKD1eqYyWkKO70iMg.gif
 - 
 
 # Mar 2023
