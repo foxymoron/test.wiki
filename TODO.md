@@ -17,6 +17,7 @@
 - https://dribbble.com/shots/13634106-Admintory-Order-Details
 - https://dribbble.com/shots/21269841-Dashboard-Elements
 - https://learnvue.co/articles/vue-router-transitions
+- https://github.com/GeekyAnts/vue-js-animation-starter-kit/blob/master/src/components/LoginScreen.vue
 - 
 
 # Mar 2023
