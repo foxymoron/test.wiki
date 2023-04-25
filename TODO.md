@@ -23,6 +23,10 @@
 - https://blog.geekyants.com/vue-login-animation-8adbb88c4047
 - https://miro.medium.com/v2/resize:fit:1400/1*rueJnoKD1eqYyWkKO70iMg.gif
 - 
+- https://cdn.dribbble.com/userupload/4442272/file/original-d583a353dd60680592acc46ee44a9e9e.png?compress=1&resize=1504x1128
+- https://cdn.dribbble.com/users/559871/screenshots/7386579/media/10e4f847bbee4e5a17595eb2d06a9140.png
+-
+-
 
 # Mar 2023
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
