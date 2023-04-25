@@ -16,6 +16,8 @@
 - https://dribbble.com/shots/14902447-Employees-Profile-Screen
 - https://dribbble.com/shots/13634106-Admintory-Order-Details
 - https://dribbble.com/shots/21269841-Dashboard-Elements
+- https://cdn.dribbble.com/userupload/3811613/file/original-05d7ae49ef892d97e5b49bc171fb5908.png?compress=1&resize=1600x1200
+- https://cdn.dribbble.com/userupload/4731176/file/original-a57e4b35564a1b3ec389503d2fb6ee18.png?compress=1&resize=1504x1128
 - https://learnvue.co/articles/vue-router-transitions
 - https://github.com/GeekyAnts/vue-js-animation-starter-kit/blob/master/src/components/LoginScreen.vue
 - https://blog.geekyants.com/vue-login-animation-8adbb88c4047
