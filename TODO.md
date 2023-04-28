@@ -31,6 +31,15 @@
 - https://cdn.dribbble.com/users/559871/screenshots/7386579/media/10e4f847bbee4e5a17595eb2d06a9140.png
 - https://scontent.fdel27-1.fna.fbcdn.net/v/t39.30808-6/307938888_158236106823602_5732810206950366024_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=09cbfe&_nc_ohc=VHJwDm7pWiYAX-BNVna&_nc_ht=scontent.fdel27-1.fna&oh=00_AfDnpy45z1GYCNHfFMuc6LEbxZLK_kblBgUIzWKu7C9HgQ&oe=644F2F2F
 - https://cdn.dribbble.com/users/2552597/screenshots/18121239/media/1c7a0584428c1735aae681c907b9d368.jpg
+- 
+- https://cdn.dribbble.com/users/4911697/screenshots/16426852/media/a56acc633e9cf8447f2cde12c97d95b6.png
+- https://cdn.dribbble.com/userupload/3811681/file/original-1e8e02179682079bd1438576b25d6f4e.png?compress=1&resize=2048x1432&vertical=center
+- https://cdn.dribbble.com/userupload/3811681/file/original-1e8e02179682079bd1438576b25d6f4e.png?compress=1&resize=2048x1432&vertical=center
+- https://cdn.dribbble.com/userupload/2447147/file/original-5c50a752de0df2c0485031ac8ebb81d5.png?compress=1&resize=2048x1536
+- https://cdn.dribbble.com/userupload/4265952/file/original-7d8e69d92c8c4aabb9ff66f9681e2487.png?compress=1&resize=3794x2846
+- https://cdn.dribbble.com/users/5405254/screenshots/13940928/media/685fba4ab6907c5750b645c465330842.jpg?compress=1&resize=1600x1200&vertical=top
+- https://cdn.dribbble.com/users/2011543/screenshots/16858622/media/ab745bc557f446e9b9a5f66ff6a18fa0.png
+- 
 
 # Mar 2023
 - https://emilygorcenski.com/post/configuring-a-data-science-workbench/
