@@ -40,7 +40,7 @@
 - https://cdn.dribbble.com/users/5405254/screenshots/13940928/media/685fba4ab6907c5750b645c465330842.jpg?compress=1&resize=1600x1200&vertical=top
 - https://cdn.dribbble.com/users/2011543/screenshots/16858622/media/ab745bc557f446e9b9a5f66ff6a18fa0.png
 - https://cdn.dribbble.com/users/2424687/screenshots/6509663/learn_anywhere-01_4x.png?compress=1&resize=1600x1200&vertical=top
-- 
+- https://cdn.dribbble.com/userupload/3069355/file/original-28f4a7bdf1e69418ab004093a4772757.png?compress=1&resize=1600x1200
 - 
 
 # Mar 2023
