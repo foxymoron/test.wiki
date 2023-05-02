@@ -3,6 +3,10 @@
 - https://dev.to/pwd9000/create-a-docker-based-self-hosted-github-runner-linux-container-48dh
 - https://shisho.dev/blog/posts/docker-in-docker/
 
+- https://cdn.dribbble.com/userupload/5066991/file/original-31348267c20dc736c607e030fb3fbb0a.png?compress=1&resize=2048x1536
+- https://cdn.dribbble.com/userupload/5011472/file/original-2426331e7de82bfe0dabff6b77baae2d.png?compress=1&resize=1600x1200
+- 
+
 # Apr 2023
 - https://github.com/manceps/fashion-mnist-kfp-lab/blob/master/KF_Fashion_MNIST.ipynb
 - https://ubuntu.com/blog/data-science-workflows-on-kubernetes-with-kubeflow-pipelines-part-2
