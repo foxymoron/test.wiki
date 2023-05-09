@@ -1,4 +1,14 @@
 # May 2023
+- https://samanemami.medium.com/how-to-enhance-training-speed-in-tensorflow-72d950f041bb
+- https://medium.com/kubeflow/automating-jupyter-notebook-deployments-to-kubeflow-pipelines-with-kale-a4ede38bea1f
+- https://medium.com/kubeflow/automating-jupyter-notebook-deployments-to-kubeflow-pipelines-with-kale-a4ede38bea1f
+- https://github.com/kubeflow-kale/kale
+- https://medium.com/kubeflow/an-end-to-end-ml-workflow-from-notebook-to-kubeflow-pipelines-with-minikf-kale-72244d245d53
+- https://towardsdatascience.com/managing-your-machine-learning-experiments-with-mlflow-1cd6ee21996e
+- https://www.kubeflow.org/docs/external-add-ons/serving/bentoml/
+- https://github.com/mlrun/demo-github-actions
+- 
+
 - https://www.howtogeek.com/devops/how-to-run-docker-compose-containers-with-gpu-access/
 - https://dev.to/pwd9000/create-a-docker-based-self-hosted-github-runner-linux-container-48dh
 - https://shisho.dev/blog/posts/docker-in-docker/
