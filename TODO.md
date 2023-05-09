@@ -1,4 +1,10 @@
 # May 2023
+- https://dribbble.com/shots/19951183-Dashboard-Design
+- https://dribbble.com/shots/19668942-Meetings-Dashboard-Light/attachments/14786373?mode=media
+- https://dribbble.com/shots/21335569-Admin-Dashboard-Analytics-UI
+- https://dribbble.com/shots/18282368-Briefing-Process-Service-Details
+- 
+
 - https://samanemami.medium.com/how-to-enhance-training-speed-in-tensorflow-72d950f041bb
 - https://medium.com/kubeflow/automating-jupyter-notebook-deployments-to-kubeflow-pipelines-with-kale-a4ede38bea1f
 - https://medium.com/kubeflow/automating-jupyter-notebook-deployments-to-kubeflow-pipelines-with-kale-a4ede38bea1f
