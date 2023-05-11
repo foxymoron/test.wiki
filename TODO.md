@@ -3,6 +3,12 @@
 - https://dribbble.com/shots/19668942-Meetings-Dashboard-Light/attachments/14786373?mode=media
 - https://dribbble.com/shots/21335569-Admin-Dashboard-Analytics-UI
 - https://dribbble.com/shots/18282368-Briefing-Process-Service-Details
+- https://cdn.dribbble.com/userupload/6336351/file/original-4a79dc0519d1f236b2f3e873146b9f4d.png?compress=1&resize=4800x3600
+- https://dribbble.com/shots/20127375-ToDo-List
+- https://dribbble.com/shots/17446281-Task-and-Comment
+- https://dribbble.com/shots/18670168-4klients-Team-Management-Dashboard-Concept
+- https://dribbble.com/shots/20498383-Task-Management-Dashboard-Kanban-Board
+- https://cdn.dribbble.com/userupload/2808504/file/original-8510c515cb64554ca1936d17d88fea25.jpg?compress=1&resize=1600x1200
 - 
 
 - https://samanemami.medium.com/how-to-enhance-training-speed-in-tensorflow-72d950f041bb
