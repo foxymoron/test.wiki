@@ -1,3 +1,10 @@
+# Jul 2023
+- https://codepen.io/shubniggurath/pen/BVKgJK
+- https://codepen.io/ArvidW/pen/poKMrBR
+- https://codepen.io/Eva2310/pen/NWNNGbQ
+- https://codepen.io/tksiiii/pen/MRjWzv?editors=0010
+- https://codepen.io/aniketkudale/pen/BaNxomQ
+
 # May 2023
 - https://dribbble.com/shots/19951183-Dashboard-Design
 - https://dribbble.com/shots/19668942-Meetings-Dashboard-Light/attachments/14786373?mode=media
