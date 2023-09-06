@@ -1,3 +1,7 @@
+# Sep 2023
+- https://stackoverflow.com/questions/58441782/extremely-long-compile-times-with-vuetify-2-1-and-webpack
+- https://www.appsloveworld.com/vuejs/100/79/very-slow-hot-reloading-after-font-awesome-has-been-added-to-vue-js-as-a-componen#google_vignette
+
 # Jul 2023
 - https://codepen.io/shubniggurath/pen/BVKgJK
 - https://codepen.io/ArvidW/pen/poKMrBR
