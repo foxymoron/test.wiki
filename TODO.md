@@ -1,3 +1,12 @@
+# Feb 2024
+- https://medium.com/@mrgaggar/how-to-build-docker-image-for-tensorflow-2-13-with-gpu-cuda-11-8-16a4a6906477
+- https://docs.nvidia.com/deploy/cuda-compatibility/index.html
+- https://catalog.ngc.nvidia.com/orgs/nvidia/containers/cuda/tags
+- nvcr.io/nvidia/cuda:10.1-cudnn7-devel-ubuntu18.04
+- https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#configuring-docker
+- https://github.com/iterative/cml/blob/master/Dockerfile
+- docker run --gpus all, docker run --runtime=nvidia, nvidia-docker run
+
 # Sep 2023
 - https://stackoverflow.com/questions/58441782/extremely-long-compile-times-with-vuetify-2-1-and-webpack
 - https://www.appsloveworld.com/vuejs/100/79/very-slow-hot-reloading-after-font-awesome-has-been-added-to-vue-js-as-a-componen#google_vignette
