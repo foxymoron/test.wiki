@@ -1,4 +1,5 @@
 # Feb 2024
+- https://medium.com/analytics-vidhya/explained-output-of-nvidia-smi-utility-fc4fbee3b124
 - https://github.com/eryl/gpulog
 - https://medium.com/@mrgaggar/how-to-build-docker-image-for-tensorflow-2-13-with-gpu-cuda-11-8-16a4a6906477
 - https://docs.nvidia.com/deploy/cuda-compatibility/index.html
